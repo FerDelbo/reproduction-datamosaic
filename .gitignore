@@ -66,3 +66,10 @@ yarn-error.log*
 
 # OS
 Thumbs.db
+
+# Backups locais de gabaritos/schemas antes das correções
+dataset/_backup_*/
+
+# CSVs brutos do Public BI Benchmark (GBs; baixar no servidor se precisar)
+dataset/CommonGovernment/CommonGovernment_1.csv
+dataset/medicare1/Medicare1_1.csv

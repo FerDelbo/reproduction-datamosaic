@@ -10,7 +10,7 @@ from ...memory import TableRow, CellData
 from ...core.ids import IdGenerator
 
 from llm.main import get_answer
-from llm.utils import get_llm_request_timeout
+from llm.utils import get_llm_request_timeout, get_llm_extra_body
 
 # try:
 #     from pydantic import BaseModel, Field
@@ -72,7 +72,7 @@ class EntityExtractor:
             api_config = get_model_api_config_func(model)
             api_base = api_config['api_base']
             api_key = api_config['api_key']
-            self.logger.info(f"[DEBUG] api_base={api_config.get('api_base')!r} api_key={'OK(' + api_key[:6] + '...)' if api_key else 'VAZIO'}")
+            self.logger.info(f"[DEBUG] api_base={api_config.get('api_base')!r} api_key={'OK' if api_key else 'VAZIO'}")
             
             llm_kwargs = {"model": model, "temperature": 0, "timeout": get_llm_request_timeout()}
             if api_base:
@@ -80,6 +80,9 @@ class EntityExtractor:
             if api_key:
                 llm_kwargs["api_key"] = api_key
             
+            extra_body = get_llm_extra_body(model)
+            if extra_body:
+                llm_kwargs["extra_body"] = extra_body
             llm = ChatOpenAI(**llm_kwargs)
             # llm = ChatGoogleGenerativeAI(**llm_kwargs)
 
@@ -120,7 +123,7 @@ TIPS: Scan the document to find all entities first, then extract their complete 
             llm_response = response.content
             
             self.logger.info(f"[Entity extraction] LLM response length: {len(llm_response)}")
-            self.logger.info(f"[Entity extraction] LLM usage tokens: {response.usage_metadata["total_tokens"]}")
+            self.logger.info(f"[Entity extraction] LLM usage tokens: {(response.usage_metadata or {}).get('total_tokens')}")
             rows = parse_structured_response_func(
                 llm_response, fixing_parser, table_name, doc_source
             )

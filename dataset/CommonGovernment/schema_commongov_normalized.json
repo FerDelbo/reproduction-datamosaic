@@ -1,0 +1,832 @@
+{
+  "metadata": {
+    "version": "2.0.0",
+    "generator": "scripts/normalized_schemas.py (desenho manual, 3FN)",
+    "derived_from": "CommonGovernment/schema.json",
+    "tables_count": 9,
+    "relations_count": 10,
+    "normalization": {
+      "functional_dependencies": [
+        {
+          "fd": "award_type_code -> award_type, award_type_key",
+          "evidence": "7 chaves, 0 conflitos"
+        },
+        {
+          "fd": "agency_code, bureau_code -> bureau_name",
+          "evidence": "173 chaves, 0 conflitos (bureau_code sozinho: 30 de 84 chaves em conflito)"
+        },
+        {
+          "fd": "funding_agency_key <-> funding_agency -> funding_agency_name",
+          "evidence": "49 chaves, 0 conflitos entre não nulos"
+        },
+        {
+          "fd": "funding_agency -> code",
+          "evidence": "58 chaves, 0 conflitos: code/short_name/description descrevem o órgão FINANCIADOR"
+        },
+        {
+          "fd": "code -> short_name, description",
+          "evidence": "56 chaves, 0 conflitos"
+        },
+        {
+          "fd": "psc_code -> prod_or_serv_code, prod_or_serv_code_desc, psc_key, psc_code_description, level2_category",
+          "evidence": "1.594 chaves, 0 conflitos; psc_code == prod_or_serv_code em 100% das linhas"
+        },
+        {
+          "fd": "level2_category -> level1_category",
+          "evidence": "50 chaves, 0 conflitos"
+        },
+        {
+          "fd": "naics_code -> naics_name",
+          "evidence": "1.207 chaves, 0 conflitos"
+        },
+        {
+          "fd": "refidvid_agencyid, refidvid_piid -> whocanuse",
+          "evidence": "49.422 chaves; 20 em conflito, todos só de caixa ('Only My Agency' vs 'ONLY MY AGENCY')"
+        }
+      ],
+      "rejected": [
+        {
+          "fd": "agency_code -> ag_name, short_name, code",
+          "evidence": "21 de 47 chaves em conflito (272.127 linhas)"
+        },
+        {
+          "fd": "a_aid_acontid_agencyid -> agency_code",
+          "evidence": "15 de 179 chaves em conflito (392.302 linhas)"
+        },
+        {
+          "fd": "code -> ag_name",
+          "evidence": "48 de 56 chaves em conflito; ag_name não pertence ao órgão financiador"
+        },
+        {
+          "fd": "vend_dunsnumber -> vend_vendorname",
+          "evidence": "10.113 de 72.882 DUNS com nomes diferentes (nome registrado por ação contratual)"
+        },
+        {
+          "fd": "contractingofficeagencyid -> co_name, co_state",
+          "evidence": "76 de 172 chaves em conflito: o id é do ÓRGÃO, não do escritório"
+        },
+        {
+          "fd": "co_name -> co_state",
+          "evidence": "70 de 3.092 nomes em estados diferentes"
+        },
+        {
+          "fd": "a_aid_acontid_agencyid, a_aid_acontid_piid -> contract_num, vend_dunsnumber, naics_code",
+          "evidence": "119.045 conflitos: cada linha é uma ação contratual, não um contrato"
+        }
+      ],
+      "derived_attributes": [
+        {
+          "attrs": "contract_signeddate, year, quarter",
+          "from": "signeddate",
+          "evidence": "signeddate -> year, quarter, contract_signeddate: 833 chaves, 0 conflitos",
+          "note": "mantidos em Contract (atributos derivados). Alternativa 3FN estrita: tabela SigningDate(signeddate PK, contract_signeddate, year, quarter)."
+        }
+      ]
+    }
+  },
+  "tables": [
+    {
+      "id": "table_1",
+      "name": "AwardType",
+      "type": "entity",
+      "fields": [
+        {
+          "name": "award_type_code",
+          "type": "VARCHAR(1)",
+          "constraints": {
+            "nullable": false,
+            "primary_key": true
+          },
+          "description": "Single-letter code for the award type"
+        },
+        {
+          "name": "award_type",
+          "type": "VARCHAR(21)",
+          "constraints": {
+            "nullable": false
+          },
+          "description": "Type of award (e.g., BPA CALL, DELIVERY ORDER, PURCHASE ORDER)"
+        },
+        {
+          "name": "award_type_key",
+          "type": "INTEGER",
+          "constraints": {
+            "nullable": false
+          },
+          "description": "Numeric key associated with the award type"
+        }
+      ]
+    },
+    {
+      "id": "table_2",
+      "name": "Bureau",
+      "type": "entity",
+      "fields": [
+        {
+          "name": "agency_code",
+          "type": "VARCHAR(2)",
+          "constraints": {
+            "nullable": false,
+            "primary_key": true
+          },
+          "description": "Numeric code of the awarding agency"
+        },
+        {
+          "name": "bureau_code",
+          "type": "VARCHAR(2)",
+          "constraints": {
+            "nullable": false,
+            "primary_key": true
+          },
+          "description": "Code of the bureau within the awarding agency"
+        },
+        {
+          "name": "bureau_name",
+          "type": "VARCHAR(40)",
+          "constraints": {
+            "nullable": false
+          },
+          "description": "Name of the bureau within the awarding agency"
+        }
+      ]
+    },
+    {
+      "id": "table_3",
+      "name": "FundingDepartment",
+      "type": "entity",
+      "fields": [
+        {
+          "name": "code",
+          "type": "VARCHAR(2)",
+          "constraints": {
+            "nullable": false,
+            "primary_key": true
+          },
+          "description": "Generic agency-related code (source data ambiguity: overlaps with agency_code)"
+        },
+        {
+          "name": "short_name",
+          "type": "VARCHAR(11)",
+          "constraints": {
+            "nullable": false
+          },
+          "description": "Short name/abbreviation of the agency"
+        },
+        {
+          "name": "description",
+          "type": "VARCHAR(40)",
+          "constraints": {
+            "nullable": false
+          },
+          "description": "Description of the awarding agency"
+        }
+      ]
+    },
+    {
+      "id": "table_4",
+      "name": "FundingAgency",
+      "type": "entity",
+      "fields": [
+        {
+          "name": "funding_agency_key",
+          "type": "INTEGER",
+          "constraints": {
+            "nullable": false,
+            "primary_key": true
+          },
+          "description": "Numeric key of the funding agency"
+        },
+        {
+          "name": "funding_agency",
+          "type": "VARCHAR(4)",
+          "constraints": {
+            "nullable": true
+          },
+          "description": "Code of the agency funding the award"
+        },
+        {
+          "name": "funding_agency_name",
+          "type": "VARCHAR(40)",
+          "constraints": {
+            "nullable": true
+          },
+          "description": "Name of the agency funding the award"
+        },
+        {
+          "name": "code",
+          "type": "VARCHAR(2)",
+          "constraints": {
+            "nullable": false,
+            "foreign_key": true
+          },
+          "description": "References FundingDepartment.code. Generic agency-related code (source data ambiguity: overlaps with agency_code)"
+        }
+      ]
+    },
+    {
+      "id": "table_5",
+      "name": "Category",
+      "type": "entity",
+      "fields": [
+        {
+          "name": "level2_category",
+          "type": "VARCHAR(57)",
+          "constraints": {
+            "nullable": false,
+            "primary_key": true
+          },
+          "description": "Second-level product/service category"
+        },
+        {
+          "name": "level1_category",
+          "type": "VARCHAR(37)",
+          "constraints": {
+            "nullable": false
+          },
+          "description": "Top-level product/service category"
+        }
+      ]
+    },
+    {
+      "id": "table_6",
+      "name": "ProductServiceCode",
+      "type": "entity",
+      "fields": [
+        {
+          "name": "psc_code",
+          "type": "VARCHAR(4)",
+          "constraints": {
+            "nullable": false,
+            "primary_key": true
+          },
+          "description": "Product/Service Code (duplicate field in source)"
+        },
+        {
+          "name": "prod_or_serv_code",
+          "type": "VARCHAR(4)",
+          "constraints": {
+            "nullable": false
+          },
+          "description": "Product or Service Code (PSC)"
+        },
+        {
+          "name": "prod_or_serv_code_desc",
+          "type": "VARCHAR(35)",
+          "constraints": {
+            "nullable": true
+          },
+          "description": "Short description of the Product/Service Code"
+        },
+        {
+          "name": "psc_key",
+          "type": "INTEGER",
+          "constraints": {
+            "nullable": false
+          },
+          "description": "Numeric key of the Product/Service Code"
+        },
+        {
+          "name": "psc_code_description",
+          "type": "VARCHAR(100)",
+          "constraints": {
+            "nullable": false
+          },
+          "description": "Full description of the Product/Service Code"
+        },
+        {
+          "name": "level2_category",
+          "type": "VARCHAR(57)",
+          "constraints": {
+            "nullable": false,
+            "foreign_key": true
+          },
+          "description": "References Category.level2_category. Second-level product/service category"
+        }
+      ]
+    },
+    {
+      "id": "table_7",
+      "name": "Naics",
+      "type": "entity",
+      "fields": [
+        {
+          "name": "naics_code",
+          "type": "VARCHAR(6)",
+          "constraints": {
+            "nullable": false,
+            "primary_key": true
+          },
+          "description": "NAICS industry classification code"
+        },
+        {
+          "name": "naics_name",
+          "type": "VARCHAR(35)",
+          "constraints": {
+            "nullable": false
+          },
+          "description": "NAICS industry classification name"
+        }
+      ]
+    },
+    {
+      "id": "table_8",
+      "name": "ReferencedIDV",
+      "type": "entity",
+      "fields": [
+        {
+          "name": "refidvid_agencyid",
+          "type": "VARCHAR(4)",
+          "constraints": {
+            "nullable": false,
+            "primary_key": true
+          },
+          "description": "Agency id of the referenced IDV (Indefinite Delivery Vehicle)"
+        },
+        {
+          "name": "refidvid_piid",
+          "type": "VARCHAR(34)",
+          "constraints": {
+            "nullable": false,
+            "primary_key": true
+          },
+          "description": "PIID of the referenced parent IDV contract"
+        },
+        {
+          "name": "whocanuse",
+          "type": "VARCHAR(50)",
+          "constraints": {
+            "nullable": true
+          },
+          "description": "Description of who is authorized to use this contract vehicle"
+        }
+      ]
+    },
+    {
+      "id": "table_9",
+      "name": "Contract",
+      "type": "entity",
+      "fields": [
+        {
+          "name": "RecordID",
+          "type": "INTEGER",
+          "constraints": {
+            "nullable": false,
+            "primary_key": true
+          },
+          "description": "Synthetic surrogate key — the source data has no reliable natural unique key across its 56 raw columns"
+        },
+        {
+          "name": "Number of Records",
+          "type": "INTEGER",
+          "constraints": {
+            "nullable": false
+          },
+          "description": "Tableau extract row-count artifact, typically always 1 per row"
+        },
+        {
+          "name": "a_aid_acontid_agencyid",
+          "type": "VARCHAR(4)",
+          "constraints": {
+            "nullable": false
+          },
+          "description": "Awarding agency identifier code"
+        },
+        {
+          "name": "a_aid_acontid_piid",
+          "type": "VARCHAR(50)",
+          "constraints": {
+            "nullable": false
+          },
+          "description": "Procurement Instrument Identifier (PIID) of the award/contract"
+        },
+        {
+          "name": "ag_name",
+          "type": "VARCHAR(50)",
+          "constraints": {
+            "nullable": false
+          },
+          "description": "Full name of the awarding agency"
+        },
+        {
+          "name": "agency_code",
+          "type": "VARCHAR(2)",
+          "constraints": {
+            "nullable": false,
+            "foreign_key": true
+          },
+          "description": "References Bureau.agency_code. Numeric code of the awarding agency"
+        },
+        {
+          "name": "ase_rowid",
+          "type": "INTEGER",
+          "constraints": {
+            "nullable": false
+          },
+          "description": "Internal Tableau extract row id (source data quality: often constant/uninformative)"
+        },
+        {
+          "name": "award_type_code",
+          "type": "VARCHAR(1)",
+          "constraints": {
+            "nullable": false,
+            "foreign_key": true
+          },
+          "description": "References AwardType.award_type_code. Single-letter code for the award type"
+        },
+        {
+          "name": "baseandalloptionsvalue",
+          "type": "DECIMAL(15,2)",
+          "constraints": {
+            "nullable": false
+          },
+          "description": "Dollar value of the contract including all options"
+        },
+        {
+          "name": "baseandexercisedoptionsvalue",
+          "type": "DECIMAL(15,2)",
+          "constraints": {
+            "nullable": false
+          },
+          "description": "Dollar value of the contract including only exercised options"
+        },
+        {
+          "name": "bureau_code",
+          "type": "VARCHAR(2)",
+          "constraints": {
+            "nullable": false,
+            "foreign_key": true
+          },
+          "description": "References Bureau.bureau_code. Code of the bureau within the awarding agency"
+        },
+        {
+          "name": "cd_contactiontype",
+          "type": "VARCHAR(1)",
+          "constraints": {
+            "nullable": true
+          },
+          "description": "Contract action type code"
+        },
+        {
+          "name": "co_name",
+          "type": "VARCHAR(44)",
+          "constraints": {
+            "nullable": true
+          },
+          "description": "Name of the contracting office"
+        },
+        {
+          "name": "co_state",
+          "type": "VARCHAR(2)",
+          "constraints": {
+            "nullable": true
+          },
+          "description": "State where the contracting office is located"
+        },
+        {
+          "name": "contract_num",
+          "type": "VARCHAR(50)",
+          "constraints": {
+            "nullable": true
+          },
+          "description": "Contract number"
+        },
+        {
+          "name": "contract_signeddate",
+          "type": "VARCHAR(20)",
+          "constraints": {
+            "nullable": false
+          },
+          "description": "Date the contract was signed (stored as text in source)"
+        },
+        {
+          "name": "contractingofficeagencyid",
+          "type": "VARCHAR(4)",
+          "constraints": {
+            "nullable": false
+          },
+          "description": "Identifier of the agency owning the contracting office"
+        },
+        {
+          "name": "count_fetched",
+          "type": "INTEGER",
+          "constraints": {
+            "nullable": false
+          },
+          "description": "Tableau extract artifact: rows fetched counter"
+        },
+        {
+          "name": "count_total",
+          "type": "INTEGER",
+          "constraints": {
+            "nullable": false
+          },
+          "description": "Tableau extract artifact: total rows counter"
+        },
+        {
+          "name": "fk_epa_des_prod",
+          "type": "INTEGER",
+          "constraints": {
+            "nullable": true
+          },
+          "description": "Flag: EPA-designated product (source data ambiguity, meaning not fully documented)"
+        },
+        {
+          "name": "fk_rec_mat",
+          "type": "INTEGER",
+          "constraints": {
+            "nullable": true
+          },
+          "description": "Flag: recovered material content (source data ambiguity)"
+        },
+        {
+          "name": "ftsdollar",
+          "type": "DECIMAL(15,2)",
+          "constraints": {
+            "nullable": false
+          },
+          "description": "Dollar amount attributed to FTS (Federal Technology Service)"
+        },
+        {
+          "name": "funding_agency_key",
+          "type": "INTEGER",
+          "constraints": {
+            "nullable": false,
+            "foreign_key": true
+          },
+          "description": "References FundingAgency.funding_agency_key. Numeric key of the funding agency"
+        },
+        {
+          "name": "gsadollar",
+          "type": "DECIMAL(15,2)",
+          "constraints": {
+            "nullable": false
+          },
+          "description": "Dollar amount attributed to GSA"
+        },
+        {
+          "name": "gsaotherdollar",
+          "type": "DECIMAL(15,2)",
+          "constraints": {
+            "nullable": false
+          },
+          "description": "Dollar amount attributed to other GSA programs"
+        },
+        {
+          "name": "gwacs",
+          "type": "DECIMAL(15,2)",
+          "constraints": {
+            "nullable": false
+          },
+          "description": "Dollar amount attributed to Government-Wide Acquisition Contracts"
+        },
+        {
+          "name": "naics_code",
+          "type": "VARCHAR(6)",
+          "constraints": {
+            "nullable": false,
+            "foreign_key": true
+          },
+          "description": "References Naics.naics_code. NAICS industry classification code"
+        },
+        {
+          "name": "nongsadollar",
+          "type": "DECIMAL(15,2)",
+          "constraints": {
+            "nullable": false
+          },
+          "description": "Dollar amount attributed outside GSA programs"
+        },
+        {
+          "name": "obligatedamount",
+          "type": "DECIMAL(15,2)",
+          "constraints": {
+            "nullable": false
+          },
+          "description": "Total obligated dollar amount"
+        },
+        {
+          "name": "obligatedamount_1",
+          "type": "INTEGER",
+          "constraints": {
+            "nullable": true
+          },
+          "description": "Secondary obligated-amount flag/field (source data ambiguity)"
+        },
+        {
+          "name": "pbsdollar",
+          "type": "DECIMAL(15,2)",
+          "constraints": {
+            "nullable": false
+          },
+          "description": "Dollar amount attributed to PBS (Public Buildings Service)"
+        },
+        {
+          "name": "primary_contract_piid",
+          "type": "VARCHAR(51)",
+          "constraints": {
+            "nullable": false
+          },
+          "description": "PIID of the primary/parent contract"
+        },
+        {
+          "name": "psc_code",
+          "type": "VARCHAR(4)",
+          "constraints": {
+            "nullable": false,
+            "foreign_key": true
+          },
+          "description": "References ProductServiceCode.psc_code. Product/Service Code (duplicate field in source)"
+        },
+        {
+          "name": "quarter",
+          "type": "VARCHAR(1)",
+          "constraints": {
+            "nullable": false
+          },
+          "description": "Fiscal quarter of the award"
+        },
+        {
+          "name": "refidvid_agencyid",
+          "type": "VARCHAR(4)",
+          "constraints": {
+            "nullable": true,
+            "foreign_key": true
+          },
+          "description": "References ReferencedIDV.refidvid_agencyid. Agency id of the referenced IDV (Indefinite Delivery Vehicle)"
+        },
+        {
+          "name": "refidvid_piid",
+          "type": "VARCHAR(34)",
+          "constraints": {
+            "nullable": true,
+            "foreign_key": true
+          },
+          "description": "References ReferencedIDV.refidvid_piid. PIID of the referenced parent IDV contract"
+        },
+        {
+          "name": "signeddate",
+          "type": "VARCHAR(19)",
+          "constraints": {
+            "nullable": false
+          },
+          "description": "Full signed date/time of the award (stored as text in source)"
+        },
+        {
+          "name": "vend_contoffbussizedeterm",
+          "type": "VARCHAR(1)",
+          "constraints": {
+            "nullable": false
+          },
+          "description": "Contracting officer's business size determination code for the vendor"
+        },
+        {
+          "name": "vend_dunsnumber",
+          "type": "VARCHAR(9)",
+          "constraints": {
+            "nullable": false
+          },
+          "description": "Vendor DUNS number"
+        },
+        {
+          "name": "vend_vendorname",
+          "type": "VARCHAR(108)",
+          "constraints": {
+            "nullable": true
+          },
+          "description": "Vendor name"
+        },
+        {
+          "name": "year",
+          "type": "VARCHAR(4)",
+          "constraints": {
+            "nullable": false
+          },
+          "description": "Fiscal year of the award"
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "id": "ref_1",
+      "type": "many-to-one",
+      "from": {
+        "table": "FundingAgency",
+        "field": "code"
+      },
+      "to": {
+        "table": "FundingDepartment",
+        "field": "code"
+      }
+    },
+    {
+      "id": "ref_2",
+      "type": "many-to-one",
+      "from": {
+        "table": "ProductServiceCode",
+        "field": "level2_category"
+      },
+      "to": {
+        "table": "Category",
+        "field": "level2_category"
+      }
+    },
+    {
+      "id": "ref_3",
+      "type": "many-to-one",
+      "from": {
+        "table": "Contract",
+        "field": "agency_code"
+      },
+      "to": {
+        "table": "Bureau",
+        "field": "agency_code"
+      }
+    },
+    {
+      "id": "ref_4",
+      "type": "many-to-one",
+      "from": {
+        "table": "Contract",
+        "field": "award_type_code"
+      },
+      "to": {
+        "table": "AwardType",
+        "field": "award_type_code"
+      }
+    },
+    {
+      "id": "ref_5",
+      "type": "many-to-one",
+      "from": {
+        "table": "Contract",
+        "field": "bureau_code"
+      },
+      "to": {
+        "table": "Bureau",
+        "field": "bureau_code"
+      }
+    },
+    {
+      "id": "ref_6",
+      "type": "many-to-one",
+      "from": {
+        "table": "Contract",
+        "field": "funding_agency_key"
+      },
+      "to": {
+        "table": "FundingAgency",
+        "field": "funding_agency_key"
+      }
+    },
+    {
+      "id": "ref_7",
+      "type": "many-to-one",
+      "from": {
+        "table": "Contract",
+        "field": "naics_code"
+      },
+      "to": {
+        "table": "Naics",
+        "field": "naics_code"
+      }
+    },
+    {
+      "id": "ref_8",
+      "type": "many-to-one",
+      "from": {
+        "table": "Contract",
+        "field": "psc_code"
+      },
+      "to": {
+        "table": "ProductServiceCode",
+        "field": "psc_code"
+      }
+    },
+    {
+      "id": "ref_9",
+      "type": "many-to-one",
+      "from": {
+        "table": "Contract",
+        "field": "refidvid_agencyid"
+      },
+      "to": {
+        "table": "ReferencedIDV",
+        "field": "refidvid_agencyid"
+      }
+    },
+    {
+      "id": "ref_10",
+      "type": "many-to-one",
+      "from": {
+        "table": "Contract",
+        "field": "refidvid_piid"
+      },
+      "to": {
+        "table": "ReferencedIDV",
+        "field": "refidvid_piid"
+      }
+    }
+  ],
+  "rules": []
+}

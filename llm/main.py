@@ -35,14 +35,15 @@ def get_answer(
         str: Model response text, or None on failure
     """
     if model is None:
-        model = config.get_model().lower()
-    else:
-        model = model.lower()
+        model = config.get_model()
+    # Só a ROTA usa minúsculas; o nome original é repassado (vLLM/OpenRouter diferenciam
+    # maiúsculas, ex.: 'Qwen/Qwen2.5-72B-Instruct').
+    route = model.lower()
     
     logger.debug(f"Calling LLM: model={model}, input length={len(question)}")
     
     try:
-        if 'qwen' in model:
+        if 'qwen' in route:
             output = qwen.get_answer(
                 text=question,
                 image=image,
@@ -50,7 +51,7 @@ def get_answer(
                 history=history,
                 model=model
             )
-        elif 'deepseek' in model:
+        elif 'deepseek' in route:
             output = deepseek.get_answer(
                 content=question,
                 system_prompt=system_prompt,

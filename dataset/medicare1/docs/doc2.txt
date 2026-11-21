@@ -1,0 +1,63 @@
+RX DATA QUALITY - WEEKLY TRIAGE
+Meeting notes, Thursday 16 October 2014, 10:00-10:50, room 4B / dial-in
+Present: L. Okafor (chair), P. Natarajan, M. Hale, J. Brandt (pharmacy ops)
+Notes: J. Brandt
+
+0. Housekeeping
+- Rainbow City item from Tuesday stays open until pharmacy returns raw claims. Not discussed today.
+- The Anchorage nephrology lines from last week were closed, nothing further. Not part of this batch.
+- Reminder from Lena: an asterisk means CMS blanked the number because fewer than 11 patients; a hash (#) means they blanked it on purpose so the other blanked number cannot be back-calculated. In both cases the value is unknown. Do NOT key them as 0.
+
+1. Providence Healthcare Services - Mobile, AL
+
+Not a person. The prescriber on this line is the organization PROVIDENCE HEALTHCARE SERVICES, INC., NPI 1184852063, Mobile, AL. There is no first name on the registry entry at all, which is why our name-matching job choked on it. Specialty Dermatology, source S.
+
+Only one drug in the pull: KETOCONAZOLE (generic ketoconazole). 11 beneficiaries and every single one of them was 65+, so 11 senior beneficiaries too. Nothing is suppressed on the line.
+Claims 15, all 15 for seniors. Days supply 226 total, 226 senior. Paid $331.48, and the senior cost is the same $331.48.
+Tooltip: avg days/bene 20.5454545454545, cost/bene 30.1345454545455 (adjusted figure the same, 30.1345454545455), adjusted cost/day 1.46672566371681. Bin 2. Mystery 0/1 flag = 0. One record.
+Action: Marcus to whitelist organizational NPIs in the name matcher.
+
+2. Dr. Archana Aggarwal - "Castro Valley 94546", CA
+
+Two problems here, one is ours, one is theirs.
+Theirs: the registry has the ZIP code typed into the town, so the city comes through literally as CASTRO VALLEY 94546. Priya wants to fix it on load; Lena said no, keep it exactly as CMS sends it and flag it, otherwise we cannot reconcile later. Agreed: keep as is.
+Ours: the brand-factor thing again (see Rainbow City).
+NPI 1326024084, Nephrology, specialty source S. Two lines, one record each.
+
+2a. RENVELA, generic SEVELAMER CARBONATE.
+31 patients, 14 of them 65+. No suppression.
+123 claims (66 senior), 4187 days (2116 senior).
+Paid $122,164.33 in total, $50,716.27 of it for the 65+ group.
+Avg days/bene 135.064516129032 - bin 13.
+Cost/bene 3940.78483870968, but the adjusted cost/bene shows 985.196209677419, i.e. one quarter again. Adjusted cost/day 7.29426379269167.
+Mystery flag = 1 on this line (first time we have seen a 1 this week).
+
+2b. CALCITRIOL, generic calcitriol.
+12 patients. The senior patient count is hashed (#), and the senior claims, days and dollars are hashed as well, so the whole 65+ side of the line is unknown.
+41 claims, 2329 days, $2,056.96 paid.
+Avg days/bene 194.083333333333 (bin 19). Cost/bene 171.413333333333, adjusted the same 171.413333333333. Adjusted cost/day 0.883194504079004. Flag 0.
+Jens asked whether 41 claims for 12 patients is odd. It is not, it is a daily drug.
+
+3. Dr. Hyun Steward - Monroe, MI
+
+The absurd one of the week.
+Family Practice, source S, NPI 1639145212, Monroe, MI.
+Drug name on the line: VOL-PLUS. Generic name as CMS spells it: PNV WITH CA,NO.71/IRON/FA (a prenatal multivitamin).
+20 beneficiaries; senior count hashed (#). Yet senior claims are published: 62 of the 77 claims are for 65+. A prenatal vitamin, 62 claims for seniors. The only per-line suppression symbol is the hash on the patient count; claims, days and cost for seniors are all shown.
+Days supply 2310, senior 1860.
+Paid: $0.77. Seventy-seven cents. Senior share $0.62. For 2310 days of supply.
+That makes the tooltip cost/bene 0.0385 (adjusted also 0.0385) and the adjusted cost/day 0.000333333333333333. Avg days/bene 115.5, bin 11. Flag 0. One record.
+Discussion: Jens thinks the price was entered per thousand tablets and never converted. Lena: possibly a coupon or a $0 copay plan writing the wrong field. Nobody believes 77 cents. Keep the line, flag it as implausible cost, do not correct it ourselves.
+Action: Jens to ask the PBM how VOL-PLUS was priced in 2013.
+
+4. Dr. Sarah Morgan - Fresno, CA
+
+Listed under Psychiatry & Neurology. Note the specialty source is T on this one (taken from her NPPES taxonomy, not derived from claims), which is why she shows up under that combined heading. NPI 1316950058, Fresno, CA.
+PAROXETINE HCL, generic paroxetine HCl. 13 beneficiaries, 77 claims, 2643 days, $1,077.46.
+Zero seniors. This is a real zero, NOT suppressed: 0 senior beneficiaries, 0 senior claims, 0 senior days, $0 senior cost, no asterisk and no hash anywhere on the line. Probably a disability-entitled panel.
+Avg days/bene 203.307692307692 (bin 20). Cost/bene 82.8815384615385, adjusted identical 82.8815384615385. Adjusted cost/day 0.407665531592887. Flag 0. One record.
+Priya asked whether we should also pull her lamotrigine line. Not in this batch - next week.
+
+5. AOB
+- Next triage: 23 October. Lena will bring the Rainbow City raw claims if pharmacy delivers.
+- Reminder: the deck must show suppressed values as blank, real zeros as 0.

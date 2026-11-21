@@ -124,3 +124,27 @@ def build_messages(
             messages = history + [user_message]
     
     return messages
+
+
+def get_llm_extra_body(model: str = None) -> dict:
+    """Campos extras enviados no corpo da requisição (OpenAI-compatible).
+
+    Qwen3 no DashScope exige ``enable_thinking=false`` em chamadas sem streaming.
+    Defina no llm/.env:  QWEN_ENABLE_THINKING=false   (ou true)
+    Sem a variável, nada é enviado (Ollama/vLLM/OpenRouter não precisam).
+    """
+    if not model or 'qwen' not in model.lower():
+        return {}
+    config = load_env_config()
+    raw = os.environ.get("QWEN_ENABLE_THINKING") or config.get("QWEN_ENABLE_THINKING")
+    if raw is None or str(raw).strip() == "":
+        return {}
+    return {"enable_thinking": str(raw).strip().lower() in ("1", "true", "yes", "on")}
+
+
+def to_chat_completions_url(url: str) -> str:
+    """Aceita base (.../v1) ou endpoint completo (.../v1/chat/completions)."""
+    if not url:
+        return url
+    url = url.rstrip('/')
+    return url if url.endswith('/chat/completions') else url + '/chat/completions'

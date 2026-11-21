@@ -1,0 +1,286 @@
+{
+  "metadata": {
+    "version": "2.0.0",
+    "generator": "scripts/normalized_schemas.py (desenho manual, 3FN)",
+    "derived_from": "medicare1/schema.json",
+    "tables_count": 2,
+    "relations_count": 1,
+    "normalization": {
+      "functional_dependencies": [
+        {
+          "fd": "NPI -> NPPES_PROVIDER_FIRST_NAME, NPPES_PROVIDER_LAST_ORG_NAME, NPPES_PROVIDER_CITY, NPPES_PROVIDER_STATE, SPECIALTY_DESC, DESCRIPTION_FLAG",
+          "evidence": "640.119 NPIs, 0 conflitos; (NPI, DRUG_NAME, GENERIC_NAME) único nas 8.645.072 linhas (dependência PARCIAL da chave (NPI, DRUG_NAME, GENERIC_NAME) -> viola 2FN)"
+        }
+      ],
+      "rejected": [
+        {
+          "fd": "DRUG_NAME -> GENERIC_NAME",
+          "evidence": "50 de 1.655 nomes com mais de um genérico (ex.: FAMOTIDINE, INSULIN SYRINGE); por isso GENERIC_NAME faz parte da chave e não há tabela Drug"
+        },
+        {
+          "fd": "NPPES_PROVIDER_CITY -> NPPES_PROVIDER_STATE",
+          "evidence": "nome de cidade não identifica cidade (ex.: Springfield em vários estados)"
+        }
+      ],
+      "derived_attributes": [
+        {
+          "attrs": "Calculation_3170826185336909, Calculation_3170826185505725, Calculation_7130826185400024, Calculation_9030826185528129, Calculation_6710826185428006, Avg Day Supply/Bene (bin)",
+          "from": "medidas da própria linha (TOTAL_DAY_SUPPLY, TOTAL_DRUG_COST, BENE_COUNT)",
+          "note": "campos calculados do Tableau; mantidos em Prescription."
+        }
+      ]
+    }
+  },
+  "tables": [
+    {
+      "id": "table_1",
+      "name": "Provider",
+      "type": "entity",
+      "fields": [
+        {
+          "name": "NPI",
+          "type": "INTEGER",
+          "constraints": {
+            "nullable": false,
+            "primary_key": true
+          },
+          "description": "National Provider Identifier of the prescriber"
+        },
+        {
+          "name": "NPPES_PROVIDER_FIRST_NAME",
+          "type": "VARCHAR(20)",
+          "constraints": {
+            "nullable": true
+          },
+          "description": "First name of the prescriber"
+        },
+        {
+          "name": "NPPES_PROVIDER_LAST_ORG_NAME",
+          "type": "VARCHAR(67)",
+          "constraints": {
+            "nullable": true
+          },
+          "description": "Last name of the prescriber (or organization name)"
+        },
+        {
+          "name": "NPPES_PROVIDER_CITY",
+          "type": "VARCHAR(28)",
+          "constraints": {
+            "nullable": false
+          },
+          "description": "City of the prescriber as registered in NPPES"
+        },
+        {
+          "name": "NPPES_PROVIDER_STATE",
+          "type": "VARCHAR(2)",
+          "constraints": {
+            "nullable": false
+          },
+          "description": "Two-letter state code of the prescriber"
+        },
+        {
+          "name": "SPECIALTY_DESC",
+          "type": "VARCHAR(65)",
+          "constraints": {
+            "nullable": false
+          },
+          "description": "Medical specialty of the prescriber"
+        },
+        {
+          "name": "DESCRIPTION_FLAG",
+          "type": "VARCHAR(1)",
+          "constraints": {
+            "nullable": false
+          },
+          "description": "Source of the prescriber specialty description ('S' = derived from Medicare claims, 'T' = from the NPPES taxonomy)"
+        }
+      ]
+    },
+    {
+      "id": "table_2",
+      "name": "Prescription",
+      "type": "entity",
+      "fields": [
+        {
+          "name": "NPI",
+          "type": "INTEGER",
+          "constraints": {
+            "nullable": false,
+            "primary_key": true,
+            "foreign_key": true
+          },
+          "description": "References Provider.NPI. National Provider Identifier of the prescriber"
+        },
+        {
+          "name": "DRUG_NAME",
+          "type": "VARCHAR(30)",
+          "constraints": {
+            "nullable": false,
+            "primary_key": true
+          },
+          "description": "Name of the drug as dispensed (brand or generic name)"
+        },
+        {
+          "name": "GENERIC_NAME",
+          "type": "VARCHAR(30)",
+          "constraints": {
+            "nullable": false,
+            "primary_key": true
+          },
+          "description": "Generic (chemical) name of the drug"
+        },
+        {
+          "name": "BENE_COUNT",
+          "type": "INTEGER",
+          "constraints": {
+            "nullable": false
+          },
+          "description": "Number of distinct Medicare Part D beneficiaries who received the drug from this prescriber"
+        },
+        {
+          "name": "BENE_COUNT_GE65",
+          "type": "INTEGER",
+          "constraints": {
+            "nullable": true
+          },
+          "description": "Number of distinct beneficiaries aged 65 or older; null when suppressed"
+        },
+        {
+          "name": "BENE_COUNT_GE65_REDACT_FLAG",
+          "type": "VARCHAR(1)",
+          "constraints": {
+            "nullable": true
+          },
+          "description": "Suppression flag for BENE_COUNT_GE65 ('*' = suppressed because fewer than 11 beneficiaries); null when not suppressed"
+        },
+        {
+          "name": "Calculation_3170826185336909",
+          "type": "DECIMAL(18,15)",
+          "constraints": {
+            "nullable": false
+          },
+          "description": "Tableau calculated field: average day supply per beneficiary (TOTAL_DAY_SUPPLY / BENE_COUNT)"
+        },
+        {
+          "name": "Calculation_3170826185505725",
+          "type": "DECIMAL(20,10)",
+          "constraints": {
+            "nullable": false
+          },
+          "description": "Tableau calculated field: drug cost per beneficiary (equals TOTAL_DRUG_COST / BENE_COUNT for most generic drugs; a quarter of that value for some brand drugs)"
+        },
+        {
+          "name": "Calculation_7130826185400024",
+          "type": "DECIMAL(20,10)",
+          "constraints": {
+            "nullable": false
+          },
+          "description": "Tableau calculated field: total drug cost per beneficiary (TOTAL_DRUG_COST / BENE_COUNT)"
+        },
+        {
+          "name": "Calculation_9030826185528129",
+          "type": "DECIMAL(20,10)",
+          "constraints": {
+            "nullable": false
+          },
+          "description": "Tableau calculated field: drug cost per day of supply (TOTAL_DRUG_COST / TOTAL_DAY_SUPPLY; a quarter of that value for some brand drugs)"
+        },
+        {
+          "name": "GE65_REDACT_FLAG",
+          "type": "VARCHAR(1)",
+          "constraints": {
+            "nullable": true
+          },
+          "description": "Suppression flag for the 65+ claim, day-supply and cost measures; null when not suppressed"
+        },
+        {
+          "name": "Number of Records",
+          "type": "INTEGER",
+          "constraints": {
+            "nullable": false
+          },
+          "description": "Tableau extract row-count artifact, always 1 per row"
+        },
+        {
+          "name": "TOTAL_CLAIM_COUNT",
+          "type": "INTEGER",
+          "constraints": {
+            "nullable": false
+          },
+          "description": "Number of Part D claims, including refills, for the drug"
+        },
+        {
+          "name": "TOTAL_CLAIM_COUNT_GE65",
+          "type": "INTEGER",
+          "constraints": {
+            "nullable": true
+          },
+          "description": "Number of claims for beneficiaries aged 65 or older"
+        },
+        {
+          "name": "TOTAL_DAY_SUPPLY",
+          "type": "INTEGER",
+          "constraints": {
+            "nullable": false
+          },
+          "description": "Total days of supply dispensed across all claims"
+        },
+        {
+          "name": "TOTAL_DAY_SUPPLY_GE65",
+          "type": "INTEGER",
+          "constraints": {
+            "nullable": true
+          },
+          "description": "Total days of supply for beneficiaries aged 65 or older"
+        },
+        {
+          "name": "TOTAL_DRUG_COST",
+          "type": "DECIMAL(12,2)",
+          "constraints": {
+            "nullable": false
+          },
+          "description": "Total amount paid for the drug across all claims, in US dollars"
+        },
+        {
+          "name": "TOTAL_DRUG_COST_GE65",
+          "type": "DECIMAL(12,2)",
+          "constraints": {
+            "nullable": true
+          },
+          "description": "Total drug cost for beneficiaries aged 65 or older, in US dollars"
+        },
+        {
+          "name": "Calculation_6710826185428006",
+          "type": "INTEGER",
+          "constraints": {
+            "nullable": false
+          },
+          "description": "Tableau calculated 0/1 flag (meaning not documented in the source)"
+        },
+        {
+          "name": "Avg Day Supply/Bene (bin)",
+          "type": "INTEGER",
+          "constraints": {
+            "nullable": false
+          },
+          "description": "Tableau bin of the average day supply per beneficiary (floor of Calculation_3170826185336909 / 10)"
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "id": "ref_1",
+      "type": "many-to-one",
+      "from": {
+        "table": "Prescription",
+        "field": "NPI"
+      },
+      "to": {
+        "table": "Provider",
+        "field": "NPI"
+      }
+    }
+  ],
+  "rules": []
+}

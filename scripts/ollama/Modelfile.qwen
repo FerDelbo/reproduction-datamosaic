@@ -1,0 +1,14 @@
+# Alias do Qwen para o experimento DataMosaic.
+#
+# Por que existe: a API OpenAI-compatível do Ollama (/v1) NÃO aceita num_ctx por requisição,
+# e o contexto padrão do Ollama (2k-4k tokens, conforme a versão) TRUNCA EM SILÊNCIO os prompts
+# do experimento (até ~28k tokens no CommonGovernment normalizado). Fixar o contexto aqui
+# garante que o documento inteiro chegue ao modelo.
+#
+# Uso (no servidor):
+#   ollama pull qwen2.5:32b
+#   ollama create qwen2.5-32b-32k -f scripts/ollama/Modelfile.qwen
+#   (para outro tamanho, troque o FROM e o nome do alias; o nome precisa conter "qwen")
+FROM qwen2.5:32b
+PARAMETER num_ctx 32768
+PARAMETER temperature 0

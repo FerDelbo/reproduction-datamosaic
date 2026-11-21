@@ -51,6 +51,24 @@
     "table": "Corporations"
   },
   {
+    "name": "Medicare1/doc1",
+    "schema": "dataset/medicare1/schema.json",
+    "docs": [
+      "dataset/medicare1/docs/doc1.txt"
+    ],
+    "answer": "dataset/medicare1/answer.json",
+    "table": "Medicare1"
+  },
+  {
+    "name": "Medicare1/doc2",
+    "schema": "dataset/medicare1/schema.json",
+    "docs": [
+      "dataset/medicare1/docs/doc2.txt"
+    ],
+    "answer": "dataset/medicare1/answer2.json",
+    "table": "Medicare1"
+  },
+  {
     "name": "CommonGovernment_Normalized/doc1",
     "schema": "dataset/CommonGovernment/schema_commongov_normalized.json",
     "docs": [
@@ -75,19 +93,19 @@
     "answer": null
   },
   {
-    "name": "Corporations_1_normalized/doc1",
-    "schema": "dataset/Corporations_1/schema_corporations_normalized.json",
+    "name": "Medicare1_Normalized/doc1",
+    "schema": "dataset/medicare1/schema_medicare_normalized.json",
     "docs": [
-      "dataset/Corporations_1/docs/doc1.txt"
+      "dataset/medicare1/docs/doc1.txt"
     ],
-    "answer": "dataset/Corporations_1/answer_normalized_Marginize.json"
+    "answer": "dataset/medicare1/answer_normalized.json"
   },
   {
-    "name": "Corporations_1_normalized/doc2",
-    "schema": "dataset/Corporations_1/schema_corporations_normalized.json",
+    "name": "Medicare1_Normalized/doc2",
+    "schema": "dataset/medicare1/schema_medicare_normalized.json",
     "docs": [
-      "dataset/Corporations_1/docs/doc2.txt"
+      "dataset/medicare1/docs/doc2.txt"
     ],
-    "answer": "dataset/Corporations_1/answer2_normalized.json"
+    "answer": "dataset/medicare1/answer2_normalized.json"
   }
 ]

@@ -83,10 +83,11 @@ class BaseExtractor:
             }
         
         elif 'qwen' in model_lower:
-            print("qwen")
+            # Lê do llm/.env (igual ao ramo padrão); variável exportada no shell tem prioridade.
+            env_config = load_env_config()
             return {
-                'api_base': _normalize_base_url(os.getenv("QWEN_URL")),
-                'api_key': os.getenv("QWEN_KEY")
+                'api_base': _normalize_base_url(os.getenv("QWEN_URL") or env_config.get("QWEN_URL")),
+                'api_key': os.getenv("QWEN_KEY") or env_config.get("QWEN_KEY")
             }
         
         else:

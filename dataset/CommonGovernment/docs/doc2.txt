@@ -1,0 +1,54 @@
+CONTRACT DATA QUALITY - TICKET DQ-2291
+Queue: Procurement analytics / extract defects
+Opened by: reporting analyst, budget office
+Assigned to: data steward, acquisition systems
+
+---- Original report ----
+
+Three lines in the FPDS Tableau extract are breaking our spend dashboard. Two of them are from Veterans Affairs and one from Justice. I am pasting what each line actually contains, so you can tell me what is a defect and what is just how the data is. Line numbers are the extract line numbers; please use them as the record id when you answer, the extract has no other key.
+
+General reminder for whoever picks this up: in this extract an empty field, and a field that literally contains the word null, both mean the value is missing. I am writing "blank" for those below. That is different from a field that contains 0.
+
+LINE 1 - VA, BPA call
+
+Awarding agency DEPARTMENT OF VETERANS AFFAIRS (short name VA), agency code 36, generic code 36, agency description DEPARTMENT OF VETERANS AFFAIRS. Bureau 00, VETERANS AFFAIRS, DEPARTMENT OF (yes, the bureau name is the department name inverted). Awarding agency identifier 3600. Contracting office 260-NETWORK CONTRACT OFFICE 20, state WA, office agency id 3600.
+Award type BPA CALL, award type code A, award type key 1, contract action type A. Call PIID VA687C00008, which is also the primary contract PIID. Contract number VA260BP0003, the blanket purchase agreement, which is also the referenced IDV: IDV agency id 3600, IDV PIID VA260BP0003, who can use ONLY MY AGENCY.
+Vendor ROCHE DIAGNOSTICS CORPORATION, DUNS 001824663, size determination O.
+NAICS 423450, MEDICAL, DENTAL, AND HOSPITAL EQUIP (truncated in the extract). PSC 6630, short description CHEMICAL ANALYSIS INSTRUMENTS, full description 6630 (CHEMICAL ANALYSIS INSTRUMENTS), duplicated psc code 6630, PSC key -1653004078. Category INDUSTRIAL PRODUCTS & SERVICES / TEST & MEASUREMENT SUPPLIES.
+Signed 2009-10-01 00:00:00 (text date and timestamp identical), fiscal year 2010, quarter 1.
+Money: base and all options 0, but base and exercised options 2.19e+05 - so the exercised value is larger than the "all options" value, which should be impossible. Obligated 2.19e+05, non-GSA dollars 2.19e+05; FTS, GSA, other-GSA, GWAC and PBS dollars all 0.
+Funding: this is the main problem. The funding agency code is blank and the funding agency name is blank. Only the funding agency key is populated: 1300229226. Our dashboard groups by funding agency name, so the line drops out.
+Both environmental flags read -1. Secondary obligated-amount field 0. Housekeeping: Number of Records 1, ase rowid 0, count fetched 87990, count total 87990.
+
+LINE 15 - VA, same BPA, negative amount
+
+Same agency, bureau, contracting office, award type (BPA CALL, A, key 1, action type A), vendor (ROCHE DIAGNOSTICS CORPORATION, DUNS 001824663, size O), NAICS (423450, MEDICAL, DENTAL, AND HOSPITAL EQUIP) and the same BPA VA260BP0003 as line 1 - contract number VA260BP0003, IDV agency id 3600, IDV PIID VA260BP0003, ONLY MY AGENCY. Awarding identifier 3600, office agency id 3600, agency code 36, generic code 36, short name VA, description DEPARTMENT OF VETERANS AFFAIRS, bureau 00 VETERANS AFFAIRS, DEPARTMENT OF, office 260-NETWORK CONTRACT OFFICE 20, WA.
+Differences: call PIID VA692C95004 (also the primary contract PIID). Different product: PSC Q301, short description LABORATORY TESTING SERVICES, full description Q301 (MEDICAL- LABORATORY TESTING), psc code Q301, PSC key -1652973768, category MEDICAL / MEDICAL EQUIPMENT AND ACCESSORIES AND SUPPLIES.
+Signed 2009-12-28 00:00:00, fiscal year 2010, quarter 1.
+Money: base and all options 0; base and exercised options -2330.76; obligated -2330.76; non-GSA dollars -2330.76. FTS, GSA, other-GSA, GWAC and PBS are 0. A negative obligation is a deobligation, i.e. money given back, so this is probably fine, but the dashboard shows it as negative spend.
+Funding: same as line 1 - funding agency code blank, funding agency name blank, funding agency key 1300229226.
+Environmental flags -1 and -1. Secondary obligated-amount field 0. Number of Records 1, ase rowid 0, count fetched 87990, count total 87990.
+
+LINE 8214233 - Justice, purchase order
+
+Awarding agency DEPARTMENT OF JUSTICE, short name DOJ, agency code 15, generic code 15, description DEPARTMENT OF JUSTICE. Bureau 01, OFFICES, BOARDS AND DIVISIONS. Awarding agency identifier 1501. The contracting office name arrives with a broken HTML entity, exactly as ENVIRONMENTAL amp;NATURAL RESOURCES DIVISION; state DC; office agency id 1501.
+Award type PURCHASE ORDER, award type code B, key 2, contract action type B. PIID DJJ14WENR010056, also the primary contract PIID.
+Here the blanks pile up. The contract number field literally says null. The referenced IDV PIID also literally says null, and the IDV agency id is empty. The "who can use" text is empty too. A purchase order is not issued under an IDV, so I suspect all four are legitimately missing, but please confirm.
+Vendor: COLLINS AND NULL APPRAISALS INC, DUNS 804412112, size determination S (small). Before anyone asks - that is the real company name. The word NULL in it is a surname, not a missing value, and our cleaning script must stop deleting it.
+NAICS 541199, ALL OTHER LEGAL SERVICES. PSC R424, short description cut as SUPPORT- PROFESSIONAL: EXPERT WITNE, full description R424 (SUPPORT- PROFESSIONAL: EXPERT WITNESS), psc code R424, PSC key -1652957848. Category PROFESSIONAL SERVICES / LEGAL SERVICES.
+Signed 2014-01-28 00:00:00, fiscal year 2014, quarter 2.
+Money: base and all options 8.04e+04, base and exercised options 8.04e+04, obligated 8.04e+04, non-GSA 8.04e+04 ($80,400). FTS, GSA, other-GSA, GWAC and PBS 0.
+Funding is complete on this one: DEPARTMENT OF JUSTICE, funding agency code 15, funding agency key 1300227046.
+EPA flag 5, recovered-material flag 3. Secondary obligated-amount field 0. Number of Records 1, ase rowid 0, count fetched 60800, count total 60800.
+
+---- Comment from data steward ----
+
+Thanks, this is a clear report. Answers:
+1. Lines 1 and 15: the blank funding agency code and name are a known FPDS gap for VA actions from that period - the key 1300229226 was loaded but the lookup never ran. Do NOT fill in "DEPARTMENT OF VETERANS AFFAIRS" by hand; leave both blank and group those lines under "unknown funder" on the dashboard. The negative -2330.76 on line 15 is a legitimate deobligation.
+2. Line 1, exercised larger than all-options: source defect, keep the values as they are and flag them.
+3. Line 8214233: correct, contract number, IDV agency id, IDV PIID and who-can-use are all genuinely missing for a stand-alone purchase order. Keep them blank. The amp; in the office name stays as received.
+4. COLLINS AND NULL APPRAISALS INC: agreed, fixed the cleaning script.
+
+---- Comment from reporting analyst ----
+
+One more for the same pattern, but please do not mix it into this ticket: extract line 121, an Air Force delivery order with TRW INC (DUNS 614227643), obligated -20959 under F3365798D2061, signed 2009-10-27, whose who-can-use field literally says null. Wright-Patterson's analysts own that one and opened their own ticket, DQ-2304. Closing DQ-2291 with the three lines above.

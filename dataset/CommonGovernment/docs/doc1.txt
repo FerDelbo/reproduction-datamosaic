@@ -1,0 +1,59 @@
+OFFICE OF INSPECTOR GENERAL - CONTRACT DATA RELIABILITY REVIEW
+Working paper WP-DR-14 / Tracing of sampled FPDS extract lines to source
+Status: draft for supervisory review
+
+Purpose and conventions
+
+This working paper documents the tracing of four lines sampled from the Tableau extract of the Federal Procurement Data System that the audit team received in September. Each sampled line is referred to below by its line number in the extract (32, 33, 100 and 46303); we use that number as the record identifier throughout, because the extract itself carries no reliable unique key.
+
+A few conventions of the extract need to be stated up front, because they look like errors and mostly are not:
+- Text fields come padded with trailing blanks to a fixed width. We quote them without the padding.
+- Dollar figures are exported in whatever format the engine chose, so the same column can show 722928 on one line and 2.068e+04 on the next. We quote them exactly as exported.
+- Every line carries Tableau housekeeping columns: the "Number of Records" counter, an internal ase rowid, and a pair of fetch counters (count fetched / count total). They are artifacts of the extract, not procurement data, but they are part of the line and we record them.
+- The two columns labelled as EPA-designated-product and recovered-material "flags" are documented as yes/no indicators. In this extract they hold values such as 5, 3 and -1. We record what is there and do not reinterpret it.
+- Signed dates appear twice on each line (a text date and a full date-time); in all four lines the two agree to the second. Fiscal year and quarter are the federal fiscal calendar, which starts on 1 October.
+
+A. Department of the Navy - two delivery orders on the same day (lines 32 and 33)
+
+Lines 32 and 33 are twins. Both are delivery orders placed by the DEPARTMENT OF NAVY on 2009-10-01 00:00:00, the first day of fiscal year 2010 (quarter 1), against the same indefinite-delivery contract, with the same contractor. Everything below applies to both lines unless stated otherwise.
+
+Awarding side. Agency name DEPARTMENT OF NAVY, short name NAVY, agency code 17. The generic agency code column also reads 17, and the agency description column repeats DEPARTMENT OF NAVY. Bureau code 00, bureau name DEPT OF THE NAVY. The awarding agency identifier is 9700 (the Department of Defense prefix, not the Navy's own 17 - this is normal for military services). The contracting office is NAV FAC ENGINEERING CMD WASHINGTON in DC, and the agency owning that office is coded 1700.
+
+Instrument. Award type DELIVERY ORDER, award type code C, award type key 3; the contract action type code is also C. The contract number field holds N4008007D0374, which is the parent IDV itself: the referenced IDV has agency id 9700 and PIID N4008007D0374, and its "who can use" text reads ONLY MY AGENCY.
+
+Contractor. EMCOR GOVERNMENT SERVICES, INC., DUNS 858888761, business size determination O (other than small).
+
+Classification. NAICS 561210, FACILITIES SUPPORT SERVICES. Product/service code C111; the short PSC description was exported HTML-escaped and cut at 35 characters, exactly as "BLDGS  AMP; FAC / ADMIN  AMP; SVC B" (note the doubled spaces), while the full PSC description is the clean "C111 (BLDGS & FAC / ADMIN & SVC BLDGS)". The duplicated psc code column also reads C111, and the PSC key is the negative number -1652995888. Category FACILITIES & CONSTRUCTION, sub-category CONSTRUCTION RELATED SERVICES.
+
+Funding. Funded by the DEPARTMENT OF NAVY itself: funding agency code 17, funding agency key 1300227316.
+
+Housekeeping. Number of Records 1; ase rowid 0; count fetched 87990 and count total 87990. EPA-designated-product flag 5, recovered-material flag 3. The secondary obligated-amount field is 0.
+
+What differs between the two lines is only the order and its value:
+- Line 32: order PIID 7168, which is also the primary contract PIID 7168. Base and all options 2.068e+04, base and exercised options 2.068e+04, obligated 2.068e+04 (i.e. $20,680), all of it non-GSA money (non-GSA dollars 2.068e+04).
+- Line 33: order PIID 7169, primary contract PIID 7169. Base and all options 1.705e+04, base and exercised options 1.705e+04, obligated 1.705e+04 ($17,050), non-GSA dollars 1.705e+04.
+On both lines the FTS, GSA, other-GSA, GWAC and PBS dollar columns are 0.
+
+Reviewer note: two orders for different amounts with consecutive PIIDs, same day, same contractor. This is consistent with routine task orders under a facilities-support IDV and does not suggest splitting.
+
+B. Electricity from NSTAR through GSA's area-wide contract (lines 100 and 46303)
+
+These two lines come from different departments, more than a year apart, but buy the same thing from the same supplier through the same GSA contract. They are the reason this working paper exists: the same contract number GS00P08BSD0574 appears with two different awarding agencies.
+
+Line 100 - General Services Administration.
+Agency GENERAL SERVICES ADMINISTRATION, short name GSA, agency code 47, generic code 47, agency description GENERAL SERVICES ADMINISTRATION. Bureau 40, PUBLIC BUILDINGS SERVICE. Awarding agency identifier 4740; contracting office GSA/PUBLIC BUILDINGS SERVICE in MA, office agency id 4740. Award type DELIVERY ORDER (code C, key 3), contract action type C. Order PIID GSP0110BW0016, which is also the primary contract PIID. Contract number GS00P08BSD0574, which is the referenced IDV (IDV agency id 4740, IDV PIID GS00P08BSD0574, who can use: ALL AGENCIES). Signed 2009-11-02 00:00:00, fiscal year 2010, quarter 1.
+Contractor NSTAR ELECTRIC COMPANY, DUNS 006951552, size determination O. NAICS 221112, whose name was cut at 35 characters in the extract and reads FOSSIL FUEL ELECTRIC POWER GENERATI. PSC S112, short description ELECTRIC SERVICES, full description S112 (UTILITIES- ELECTRIC), duplicated psc code S112, PSC key -1653005308. Category FACILITIES & CONSTRUCTION, sub-category FACILITY RELATED SERVICES.
+Money: base and all options 1736712; base and exercised options 722928; obligated on this action 125712. The whole 125712 sits in the PBS dollar column; the non-GSA, FTS, GSA, other-GSA and GWAC columns are 0. Funded by GENERAL SERVICES ADMINISTRATION, funding agency code 47, funding agency key 1300229616.
+Housekeeping: Number of Records 1, ase rowid 0, count fetched 85520, count total 85520. EPA flag 5, recovered-material flag -1. Secondary obligated-amount field 0.
+
+Line 46303 - Department of Homeland Security / FEMA.
+Agency DEPARTMENT OF HOMELAND SECURITY, short name DHS, agency code 70, generic code 70, agency description DEPARTMENT OF HOMELAND SECURITY. Bureau 22, FEDERAL EMERGENCY MANAGEMENT AGENCY. Awarding agency identifier 7022; contracting office MT. WEATHER SECTION in VA, office agency id 7022. Award type DELIVERY ORDER (code C, key 3), contract action type C. Order PIID HSFEMW11J0012, also the primary contract PIID. Contract number GS00P08BSD0574 - GSA's contract, so the referenced IDV agency id is GSA's 4740, not a DHS code; IDV PIID GS00P08BSD0574, who can use: ALL AGENCIES. Signed 2010-11-08 00:00:00, which falls in fiscal year 2011, quarter 1.
+Same contractor and classification as line 100: NSTAR ELECTRIC COMPANY, DUNS 006951552, size O; NAICS 221112 (FOSSIL FUEL ELECTRIC POWER GENERATI); PSC S112, ELECTRIC SERVICES, S112 (UTILITIES- ELECTRIC), PSC key -1653005308; FACILITIES & CONSTRUCTION / FACILITY RELATED SERVICES.
+Money: base and all options 1e+05, base and exercised options 1e+05, obligated 1e+05 - one hundred thousand dollars. Oddly, the 1e+05 is booked in the PBS dollar column even though the buyer is FEMA; non-GSA dollars are 0, and FTS, GSA, other-GSA and GWAC are 0. Funded by DEPARTMENT OF HOMELAND SECURITY, funding agency code 70, funding agency key 1300232916.
+Housekeeping: this is the only sampled line where the artifacts are not the usual ones. Number of Records 1, but ase rowid 6895069, and both count fetched and count total are 0. EPA flag 5, recovered-material flag 3. Secondary obligated-amount field 0.
+
+Conclusion for this section: no exception. The reuse of GS00P08BSD0574 by DHS is expected for a GSA area-wide utility contract open to ALL AGENCIES; the PBS coding of FEMA money is a classification quirk we will mention in the report but not as a finding.
+
+C. Lines considered and not traced
+
+For completeness: the sample frame also offered a third Navy order under N4008007D0374 and a later NSTAR modification under GS00P08BSD0574. Neither was selected by the random draw, and neither is part of this working paper.

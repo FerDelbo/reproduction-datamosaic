@@ -1,0 +1,240 @@
+{
+  "AwardType": [
+    {
+      "award_type_code": "A",
+      "award_type": "BPA CALL",
+      "award_type_key": 1
+    },
+    {
+      "award_type_code": "B",
+      "award_type": "PURCHASE ORDER",
+      "award_type_key": 2
+    }
+  ],
+  "Bureau": [
+    {
+      "agency_code": "36",
+      "bureau_code": "00",
+      "bureau_name": "VETERANS AFFAIRS, DEPARTMENT OF"
+    },
+    {
+      "agency_code": "15",
+      "bureau_code": "01",
+      "bureau_name": "OFFICES, BOARDS AND DIVISIONS"
+    }
+  ],
+  "FundingDepartment": [
+    {
+      "code": "36",
+      "short_name": "VA",
+      "description": "DEPARTMENT OF VETERANS AFFAIRS"
+    },
+    {
+      "code": "15",
+      "short_name": "DOJ",
+      "description": "DEPARTMENT OF JUSTICE"
+    }
+  ],
+  "FundingAgency": [
+    {
+      "funding_agency_key": 1300229226,
+      "funding_agency": null,
+      "funding_agency_name": null,
+      "code": "36"
+    },
+    {
+      "funding_agency_key": 1300227046,
+      "funding_agency": "15",
+      "funding_agency_name": "DEPARTMENT OF JUSTICE",
+      "code": "15"
+    }
+  ],
+  "Category": [
+    {
+      "level2_category": "TEST & MEASUREMENT SUPPLIES",
+      "level1_category": "INDUSTRIAL PRODUCTS & SERVICES"
+    },
+    {
+      "level2_category": "MEDICAL EQUIPMENT AND ACCESSORIES AND SUPPLIES",
+      "level1_category": "MEDICAL"
+    },
+    {
+      "level2_category": "LEGAL SERVICES",
+      "level1_category": "PROFESSIONAL SERVICES"
+    }
+  ],
+  "ProductServiceCode": [
+    {
+      "psc_code": "6630",
+      "prod_or_serv_code": "6630",
+      "prod_or_serv_code_desc": "CHEMICAL ANALYSIS INSTRUMENTS",
+      "psc_key": -1653004078,
+      "psc_code_description": "6630 (CHEMICAL ANALYSIS INSTRUMENTS)",
+      "level2_category": "TEST & MEASUREMENT SUPPLIES"
+    },
+    {
+      "psc_code": "Q301",
+      "prod_or_serv_code": "Q301",
+      "prod_or_serv_code_desc": "LABORATORY TESTING SERVICES",
+      "psc_key": -1652973768,
+      "psc_code_description": "Q301 (MEDICAL- LABORATORY TESTING)",
+      "level2_category": "MEDICAL EQUIPMENT AND ACCESSORIES AND SUPPLIES"
+    },
+    {
+      "psc_code": "R424",
+      "prod_or_serv_code": "R424",
+      "prod_or_serv_code_desc": "SUPPORT- PROFESSIONAL: EXPERT WITNE",
+      "psc_key": -1652957848,
+      "psc_code_description": "R424 (SUPPORT- PROFESSIONAL: EXPERT WITNESS)",
+      "level2_category": "LEGAL SERVICES"
+    }
+  ],
+  "Naics": [
+    {
+      "naics_code": "423450",
+      "naics_name": "MEDICAL, DENTAL, AND HOSPITAL EQUIP"
+    },
+    {
+      "naics_code": "541199",
+      "naics_name": "ALL OTHER LEGAL SERVICES"
+    }
+  ],
+  "ReferencedIDV": [
+    {
+      "refidvid_agencyid": "3600",
+      "refidvid_piid": "VA260BP0003",
+      "whocanuse": "ONLY MY AGENCY"
+    }
+  ],
+  "Contract": [
+    {
+      "RecordID": 1,
+      "Number of Records": 1,
+      "a_aid_acontid_agencyid": "3600",
+      "a_aid_acontid_piid": "VA687C00008",
+      "ag_name": "DEPARTMENT OF VETERANS AFFAIRS",
+      "agency_code": "36",
+      "ase_rowid": 0,
+      "award_type_code": "A",
+      "baseandalloptionsvalue": 0.0,
+      "baseandexercisedoptionsvalue": 219000.0,
+      "bureau_code": "00",
+      "cd_contactiontype": "A",
+      "co_name": "260-NETWORK CONTRACT OFFICE 20",
+      "co_state": "WA",
+      "contract_num": "VA260BP0003",
+      "contract_signeddate": "2009-10-01 00:00:00",
+      "contractingofficeagencyid": "3600",
+      "count_fetched": 87990,
+      "count_total": 87990,
+      "fk_epa_des_prod": -1,
+      "fk_rec_mat": -1,
+      "ftsdollar": 0.0,
+      "funding_agency_key": 1300229226,
+      "gsadollar": 0.0,
+      "gsaotherdollar": 0.0,
+      "gwacs": 0.0,
+      "naics_code": "423450",
+      "nongsadollar": 219000.0,
+      "obligatedamount": 219000.0,
+      "obligatedamount_1": 0,
+      "pbsdollar": 0.0,
+      "primary_contract_piid": "VA687C00008",
+      "psc_code": "6630",
+      "quarter": "1",
+      "refidvid_agencyid": "3600",
+      "refidvid_piid": "VA260BP0003",
+      "signeddate": "2009-10-01 00:00:00",
+      "vend_contoffbussizedeterm": "O",
+      "vend_dunsnumber": "001824663",
+      "vend_vendorname": "ROCHE DIAGNOSTICS CORPORATION",
+      "year": "2010"
+    },
+    {
+      "RecordID": 15,
+      "Number of Records": 1,
+      "a_aid_acontid_agencyid": "3600",
+      "a_aid_acontid_piid": "VA692C95004",
+      "ag_name": "DEPARTMENT OF VETERANS AFFAIRS",
+      "agency_code": "36",
+      "ase_rowid": 0,
+      "award_type_code": "A",
+      "baseandalloptionsvalue": 0.0,
+      "baseandexercisedoptionsvalue": -2330.76,
+      "bureau_code": "00",
+      "cd_contactiontype": "A",
+      "co_name": "260-NETWORK CONTRACT OFFICE 20",
+      "co_state": "WA",
+      "contract_num": "VA260BP0003",
+      "contract_signeddate": "2009-12-28 00:00:00",
+      "contractingofficeagencyid": "3600",
+      "count_fetched": 87990,
+      "count_total": 87990,
+      "fk_epa_des_prod": -1,
+      "fk_rec_mat": -1,
+      "ftsdollar": 0.0,
+      "funding_agency_key": 1300229226,
+      "gsadollar": 0.0,
+      "gsaotherdollar": 0.0,
+      "gwacs": 0.0,
+      "naics_code": "423450",
+      "nongsadollar": -2330.76,
+      "obligatedamount": -2330.76,
+      "obligatedamount_1": 0,
+      "pbsdollar": 0.0,
+      "primary_contract_piid": "VA692C95004",
+      "psc_code": "Q301",
+      "quarter": "1",
+      "refidvid_agencyid": "3600",
+      "refidvid_piid": "VA260BP0003",
+      "signeddate": "2009-12-28 00:00:00",
+      "vend_contoffbussizedeterm": "O",
+      "vend_dunsnumber": "001824663",
+      "vend_vendorname": "ROCHE DIAGNOSTICS CORPORATION",
+      "year": "2010"
+    },
+    {
+      "RecordID": 8214233,
+      "Number of Records": 1,
+      "a_aid_acontid_agencyid": "1501",
+      "a_aid_acontid_piid": "DJJ14WENR010056",
+      "ag_name": "DEPARTMENT OF JUSTICE",
+      "agency_code": "15",
+      "ase_rowid": 0,
+      "award_type_code": "B",
+      "baseandalloptionsvalue": 80400.0,
+      "baseandexercisedoptionsvalue": 80400.0,
+      "bureau_code": "01",
+      "cd_contactiontype": "B",
+      "co_name": "ENVIRONMENTAL amp;NATURAL RESOURCES DIVISION",
+      "co_state": "DC",
+      "contract_num": null,
+      "contract_signeddate": "2014-01-28 00:00:00",
+      "contractingofficeagencyid": "1501",
+      "count_fetched": 60800,
+      "count_total": 60800,
+      "fk_epa_des_prod": 5,
+      "fk_rec_mat": 3,
+      "ftsdollar": 0.0,
+      "funding_agency_key": 1300227046,
+      "gsadollar": 0.0,
+      "gsaotherdollar": 0.0,
+      "gwacs": 0.0,
+      "naics_code": "541199",
+      "nongsadollar": 80400.0,
+      "obligatedamount": 80400.0,
+      "obligatedamount_1": 0,
+      "pbsdollar": 0.0,
+      "primary_contract_piid": "DJJ14WENR010056",
+      "psc_code": "R424",
+      "quarter": "2",
+      "refidvid_agencyid": null,
+      "refidvid_piid": null,
+      "signeddate": "2014-01-28 00:00:00",
+      "vend_contoffbussizedeterm": "S",
+      "vend_dunsnumber": "804412112",
+      "vend_vendorname": "COLLINS AND NULL APPRAISALS INC",
+      "year": "2014"
+    }
+  ]
+}

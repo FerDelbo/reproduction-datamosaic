@@ -7,9 +7,10 @@ import requests
 import time
 import json
 import logging
+import os
 from typing import Optional, List, Dict
 import llm.global_config as global_config
-from llm.utils import load_env_config, build_messages, get_llm_request_timeout, get_llm_max_retries, get_llm_retry_delay
+from llm.utils import load_env_config, build_messages, get_llm_extra_body, to_chat_completions_url, get_llm_request_timeout, get_llm_max_retries, get_llm_retry_delay
 
 logger = logging.getLogger('llm.qwen')
 
@@ -41,27 +42,15 @@ def get_answer(
     if model is None:
         model = global_config.get_model()
     
-    model_list = [
-        'qwen2.5-7b-instruct',
-        'qwen2.5-14b-instruct',
-        'qwen2.5-32b-instruct',
-        'qwen2.5-72b-instruct',
-        'qwen2.5-14b-instruct-1m',
-        'qwen2-72b-instruct',
-        'qwen-long',
-        'qwen-turbo'
-    ]
-    
-    if model not in model_list:
-        logger.warning(f"Model {model} is not supported, using default qwen-long")
-        model = 'qwen-long'
-    
+    # Sem lista fixa: o nome é repassado ao endpoint (qwen3-*, qwen2.5-*, qwen-plus, ...).
+    # A versão original trocava silenciosamente modelos fora da lista por 'qwen-long'.
+
     logger.debug(f"Using Qwen model: {model}")
     
     messages = build_messages(text, image, system_prompt, history)
     
-    api_url = config.get("QWEN_URL")
-    api_key = config.get("QWEN_KEY")
+    api_url = to_chat_completions_url(os.environ.get("QWEN_URL") or config.get("QWEN_URL"))
+    api_key = os.environ.get("QWEN_KEY") or config.get("QWEN_KEY")
     
     headers = {
         "Content-Type": "application/json",
@@ -71,6 +60,8 @@ def get_answer(
     data = {
         'model': model,
         'messages': messages,
+        'temperature': 0,
+        **get_llm_extra_body(model),
     }
     
     max_retries = get_llm_max_retries()

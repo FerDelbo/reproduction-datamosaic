@@ -1,0 +1,477 @@
+{
+  "metadata": {
+    "version": "1.0.0",
+    "generator": "CommonGovernment Database Designer",
+    "generated_at": "2026-09-14T00:00:00Z",
+    "tables_count": 1,
+    "relations_count": 0
+  },
+  "tables": [
+    {
+      "id": "table_1",
+      "name": "CommonGovernment",
+      "type": "entity",
+      "fields": [
+        {
+          "name": "RecordID",
+          "type": "INTEGER",
+          "constraints": {
+            "primary_key": true,
+            "nullable": false
+          },
+          "description": "Synthetic surrogate key — the source data has no reliable natural unique key across its 56 raw columns"
+        },
+        {
+          "name": "Number of Records",
+          "type": "INTEGER",
+          "constraints": {
+            "nullable": false
+          },
+          "description": "Tableau extract row-count artifact, typically always 1 per row"
+        },
+        {
+          "name": "a_aid_acontid_agencyid",
+          "type": "VARCHAR(4)",
+          "constraints": {
+            "nullable": false
+          },
+          "description": "Awarding agency identifier code"
+        },
+        {
+          "name": "a_aid_acontid_piid",
+          "type": "VARCHAR(50)",
+          "constraints": {
+            "nullable": false
+          },
+          "description": "Procurement Instrument Identifier (PIID) of the award/contract"
+        },
+        {
+          "name": "ag_name",
+          "type": "VARCHAR(50)",
+          "constraints": {
+            "nullable": false
+          },
+          "description": "Full name of the awarding agency"
+        },
+        {
+          "name": "agency_code",
+          "type": "VARCHAR(2)",
+          "constraints": {
+            "nullable": false
+          },
+          "description": "Numeric code of the awarding agency"
+        },
+        {
+          "name": "ase_rowid",
+          "type": "INTEGER",
+          "constraints": {
+            "nullable": false
+          },
+          "description": "Internal Tableau extract row id (source data quality: often constant/uninformative)"
+        },
+        {
+          "name": "award_type",
+          "type": "VARCHAR(21)",
+          "constraints": {
+            "nullable": false
+          },
+          "description": "Type of award (e.g., BPA CALL, DELIVERY ORDER, PURCHASE ORDER)"
+        },
+        {
+          "name": "award_type_code",
+          "type": "VARCHAR(1)",
+          "constraints": {
+            "nullable": false
+          },
+          "description": "Single-letter code for the award type"
+        },
+        {
+          "name": "award_type_key",
+          "type": "INTEGER",
+          "constraints": {
+            "nullable": false
+          },
+          "description": "Numeric key associated with the award type"
+        },
+        {
+          "name": "baseandalloptionsvalue",
+          "type": "DECIMAL(15,2)",
+          "constraints": {
+            "nullable": false
+          },
+          "description": "Dollar value of the contract including all options"
+        },
+        {
+          "name": "baseandexercisedoptionsvalue",
+          "type": "DECIMAL(15,2)",
+          "constraints": {
+            "nullable": false
+          },
+          "description": "Dollar value of the contract including only exercised options"
+        },
+        {
+          "name": "bureau_code",
+          "type": "VARCHAR(2)",
+          "constraints": {
+            "nullable": false
+          },
+          "description": "Code of the bureau within the awarding agency"
+        },
+        {
+          "name": "bureau_name",
+          "type": "VARCHAR(40)",
+          "constraints": {
+            "nullable": false
+          },
+          "description": "Name of the bureau within the awarding agency"
+        },
+        {
+          "name": "cd_contactiontype",
+          "type": "VARCHAR(1)",
+          "constraints": {
+            "nullable": true
+          },
+          "description": "Contract action type code"
+        },
+        {
+          "name": "co_name",
+          "type": "VARCHAR(44)",
+          "constraints": {
+            "nullable": true
+          },
+          "description": "Name of the contracting office"
+        },
+        {
+          "name": "co_state",
+          "type": "VARCHAR(2)",
+          "constraints": {
+            "nullable": true
+          },
+          "description": "State where the contracting office is located"
+        },
+        {
+          "name": "code",
+          "type": "VARCHAR(2)",
+          "constraints": {
+            "nullable": false
+          },
+          "description": "Generic agency-related code (source data ambiguity: overlaps with agency_code)"
+        },
+        {
+          "name": "contract_num",
+          "type": "VARCHAR(50)",
+          "constraints": {
+            "nullable": true
+          },
+          "description": "Contract number"
+        },
+        {
+          "name": "contract_signeddate",
+          "type": "VARCHAR(20)",
+          "constraints": {
+            "nullable": false
+          },
+          "description": "Date the contract was signed (stored as text in source)"
+        },
+        {
+          "name": "contractingofficeagencyid",
+          "type": "VARCHAR(4)",
+          "constraints": {
+            "nullable": false
+          },
+          "description": "Identifier of the agency owning the contracting office"
+        },
+        {
+          "name": "count_fetched",
+          "type": "INTEGER",
+          "constraints": {
+            "nullable": false
+          },
+          "description": "Tableau extract artifact: rows fetched counter"
+        },
+        {
+          "name": "count_total",
+          "type": "INTEGER",
+          "constraints": {
+            "nullable": false
+          },
+          "description": "Tableau extract artifact: total rows counter"
+        },
+        {
+          "name": "description",
+          "type": "VARCHAR(40)",
+          "constraints": {
+            "nullable": false
+          },
+          "description": "Description of the awarding agency"
+        },
+        {
+          "name": "fk_epa_des_prod",
+          "type": "INTEGER",
+          "constraints": {
+            "nullable": true
+          },
+          "description": "Flag: EPA-designated product (source data ambiguity, meaning not fully documented)"
+        },
+        {
+          "name": "fk_rec_mat",
+          "type": "INTEGER",
+          "constraints": {
+            "nullable": true
+          },
+          "description": "Flag: recovered material content (source data ambiguity)"
+        },
+        {
+          "name": "ftsdollar",
+          "type": "DECIMAL(15,2)",
+          "constraints": {
+            "nullable": false
+          },
+          "description": "Dollar amount attributed to FTS (Federal Technology Service)"
+        },
+        {
+          "name": "funding_agency",
+          "type": "VARCHAR(4)",
+          "constraints": {
+            "nullable": true
+          },
+          "description": "Code of the agency funding the award"
+        },
+        {
+          "name": "funding_agency_key",
+          "type": "INTEGER",
+          "constraints": {
+            "nullable": false
+          },
+          "description": "Numeric key of the funding agency"
+        },
+        {
+          "name": "funding_agency_name",
+          "type": "VARCHAR(40)",
+          "constraints": {
+            "nullable": true
+          },
+          "description": "Name of the agency funding the award"
+        },
+        {
+          "name": "gsadollar",
+          "type": "DECIMAL(15,2)",
+          "constraints": {
+            "nullable": false
+          },
+          "description": "Dollar amount attributed to GSA"
+        },
+        {
+          "name": "gsaotherdollar",
+          "type": "DECIMAL(15,2)",
+          "constraints": {
+            "nullable": false
+          },
+          "description": "Dollar amount attributed to other GSA programs"
+        },
+        {
+          "name": "gwacs",
+          "type": "DECIMAL(15,2)",
+          "constraints": {
+            "nullable": false
+          },
+          "description": "Dollar amount attributed to Government-Wide Acquisition Contracts"
+        },
+        {
+          "name": "level1_category",
+          "type": "VARCHAR(37)",
+          "constraints": {
+            "nullable": false
+          },
+          "description": "Top-level product/service category"
+        },
+        {
+          "name": "level2_category",
+          "type": "VARCHAR(57)",
+          "constraints": {
+            "nullable": false
+          },
+          "description": "Second-level product/service category"
+        },
+        {
+          "name": "naics_code",
+          "type": "VARCHAR(6)",
+          "constraints": {
+            "nullable": false
+          },
+          "description": "NAICS industry classification code"
+        },
+        {
+          "name": "naics_name",
+          "type": "VARCHAR(35)",
+          "constraints": {
+            "nullable": false
+          },
+          "description": "NAICS industry classification name"
+        },
+        {
+          "name": "nongsadollar",
+          "type": "DECIMAL(15,2)",
+          "constraints": {
+            "nullable": false
+          },
+          "description": "Dollar amount attributed outside GSA programs"
+        },
+        {
+          "name": "obligatedamount",
+          "type": "DECIMAL(15,2)",
+          "constraints": {
+            "nullable": false
+          },
+          "description": "Total obligated dollar amount"
+        },
+        {
+          "name": "obligatedamount_1",
+          "type": "INTEGER",
+          "constraints": {
+            "nullable": true
+          },
+          "description": "Secondary obligated-amount flag/field (source data ambiguity)"
+        },
+        {
+          "name": "pbsdollar",
+          "type": "DECIMAL(15,2)",
+          "constraints": {
+            "nullable": false
+          },
+          "description": "Dollar amount attributed to PBS (Public Buildings Service)"
+        },
+        {
+          "name": "primary_contract_piid",
+          "type": "VARCHAR(51)",
+          "constraints": {
+            "nullable": false
+          },
+          "description": "PIID of the primary/parent contract"
+        },
+        {
+          "name": "prod_or_serv_code",
+          "type": "VARCHAR(4)",
+          "constraints": {
+            "nullable": false
+          },
+          "description": "Product or Service Code (PSC)"
+        },
+        {
+          "name": "prod_or_serv_code_desc",
+          "type": "VARCHAR(35)",
+          "constraints": {
+            "nullable": true
+          },
+          "description": "Short description of the Product/Service Code"
+        },
+        {
+          "name": "psc_code",
+          "type": "VARCHAR(4)",
+          "constraints": {
+            "nullable": false
+          },
+          "description": "Product/Service Code (duplicate field in source)"
+        },
+        {
+          "name": "psc_code_description",
+          "type": "VARCHAR(100)",
+          "constraints": {
+            "nullable": false
+          },
+          "description": "Full description of the Product/Service Code"
+        },
+        {
+          "name": "psc_key",
+          "type": "INTEGER",
+          "constraints": {
+            "nullable": false
+          },
+          "description": "Numeric key of the Product/Service Code"
+        },
+        {
+          "name": "quarter",
+          "type": "VARCHAR(1)",
+          "constraints": {
+            "nullable": false
+          },
+          "description": "Fiscal quarter of the award"
+        },
+        {
+          "name": "refidvid_agencyid",
+          "type": "VARCHAR(4)",
+          "constraints": {
+            "nullable": true
+          },
+          "description": "Agency id of the referenced IDV (Indefinite Delivery Vehicle)"
+        },
+        {
+          "name": "refidvid_piid",
+          "type": "VARCHAR(34)",
+          "constraints": {
+            "nullable": true
+          },
+          "description": "PIID of the referenced parent IDV contract"
+        },
+        {
+          "name": "short_name",
+          "type": "VARCHAR(11)",
+          "constraints": {
+            "nullable": false
+          },
+          "description": "Short name/abbreviation of the agency"
+        },
+        {
+          "name": "signeddate",
+          "type": "VARCHAR(19)",
+          "constraints": {
+            "nullable": false
+          },
+          "description": "Full signed date/time of the award (stored as text in source)"
+        },
+        {
+          "name": "vend_contoffbussizedeterm",
+          "type": "VARCHAR(1)",
+          "constraints": {
+            "nullable": false
+          },
+          "description": "Contracting officer's business size determination code for the vendor"
+        },
+        {
+          "name": "vend_dunsnumber",
+          "type": "VARCHAR(9)",
+          "constraints": {
+            "nullable": false
+          },
+          "description": "Vendor DUNS number"
+        },
+        {
+          "name": "vend_vendorname",
+          "type": "VARCHAR(108)",
+          "constraints": {
+            "nullable": true
+          },
+          "description": "Vendor name"
+        },
+        {
+          "name": "whocanuse",
+          "type": "VARCHAR(50)",
+          "constraints": {
+            "nullable": true
+          },
+          "description": "Description of who is authorized to use this contract vehicle"
+        },
+        {
+          "name": "year",
+          "type": "VARCHAR(4)",
+          "constraints": {
+            "nullable": false
+          },
+          "description": "Fiscal year of the award"
+        }
+      ]
+    }
+  ],
+  "relations": [],
+  "rules": []
+}

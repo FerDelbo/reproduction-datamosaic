@@ -2,10 +2,15 @@
 """
 Avaliação ISOLADA da etapa de Entity Extraction do DataMosaic.
 
-Roda apenas o Cold Start do extrator de entidades
+Roda o Cold Start do extrator de entidades
 (modules/agents/extractor/entity_extractor.py -> EntityExtractor.extract_cold_start,
-chamado via BaseExtractor.extract), sem Verifier / Fixer / Orchestrator,
-e compara a saída com o gabarito (answer.json).
+chamado via BaseExtractor.extract), sem Fixer / Orchestrator, e compara a saída com o
+gabarito (answer.json).
+
+Com --warm-start, depois do cold start roda os detectores MCP (Verifier) sobre a extração
+e reextrai as células com violação (EntityExtractor.extract_warm_start), como o
+ParallelOrchestrator faz. Cada tabela gera DUAS linhas no metrics.csv: start=cold
+(antes da correção) e start=warm (depois); os tokens da linha warm incluem os do cold.
 
 Métricas (por tabela e agregadas por caso):
   - cell_precision / cell_recall / cell_f1  -> MESMA lógica de test_dataset_evaluate.py
@@ -22,6 +27,10 @@ Uso:
 
   # casos customizados (docs/gabarito com nomes arbitrários) definidos em JSON
   python evaluate_entity_extraction.py --config eval_cases.json --model gpt-4o-mini
+
+  # Qwen (QWEN_URL / QWEN_KEY no llm/.env), cold + warm start, sem EAE
+  python evaluate_entity_extraction.py --config eval_cases.json --model qwen2.5-72b-instruct \
+      --case 'Medicare1/*' --warm-start --no-eae
 
 Saídas (em --output-dir, padrão output/entity_eval):
   metrics.csv                 tabela acumulada (uma linha por tabela + linha __ALL__ por caso)
@@ -141,29 +150,34 @@ def _tracked_chat_openai(**kwargs):
 
 entity_mod.ChatOpenAI = _tracked_chat_openai
 
-# 2) Fallback (Markdown) usa llm.gpt -> requests.post; capturamos o 'usage' da resposta
-try:
-    import llm.gpt as _gpt
+# 2) Fallback (Markdown) e warm start usam llm.main.get_answer -> llm.gpt / llm.qwen ->
+#    requests.post; capturamos o 'usage' da resposta
+def _instrument(mod_name: str):
+    try:
+        mod = importlib.import_module(mod_name)
+        _real_post = mod.requests.post
 
-    _real_post = _gpt.requests.post
+        def _tracked_post(*args, **kwargs):
+            resp = _real_post(*args, **kwargs)
+            try:
+                usage = resp.json().get("usage") or {}
+                TRACKER.fallback_calls += 1
+                if usage:
+                    TRACKER.add(usage.get("prompt_tokens"), usage.get("completion_tokens"))
+                else:
+                    TRACKER.calls += 1
+                    TRACKER.calls_without_usage += 1
+            except Exception:
+                pass
+            return resp
 
-    def _tracked_post(*args, **kwargs):
-        resp = _real_post(*args, **kwargs)
-        try:
-            usage = resp.json().get("usage") or {}
-            TRACKER.fallback_calls += 1
-            if usage:
-                TRACKER.add(usage.get("prompt_tokens"), usage.get("completion_tokens"))
-            else:
-                TRACKER.calls += 1
-                TRACKER.calls_without_usage += 1
-        except Exception:
-            pass
-        return resp
+        mod.requests = SimpleNamespace(post=_tracked_post)
+    except Exception as e:  # pragma: no cover
+        log.warning(f"Não foi possível instrumentar {mod_name}: {e}")
 
-    _gpt.requests = SimpleNamespace(post=_tracked_post)
-except Exception as e:  # pragma: no cover
-    log.warning(f"Não foi possível instrumentar llm.gpt: {e}")
+
+for _m in ("llm.gpt", "llm.qwen", "llm.deepseek"):
+    _instrument(_m)
 
 
 # ---------------------------------------------------------------------------
@@ -296,16 +310,30 @@ def merge_documents(texts: List[str], names: List[str]) -> str:
     return "\n".join(parts)
 
 
-def run_table(extractor: BaseExtractor, schema: dict, table: str, texts: List[str],
-              doc_paths: List[Path], model: str, mode: str, fill_nulls: bool) -> Dict[str, Any]:
+def _text_inputs(texts: List[str], doc_paths: List[Path], mode: str):
     if mode == "merged":
         names = [p.name for p in doc_paths]
-        text_contents = [merge_documents(texts, names)]
-        documents = ["merged_documents"]
-    else:
-        text_contents = texts
-        documents = [str(p) for p in doc_paths]
+        return [merge_documents(texts, names)], ["merged_documents"]
+    return texts, [str(p) for p in doc_paths]
 
+
+def rows_to_dicts(rows, table_def: Dict[str, Any], fill_nulls: bool) -> List[dict]:
+    """Cópia dos valores (o warm start altera os TableRow in-place)."""
+    attr_names = [a["name"] for a in table_def.get("attributes", table_def.get("fields", []))]
+    out = []
+    for row in rows:
+        values = {k: c.value for k, c in row.cells.items() if c.value is not None}
+        if fill_nulls:
+            for a in attr_names:
+                values.setdefault(a, None)
+        out.append(values)
+    return out
+
+
+def run_table(extractor: BaseExtractor, schema: dict, table: str, texts: List[str],
+              doc_paths: List[Path], model: str, mode: str, fill_nulls: bool) -> Dict[str, Any]:
+    """Cold start de uma tabela."""
+    text_contents, documents = _text_inputs(texts, doc_paths, mode)
     context = SimpleNamespace(model=model, documents=documents, step_outputs=[],
                               enable_eae=extractor.enable_eae)
     TRACKER.reset()
@@ -319,18 +347,129 @@ def run_table(extractor: BaseExtractor, schema: dict, table: str, texts: List[st
         full_schema=schema,
     )
     elapsed = time.time() - t0
-
     table_def = extractor._get_table_definition(schema, table) or {}
-    attr_names = [a["name"] for a in table_def.get("attributes", [])]
-    predictions = []
-    for row in rows:
-        values = {k: c.value for k, c in row.cells.items()}
-        if fill_nulls:
-            for a in attr_names:
-                values.setdefault(a, None)
-        predictions.append(values)
+    return {"rows": rows, "predictions": rows_to_dicts(rows, table_def, fill_nulls),
+            "time_s": elapsed, **TRACKER.snapshot()}
 
-    return {"predictions": predictions, "time_s": elapsed, **TRACKER.snapshot()}
+
+# ---------------------------------------------------------------------------
+# Warm start: Verifier (detectores MCP) -> reextração das células com violação
+# ---------------------------------------------------------------------------
+DEFAULT_DETECTORS = ["type", "value", "structure", "format", "temporal", "reference"]
+_CATEGORIZER = None
+
+
+def _categorize(v) -> str:
+    """Mesma regra do MCPBasedVerifier: 'requires_reextraction' vai para o warm start,
+    'tool_fixable' iria para o Fixer."""
+    global _CATEGORIZER
+    if _CATEGORIZER is None:
+        from modules.agents.verifier.mcp_verifier import MCPBasedVerifier
+        _CATEGORIZER = MCPBasedVerifier(enable_smart_routing=False)
+    try:
+        return _CATEGORIZER._determine_violation_category(v).value
+    except Exception:
+        return "requires_reextraction" if getattr(v, "severity", "") == "error" else "tool_fixable"
+
+
+def run_verifiers(schema: dict, table: str, snapshots: Dict[str, Any], detectors: List[str],
+                  model: str) -> List[Any]:
+    from run_detector import make_verifier
+    context = SimpleNamespace(all_snapshots=snapshots, schema=schema, model=model)
+    out = []
+    for name in detectors:
+        verifier = make_verifier(name, allow_llm=name in ("logic", "aggregation"))
+        try:
+            try:
+                vs = verifier.verify(snapshots[table], schema, table, context)
+            except TypeError:
+                vs = verifier.verify(snapshots[table], schema, table)
+        except Exception as e:
+            log.warning(f"  detector {name} falhou em {table}: {e}")
+            continue
+        for v in vs:
+            v.processing_category = _categorize(v)
+            out.append(v)
+    return out
+
+
+def make_snapshot(table: str, rows) -> Any:
+    from modules.memory import TableSnapshot
+    from modules.core.io import IOManager
+    return TableSnapshot(run_id="entity_eval", table=table, rows=rows,
+                         created_at=IOManager.get_timestamp(), table_id=table)
+
+
+def warm_start_tables(extractor: BaseExtractor, schema: dict, tables: List[str],
+                      cold: Dict[str, Dict[str, Any]], texts: List[str], doc_paths: List[Path],
+                      args) -> Dict[str, Dict[str, Any]]:
+    """Rodadas de verificação + warm start sobre o resultado do cold start de TODAS as tabelas
+    (o detector reference precisa das outras tabelas para checar FKs)."""
+    text_contents, documents = _text_inputs(texts, doc_paths, args.mode)
+    rows = {t: cold[t]["rows"] for t in tables}
+    if args.warm_fill_missing:
+        # Extensão (não existe no pipeline original): o parser descarta campos nulos e os
+        # detectores só olham células presentes, então um campo obrigatório OMITIDO nunca vira
+        # violação. Aqui criamos as células ausentes com None para que o detector value/structure
+        # as acuse e o warm start tente reextraí-las.
+        from modules.memory import CellData
+        for t in tables:
+            td = extractor._get_table_definition(schema, t) or {}
+            names = [a["name"] for a in td.get("attributes", td.get("fields", []))]
+            for r in rows[t]:
+                for a in names:
+                    if a not in r.cells:
+                        r.cells[a] = CellData(value=None, evidences=[])
+    stats = {t: {"input_tokens": 0, "output_tokens": 0, "llm_calls": 0, "fallback_calls": 0,
+                 "time_s": 0.0, "violations_found": 0, "violations_sent": 0, "rounds": 0,
+                 "violations_by_type": {}} for t in tables}
+    for rnd in range(1, args.warm_rounds + 1):
+        snapshots = {t: make_snapshot(t, rows[t]) for t in tables}
+        any_sent = False
+        for table in tables:
+            violations = run_verifiers(schema, table, snapshots, args.detectors, args.model)
+            if args.warm_violations == "reextraction":
+                send = [v for v in violations if v.processing_category == "requires_reextraction"]
+            else:
+                send = violations
+            st = stats[table]
+            if rnd == 1:
+                st["violations_found"] = len(violations)
+                for v in violations:
+                    k = f"{v.constraint_type}:{v.processing_category}"
+                    st["violations_by_type"][k] = st["violations_by_type"].get(k, 0) + 1
+            st["violations_sent"] += len(send)
+            log.info(f"  [warm r{rnd}] {table}: {len(violations)} violações, "
+                     f"{len(send)} enviadas p/ reextração")
+            if not send or not rows[table]:
+                continue
+            any_sent = True
+            context = SimpleNamespace(model=args.model, documents=documents, step_outputs=[],
+                                      enable_eae=extractor.enable_eae)
+            TRACKER.reset()
+            t0 = time.time()
+            try:
+                new_rows = extractor.extract(
+                    text_contents=text_contents, schema=schema, table_name=table, nl_prompt="",
+                    context=context, warm_start=True, previous_snapshot=snapshots[table],
+                    violations=send, full_schema=schema)
+            except Exception as e:
+                log.warning(f"  warm start falhou em {table}: {e}")
+                new_rows = rows[table]
+            st["time_s"] += time.time() - t0
+            snap = TRACKER.snapshot()
+            for k in ("input_tokens", "output_tokens", "llm_calls", "fallback_calls"):
+                st[k] += snap[k]
+            st["rounds"] = rnd
+            rows[table] = new_rows or rows[table]
+        if not any_sent:
+            break
+    out = {}
+    for table in tables:
+        table_def = extractor._get_table_definition(schema, table) or {}
+        out[table] = {"predictions": rows_to_dicts(rows[table], table_def, args.fill_nulls),
+                      **stats[table]}
+    return out
 
 
 def prepare_case(case: Dict[str, Any], args) -> Dict[str, Any]:
@@ -397,6 +536,22 @@ def estimate_input_tokens(prep: Dict[str, Any], extractor: BaseExtractor, mode: 
     return total
 
 
+def _score(exp_rows, gen_rows, threshold):
+    cm = cell_metrics({"t": exp_rows}, {"t": gen_rows})
+    tp = row_metrics(exp_rows, gen_rows, threshold)
+    return cm, (*prf(tp, len(gen_rows), len(exp_rows)), tp)
+
+
+def _aggregate(case_name, start, tables, all_exp, all_gen, usage, args, n_docs, extra=None):
+    cm = cell_metrics(all_exp, all_gen)
+    n_gen = sum(len(v) for v in all_gen.values())
+    n_exp = sum(len(v) for v in all_exp.values())
+    tp = sum(row_metrics(all_exp[t], all_gen[t], args.row_threshold) for t in tables)
+    rp, rr, rf = prf(tp, n_gen, n_exp)
+    return build_row(case_name, "__ALL__", args, n_docs, [None] * n_exp, [None] * n_gen,
+                     cm, (rp, rr, rf, tp), usage, start=start, extra=extra)
+
+
 def evaluate_case(case: Dict[str, Any], extractor: BaseExtractor, args, run_dir: Path,
                   prep: Optional[Dict[str, Any]] = None) -> List[Dict]:
     prep = prep or prepare_case(case, args)
@@ -406,54 +561,87 @@ def evaluate_case(case: Dict[str, Any], extractor: BaseExtractor, args, run_dir:
         log.warning(f"[{case['name']}] {w}")
 
     log.info(f"=== Caso {case['name']}: {len(doc_paths)} doc(s), tabelas de entidade: {tables}")
+    keys = ("input_tokens", "output_tokens", "llm_calls", "fallback_calls", "time_s")
 
-    results, all_gen, all_exp = [], {}, {}
-    totals = {"input_tokens": 0, "output_tokens": 0, "total_tokens": 0,
-              "llm_calls": 0, "fallback_calls": 0, "time_s": 0.0}
-    detailed = {}
-
+    # ---- cold start -------------------------------------------------------
+    cold, results, all_exp = {}, [], {}
+    cold_tot = {k: 0 for k in keys}
     for table in tables:
         exp_rows = expected.get(table, [])
+        all_exp[table] = exp_rows
         out = run_table(extractor, schema, table, texts, doc_paths,
                         args.model, args.mode, args.fill_nulls)
-        gen_rows = out["predictions"]
-
-        cm = cell_metrics({table: exp_rows}, {table: gen_rows})
-        tp = row_metrics(exp_rows, gen_rows, args.row_threshold)
-        rp, rr, rf = prf(tp, len(gen_rows), len(exp_rows))
-
-        all_gen[table], all_exp[table] = gen_rows, exp_rows
-        detailed[table] = cm.get("detailed_comparisons", [])
-        for k in totals:
-            totals[k] += out[k]
-
-        results.append(build_row(case["name"], table, args, len(doc_paths), exp_rows, gen_rows,
-                                 cm, (rp, rr, rf, tp), out))
-        log.info(f"  [{table}] cell F1={cm['cell_f1']:.2f}  row F1={rf:.2f}  "
-                 f"rows {len(gen_rows)}/{len(exp_rows)}  tokens in={out['input_tokens']} "
+        cold[table] = out
+        for k in keys:
+            cold_tot[k] += out[k]
+        cm, rm = _score(exp_rows, out["predictions"], args.row_threshold)
+        results.append(build_row(case["name"], table, args, len(doc_paths), exp_rows,
+                                 out["predictions"], cm, rm, out, start="cold"))
+        log.info(f"  [cold] [{table}] cell F1={cm['cell_f1']:.2f}  row F1={rm[2]:.2f}  "
+                 f"rows {len(out['predictions'])}/{len(exp_rows)}  tokens in={out['input_tokens']} "
                  f"out={out['output_tokens']}  calls={out['llm_calls']}")
-
-    # Agregado do caso (micro, todas as tabelas de entidade juntas)
+    cold_gen = {t: cold[t]["predictions"] for t in tables}
     if len(tables) > 1:
-        cm = cell_metrics(all_exp, all_gen)
-        n_gen = sum(len(v) for v in all_gen.values())
-        n_exp = sum(len(v) for v in all_exp.values())
-        tp = sum(row_metrics(all_exp[t], all_gen[t], args.row_threshold) for t in tables)
-        rp, rr, rf = prf(tp, n_gen, n_exp)
-        results.append(build_row(case["name"], "__ALL__", args, len(doc_paths),
-                                 [None] * n_exp, [None] * n_gen, cm, (rp, rr, rf, tp), totals))
+        results.append(_aggregate(case["name"], "cold", tables, all_exp, cold_gen, cold_tot,
+                                  args, len(doc_paths)))
+    detailed = {"cold": {t: _score(all_exp[t], cold_gen[t], args.row_threshold)[0]
+                         .get("detailed_comparisons", []) for t in tables}}
+    dumps = {"cold": cold_gen}
+
+    # ---- warm start (opcional) --------------------------------------------
+    if args.warm_start:
+        warm = warm_start_tables(extractor, schema, tables, cold, texts, doc_paths, args)
+        warm_gen = {t: warm[t]["predictions"] for t in tables}
+        warm_tot = {k: 0 for k in keys}
+        v_found = v_sent = 0
+        for table in tables:
+            w = warm[table]
+            usage = {k: cold[table][k] + w[k] for k in keys}  # warm = cold + correção
+            for k in keys:
+                warm_tot[k] += usage[k]
+            v_found += w["violations_found"]
+            v_sent += w["violations_sent"]
+            cm, rm = _score(all_exp[table], w["predictions"], args.row_threshold)
+            extra = {"violations_found": w["violations_found"],
+                     "violations_sent": w["violations_sent"], "warm_rounds": w["rounds"],
+                     "warm_tokens": w["input_tokens"] + w["output_tokens"]}
+            results.append(build_row(case["name"], table, args, len(doc_paths), all_exp[table],
+                                     w["predictions"], cm, rm, usage, start="warm", extra=extra))
+            log.info(f"  [warm] [{table}] cell F1={cm['cell_f1']:.2f}  row F1={rm[2]:.2f}  "
+                     f"violações={w['violations_found']} enviadas={w['violations_sent']} "
+                     f"por tipo={w['violations_by_type']}  tokens warm={extra['warm_tokens']}")
+        if len(tables) > 1:
+            results.append(_aggregate(
+                case["name"], "warm", tables, all_exp, warm_gen, warm_tot, args, len(doc_paths),
+                extra={"violations_found": v_found, "violations_sent": v_sent,
+                       "warm_rounds": max(warm[t]["rounds"] for t in tables),
+                       "warm_tokens": sum(warm[t]["input_tokens"] + warm[t]["output_tokens"]
+                                          for t in tables)}))
+        detailed["warm"] = {t: _score(all_exp[t], warm_gen[t], args.row_threshold)[0]
+                            .get("detailed_comparisons", []) for t in tables}
+        dumps["warm"] = warm_gen
+        dumps["violations"] = {t: warm[t]["violations_by_type"] for t in tables}
 
     case_dir = run_dir / case["name"].replace("/", "__")
     case_dir.mkdir(parents=True, exist_ok=True)
     (case_dir / "predictions.json").write_text(
-        json.dumps(all_gen, indent=2, ensure_ascii=False, default=str), encoding="utf-8")
+        json.dumps(cold_gen, indent=2, ensure_ascii=False, default=str), encoding="utf-8")
+    if args.warm_start:
+        (case_dir / "predictions_warm.json").write_text(
+            json.dumps(dumps["warm"], indent=2, ensure_ascii=False, default=str), encoding="utf-8")
+        (case_dir / "violations.json").write_text(
+            json.dumps(dumps["violations"], indent=2, ensure_ascii=False, default=str),
+            encoding="utf-8")
     (case_dir / "comparisons.json").write_text(
         json.dumps(detailed, indent=2, ensure_ascii=False, default=str), encoding="utf-8")
     return results
 
 
-def build_row(case_name, table, args, n_docs, exp_rows, gen_rows, cm, row_m, usage) -> Dict:
+def build_row(case_name, table, args, n_docs, exp_rows, gen_rows, cm, row_m, usage,
+              start: str = "cold", extra: Optional[Dict] = None) -> Dict:
     rp, rr, rf, tp = row_m
+    extra = extra or {}
+    usage = {**usage, "total_tokens": usage["input_tokens"] + usage["output_tokens"]}
     return {
         "timestamp": datetime.now().isoformat(timespec="seconds"),
         "case": case_name,
@@ -461,6 +649,7 @@ def build_row(case_name, table, args, n_docs, exp_rows, gen_rows, cm, row_m, usa
         "model": args.model,
         "mode": args.mode,
         "eae": not args.no_eae,
+        "start": start,
         "n_docs": n_docs,
         "expected_rows": len(exp_rows),
         "extracted_rows": len(gen_rows),
@@ -480,16 +669,23 @@ def build_row(case_name, table, args, n_docs, exp_rows, gen_rows, cm, row_m, usa
         "llm_calls": usage["llm_calls"],
         "fallback_calls": usage["fallback_calls"],
         "time_s": round(usage["time_s"], 2),
+        "violations_found": extra.get("violations_found", ""),
+        "violations_sent": extra.get("violations_sent", ""),
+        "warm_rounds": extra.get("warm_rounds", ""),
+        "warm_tokens": extra.get("warm_tokens", ""),
+        "detectors": ",".join(args.detectors) if start == "warm" else "",
+        "warm_fill_missing": bool(args.warm_fill_missing) if start == "warm" else "",
     }
 
 
 # ---------------------------------------------------------------------------
 # Saída
 # ---------------------------------------------------------------------------
-MD_COLS = ["case", "table", "eae", "expected_rows", "extracted_rows",
+MD_COLS = ["case", "table", "eae", "start", "expected_rows", "extracted_rows",
            "row_precision", "row_recall", "row_f1",
            "cell_precision", "cell_recall", "cell_f1",
-           "input_tokens", "output_tokens", "total_tokens", "llm_calls", "time_s"]
+           "input_tokens", "output_tokens", "total_tokens", "llm_calls", "time_s",
+           "violations_found", "violations_sent"]
 
 
 def to_markdown(rows: List[Dict]) -> str:
@@ -509,12 +705,15 @@ def append_csv(path: Path, rows: List[Dict]):
             old_fields = reader.fieldnames or []
             old_rows = list(reader)
         if old_fields != fields:
-            # Cabeçalho antigo (ex.: sem a coluna "eae"): reescreve com a união das colunas.
-            # Linhas antigas sem "eae" foram geradas com EAE ativo (era sempre ligado).
+            # Cabeçalho antigo (ex.: sem "eae"/"start"): reescreve com a união das colunas.
+            # Linhas antigas sem "eae" foram geradas com EAE ativo (era sempre ligado) e
+            # linhas sem "start" são cold start (warm start não existia no script).
             merged = fields + [c for c in old_fields if c not in fields]
             for r in old_rows:
                 if not r.get("eae"):
                     r["eae"] = True
+                if "start" in fields and not r.get("start"):
+                    r["start"] = "cold"
             with path.open("w", newline="", encoding="utf-8") as f:
                 w = csv.DictWriter(f, fieldnames=merged)
                 w.writeheader()
@@ -546,6 +745,23 @@ def main():
     ap.add_argument("--output-dir", type=Path, default=ROOT / "output" / "entity_eval")
     ap.add_argument("--no-eae", action="store_true",
                     help="Desativa a estratégia EAE (dica 'scan entities first') no prompt de entidades")
+    ap.add_argument("--warm-start", action="store_true",
+                    help="Após o cold start roda os detectores MCP e reextrai as células com "
+                         "violação (warm start). Gera linhas start=cold e start=warm.")
+    ap.add_argument("--warm-rounds", type=int, default=1,
+                    help="Máximo de rodadas verificar->warm start (padrão 1)")
+    ap.add_argument("--detectors", type=lambda x: [d.strip() for d in x.split(",") if d.strip()],
+                    default=DEFAULT_DETECTORS,
+                    help="Detectores usados no warm start, separados por vírgula. Padrão: "
+                         + ",".join(DEFAULT_DETECTORS) + " (sem LLM). Acrescente logic,aggregation "
+                         "para os detectores com LLM (usam o mesmo --model).")
+    ap.add_argument("--warm-fill-missing", action="store_true",
+                    help="Extensão: antes de verificar, cria células vazias para os campos ausentes, "
+                         "para que campos obrigatórios omitidos no cold start também sejam reextraídos. "
+                         "Sem esta opção o comportamento é o do pipeline original.")
+    ap.add_argument("--warm-violations", choices=["reextraction", "all"], default="reextraction",
+                    help="reextraction (padrão, igual ao pipeline): só violações classificadas como "
+                         "requires_reextraction vão ao warm start; all: todas.")
     ap.add_argument("-v", "--verbose", action="store_true", help="Mostra logs do extrator")
     ap.add_argument("--case", nargs="+", metavar="NOME",
                     help="Roda só estes casos (nome exato ou padrão, ex.: 'CommonGovernment/doc1' "
@@ -576,7 +792,11 @@ def main():
             ap.error(f"Nenhum caso corresponde a {args.case}. Use --list para ver os nomes.")
 
     extractor = BaseExtractor(enable_eae=not args.no_eae)
-    log.info(f"EAE {'ATIVADO' if extractor.enable_eae else 'DESATIVADO'}")
+    # Chamadas sem modelo explícito (roteador/detectores LLM do Verifier) usam o mesmo modelo
+    import llm.global_config as _gc
+    _gc.set_model(args.model)
+    log.info(f"EAE {'ATIVADO' if extractor.enable_eae else 'DESATIVADO'} | "
+             f"warm start {'ATIVADO (' + ','.join(args.detectors) + ')' if args.warm_start else 'DESATIVADO'}")
 
     if args.list:
         print(f"{'caso':45s} {'docs':>4s} {'tabelas':>7s} {'~tokens entrada':>16s}  avisos")
@@ -591,7 +811,7 @@ def main():
         print("\n(estimativa da 1ª chamada por tabela/doc; não inclui tokens de saída nem retries)")
         return
 
-    run_id = f"{datetime.now().strftime('%Y%m%d_%H%M%S')}_{args.model.replace('/', '-')}_{args.mode}_{'EAE' if not args.no_eae else 'noEAE'}"
+    run_id = f"{datetime.now().strftime('%Y%m%d_%H%M%S')}_{args.model.replace('/', '-')}_{args.mode}_{'EAE' if not args.no_eae else 'noEAE'}{('_warmfill' if args.warm_fill_missing else '_warm') if args.warm_start else ''}"
     run_dir = args.output_dir / run_id
     run_dir.mkdir(parents=True, exist_ok=True)
 
@@ -618,8 +838,11 @@ def main():
             all_rows += case_rows
             # Persiste após cada caso: se interromper, o que já rodou fica salvo
             append_csv(args.output_dir / "metrics.csv", case_rows)
-            c_in = sum(r["input_tokens"] for r in case_rows if r["table"] != "__ALL__")
-            c_out = sum(r["output_tokens"] for r in case_rows if r["table"] != "__ALL__")
+            last = "warm" if args.warm_start else "cold"  # linha warm já inclui o cold
+            c_in = sum(r["input_tokens"] for r in case_rows
+                       if r["table"] != "__ALL__" and r["start"] == last)
+            c_out = sum(r["output_tokens"] for r in case_rows
+                        if r["table"] != "__ALL__" and r["start"] == last)
             used_in, used_out = used_in + c_in, used_out + c_out
             print(f"\n>>> [{idx}/{len(cases)}] {case['name']}: entrada={c_in:,} saída={c_out:,} | "
                   f"acumulado: entrada={used_in:,} saída={used_out:,} total={used_in + used_out:,}\n")

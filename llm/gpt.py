@@ -89,17 +89,9 @@ def get_answer(
     if model is None:
         model = global_config.get_model()
     
-    model_list = [
-        'gpt-4o', 'gpt-4o-mini', 'o1',
-        'claude-3-5-sonnet-20240620', 'claude-sonnet-4-20250514',
-        'deepseek-r1', 'deepseek-v3',
-        'gpt-5', 'gemini-2.5-pro'
-    ]
-    
-    if model not in model_list:
-        logger.warning(f"Model {model} is not supported, using default gpt-4o")
-        model = 'gpt-4o'
-    
+    # Sem lista fixa: o nome é repassado ao endpoint do llm/.env (API_URL).
+    # A versão original trocava silenciosamente modelos fora da lista (ex.: gemini-*) por 'gpt-4o'.
+
     messages = build_messages(text, image, system_prompt, history)
     
     api_url = config.get("API_URL")

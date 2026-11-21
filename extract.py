@@ -23,10 +23,12 @@ document3 =  open("./dataset/CommonGovernment/docs/d3.txt", encoding="utf-8").re
 
 parser = argparse.ArgumentParser()
 parser.add_argument("--no-eae", action="store_true", help="Desativa a estratégia EAE na extração de entidades")
+parser.add_argument("--model", default="gpt-4o-mini",
+                    help="Modelo (ex.: qwen2.5-72b-instruct; nomes com 'qwen' usam QWEN_URL/QWEN_KEY do llm/.env)")
 args = parser.parse_args()
 USE_EAE = not args.no_eae
 
-context = SimpleNamespace(model="gpt-4o-mini", enable_eae=USE_EAE)  # troque pro modelo que você configurou no .env
+context = SimpleNamespace(model=args.model, enable_eae=USE_EAE)
 
 extractor = BaseExtractor(enable_eae=USE_EAE)
 

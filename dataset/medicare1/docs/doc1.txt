@@ -1,0 +1,56 @@
+From: Priya Natarajan <p.natarajan@southridge-health.example>
+To: Rx Data Quality <rxdq@southridge-health.example>
+Cc: Marcus Hale <m.hale@southridge-health.example>
+Subject: RE: RE: Part D prescriber pull - Rainbow City rows look off
+Date: Tue, 14 Oct 2014 16:42:07 -0500
+
+Marcus, Lena -
+
+Before anyone escalates this: I re-ran the export this morning and I am now fairly sure what we are looking at is a reporting artifact and not a prescribing story. Notes below so we stop going around in circles. Sorry for the length.
+
+Quick recap for Lena, who just joined the thread: the flagged prescriber is Dr. Adam Alterman, family practice, Rainbow City, Alabama. Listing in the registry is ALTERMAN, ADAM - RAINBOW CITY, AL, NPI 1619177763. The specialty comes from the claims themselves (source code S on the dashboard), not from his NPPES taxonomy. Three of his drug lines tripped the outlier rule. Each one is a single record in the extract.
+
+1) OxyContin
+
+This is the one that set off the alarm. Brand OXYCONTIN, generic OXYCODONE HCL. Eleven beneficiaries, 142 claims. In my first message I wrote 4014 days of supply - that was a typo on my part, the export says 4041. Total paid is $106,613.64.
+
+Here is the part that looks absurd. The tooltip for average days per beneficiary reads 367.363636363636. More than a full year of supply per patient inside a single calendar year, which is not physically possible unless fills overlap or the days-supply field was keyed wrong at the pharmacy. The days-per-bene bin on the dashboard puts this line in bucket 36, the highest one on the whole Alabama sheet.
+
+The cost tooltips are just as strange. Cost per beneficiary shows 9692.14909090909, which is simply the total divided by the 11 patients, fine. But the second, "adjusted" cost-per-bene figure on the same tooltip shows 2423.03727272727, exactly one quarter of the real one, and the adjusted cost per day shows 6.59574610244989, again a quarter of what you get by dividing the dollars by the days. Marcus thinks the workbook applies some brand-drug factor. I have not found the formula.
+
+On age: none of the eleven OxyContin patients was 65 or older. That is a real zero, not a hidden number - zero senior beneficiaries, zero senior claims, zero senior days, $0 paid for seniors - and there is no suppression symbol anywhere on the line. Worth saying because the next two lines DO have suppression and people keep mixing them up.
+
+The mystery 0/1 column that sits next to the drug name (nobody on our side knows what it encodes) reads 0 for OxyContin.
+
+Last year's file had him at 9 OxyContin beneficiaries, for what it is worth. That is NOT in this extract and should not be compared line by line.
+
+2) Carisoprodol
+
+CARISOPRODOL, generic carisoprodol, same name both ways. 28 beneficiaries, 273 claims, 7723 days, $5,026.93 total.
+
+The senior beneficiary count is suppressed, shown only as an asterisk, * (fewer than 11 patients, so CMS blanks it). The senior activity measures are still published, though: 57 claims, 1550 days and $1,361.24 for patients 65 and over. So the count is hidden, but the claims, days and dollars are not - typical of how they suppress.
+
+Tooltip values: average days per beneficiary 275.821428571429; cost per beneficiary 179.533214285714, and the adjusted cost per bene shows the same 179.533214285714 (no quarter factor here, it is a generic); adjusted cost per day 0.650903793862489. Bin 27. Mystery flag 0.
+
+3) Azithromycin
+
+AZITHROMYCIN (generic azithromycin). 24 beneficiaries, only 25 claims, 120 days of supply, $228.79 paid. This one is the opposite problem from OxyContin: the average days per beneficiary is exactly 5, as you would expect from a Z-pack, and it falls in bin 0.
+
+Everything about seniors is suppressed here. The senior beneficiary count carries the *, and the senior claims, days and cost are also blank, with the line-level * next to them. So for azithromycin we genuinely do not know anything about the 65+ group. Please do not put zeros in the summary deck for these - blank is blank.
+
+Cost per beneficiary 9.53291666666667, adjusted cost per bene identical at 9.53291666666667, adjusted cost per day 1.90658333333333. Mystery flag 0.
+
+He also appears under gabapentin on the 2013 dashboard, but that drug was dropped from this pull, so ignore it for now.
+
+Bottom line: OxyContin is the only line that looks impossible and my bet is overlapping 30-day fills on a long-acting product. I have asked the pharmacy team to pull the raw claims. Until then, please describe this as a data-quality flag in the deck, not a prescriber issue.
+
+Priya
+
+-----Original Message-----
+From: Marcus Hale
+Sent: Tue, 14 Oct 2014 09:15 AM
+Subject: RE: Part D prescriber pull - Rainbow City rows look off
+
+Priya, the state average for family practice OxyContin is around 59.3 days per beneficiary, so his number is six times that. Can you confirm the days figure before we send anything up? I also think the 4014 you quoted earlier does not match the screenshot.
+
+M.

@@ -1,0 +1,22 @@
+TITLE 48 FEDERAL ACQUISITION REGULATIONS SYSTEM
+CHAPTER 7: INTERDEPARTMENTAL PROCUREMENT DATA GOVERNANCE AND STRUCTURAL REPORTING AMBIGUITIES
+
+PART 714 — METADATA CONSOLIDATION AND SYNTHETIC KEY DETERMINATIONS
+
+Subpart 714.1 — Surrogate Identification Protocols
+(a) The establishment of a synthetic surrogate key, hereinafter referred to as the RecordID, shall be mandated exclusively in circumstances where the source procurement data inherently lacks a reliable natural unique key across its standard columnar matrix. The generation of this identifier must remain strictly decoupled from the internal Tableau extract row id, which is often constant or uninformative, unless the count of fetched records inadvertently equals the total rows counter prior to the normalization of the contracting office agency id.
+(b) Agencies are required to ensure that the awarding agency identifier code unconditionally aligns with both the numeric code of the awarding agency and the generic agency-related code. However, in events where source data ambiguity causes overlaps between the generic code and the agency code, the full name of the awarding agency shall take precedence over the short abbreviation, except when the bureau code contradicts the overarching departmental taxonomy.
+
+Subpart 714.2 — Fiscal Obligation and Valuation Discrepancies
+(a) Contracting officers must delineate the total obligated dollar amount from the dollar value of the contract including all options. The base and exercised options value must be verified against the secondary obligated-amount flag. Should this secondary flag manifest an indeterminate state due to legacy system migrations, the total obligated amount shall be presumptively apportioned across programmatic thresholds, specifically distinguishing the dollar amount attributed to the Federal Technology Service (FTS) from the dollar amount attributed to Public Buildings Service (PBS).
+(b) Furthermore, any dollar amount attributed outside GSA programs must not inversely correlate with the dollar amount attributed to Government-Wide Acquisition Contracts (GWACs), provided that the fiscal quarter of the award aligns seamlessly with the full signed date and time of the award. Note that the textual representation of the date the contract was signed may supersede the timestamp if, and only if, the contract action type code dictates a retroactive definitization.
+
+PART 722 — INSTRUMENT CATEGORIZATION AND VENDOR METRICS
+
+Subpart 722.4 — Product, Service, and Industry Alignments
+(a) The classification of awards fundamentally relies on the bifurcation of the NAICS industry classification code and the Product or Service Code (PSC). When a primary contract PIID is issued for an indefinite delivery vehicle, the referenced IDV PIID must be cross-examined against the top-level product/service category. In cases of duplicated PSC fields, the numeric key of the Product/Service Code shall serve as the definitive tiebreaker over the short description, provided the full description does not introduce contradictory scopes of work.
+(b) Environmental compliance tracking remains conditionally mandatory. The flag denoting an EPA-designated product and the flag indicating recovered material content contain known source data ambiguities. Consequently, contracting offices are advised to treat these binary indicators as advisory unless the contract type is explicitly designated by a single-letter code signifying a delivery order or a BPA call.
+
+Subpart 722.5 — Vendor Size Determination and Usage Authorizations
+(a) The contracting officer’s business size determination code for the vendor shall be locked at the exact moment the contract signed date is registered. Post-award modifications to the Vendor DUNS number or the vendor name are strictly prohibited unless a novation agreement re-establishes the contracting office agency id.
+(b) Finally, the textual description defining who is authorized to use the contract vehicle must be rigorously parsed. Ambiguities regarding multi-agency utilization will result in the suspension of the award type key validation, thereby nullifying the Tableau extract artifact count and forcing a manual reconciliation of the generic agency-related code against the funding agency key.

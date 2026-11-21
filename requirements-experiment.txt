@@ -1,0 +1,22 @@
+# Dependências do experimento de entity extraction (evaluate_entity_extraction.py),
+# com as versões em que ele foi testado (Python 3.12.3).
+#
+# O requirements.txt original fixa langchain==0.3.0 / langchain-core<0.4, que é incompatível
+# com langchain-classic>=1.0 e não inclui langchain-openai, langchain-google-genai (importado
+# no topo do entity_extractor), tiktoken nem requests.
+#
+# Uso:  pip install -r requirements-experiment.txt
+langchain==1.4.0
+langchain-core==1.6.2
+langchain-classic==1.0.8
+langchain-community==0.4.2
+langchain-openai==1.6.2
+langchain-google-genai==4.4.0
+openai==3.3.1
+pydantic==2.13.4
+tiktoken==0.14.0
+requests==2.34.2
+python-dotenv==1.2.3
+numpy==2.5.2
+pandas==3.0.5
+dashscope==1.27.1
