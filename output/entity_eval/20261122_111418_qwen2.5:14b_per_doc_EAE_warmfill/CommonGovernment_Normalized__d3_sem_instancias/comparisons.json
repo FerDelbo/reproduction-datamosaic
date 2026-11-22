@@ -1,0 +1,24 @@
+{
+  "cold": {
+    "AwardType": [],
+    "Bureau": [],
+    "FundingDepartment": [],
+    "FundingAgency": [],
+    "Category": [],
+    "ProductServiceCode": [],
+    "Naics": [],
+    "ReferencedIDV": [],
+    "Contract": []
+  },
+  "warm": {
+    "AwardType": [],
+    "Bureau": [],
+    "FundingDepartment": [],
+    "FundingAgency": [],
+    "Category": [],
+    "ProductServiceCode": [],
+    "Naics": [],
+    "ReferencedIDV": [],
+    "Contract": []
+  }
+}

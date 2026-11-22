@@ -1,0 +1,1498 @@
+{
+  "cold": {
+    "Corporations": [
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 0.0,
+          "generated_value": 0.0
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "funding_total",
+        "expected_value": 0.0,
+        "generated_value": 0.0
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 0.0,
+          "generated_value": 0.0
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "is_funded_flag",
+        "expected_value": 0,
+        "generated_value": 0
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "http://www.cashflowit.com.au/",
+          "generated_string": "http://www.cashflowit.com.au/"
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "website_url",
+        "expected_value": "http://www.cashflowit.com.au/",
+        "generated_value": "http://www.cashflowit.com.au/"
+      },
+      {
+        "match": false,
+        "match_type": "none",
+        "similarity": 0.0,
+        "expected_type": "null",
+        "generated_type": "string",
+        "details": {},
+        "table": "t",
+        "row_index": 0,
+        "field": "industry_category",
+        "expected_value": null,
+        "generated_value": "Finance"
+      },
+      {
+        "match": false,
+        "match_type": "none",
+        "similarity": 0.0,
+        "expected_type": "null",
+        "generated_type": "string",
+        "details": {},
+        "table": "t",
+        "row_index": 0,
+        "field": "country",
+        "expected_value": null,
+        "generated_value": "Australia"
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "https://www.facebook.com/CashflowIt",
+          "generated_string": "https://www.facebook.com/CashflowIt"
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "facebook_url",
+        "expected_value": "https://www.facebook.com/CashflowIt",
+        "generated_value": "https://www.facebook.com/CashflowIt"
+      },
+      {
+        "match": true,
+        "match_type": "date_normalized",
+        "similarity": 1.0,
+        "expected_type": "date",
+        "generated_type": "date",
+        "details": {},
+        "table": "t",
+        "row_index": 0,
+        "field": "date_updated_2",
+        "expected_value": "2015-12-07",
+        "generated_value": "2015-12-07"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 1.0,
+          "generated_value": 1.0
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "status_flag",
+        "expected_value": 1,
+        "generated_value": 1
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "Cashflow It specialises in equipment finance solutions for the franchise sector. It's the smart way to finance the equipment you need in your business.",
+          "generated_string": "Cashflow It specialises in equipment finance solutions for the franchise sector. It's the smart way to finance the equipment you need in your business."
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "long_description",
+        "expected_value": "Cashflow It specialises in equipment finance solutions for the franchise sector. It's the smart way to finance the equipment you need in your business.",
+        "generated_value": "Cashflow It specialises in equipment finance solutions for the franchise sector. It's the smart way to finance the equipment you need in your business."
+      },
+      {
+        "match": true,
+        "match_type": "date_normalized",
+        "similarity": 1.0,
+        "expected_type": "date",
+        "generated_type": "date",
+        "details": {},
+        "table": "t",
+        "row_index": 0,
+        "field": "date_updated_1",
+        "expected_value": "2015-12-07",
+        "generated_value": "2015-12-07"
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "cashflowit.com.au",
+          "generated_string": "cashflowit.com.au"
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "company_name",
+        "expected_value": "cashflowit.com.au",
+        "generated_value": "cashflowit.com.au"
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "Startups",
+          "generated_string": "Startups"
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "entity_type",
+        "expected_value": "Startups",
+        "generated_value": "Startups"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 3030187.0,
+          "generated_value": 3030187.0
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "organization_id",
+        "expected_value": 3030187,
+        "generated_value": 3030187
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "https://www.linkedin.com/company/cashflow-it",
+          "generated_string": "https://www.linkedin.com/company/cashflow-it"
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "linkedin_url",
+        "expected_value": "https://www.linkedin.com/company/cashflow-it",
+        "generated_value": "https://www.linkedin.com/company/cashflow-it"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 0.0,
+          "generated_value": 0.0
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "employee_or_follower_count",
+        "expected_value": 0,
+        "generated_value": 0
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 484508.0,
+          "generated_value": 484508.0
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "record_id",
+        "expected_value": 484508,
+        "generated_value": 484508
+      },
+      {
+        "match": false,
+        "match_type": "none",
+        "similarity": 0.0,
+        "expected_type": "null",
+        "generated_type": "string",
+        "details": {},
+        "table": "t",
+        "row_index": 0,
+        "field": "funding_status",
+        "expected_value": null,
+        "generated_value": "No Known Funding"
+      },
+      {
+        "match": false,
+        "match_type": "none",
+        "similarity": 0.0,
+        "expected_type": "string",
+        "generated_type": "null",
+        "details": {},
+        "table": "t",
+        "row_index": 0,
+        "field": "funding_round",
+        "expected_value": "No Known Funding",
+        "generated_value": null
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "https://twitter.com/cashflowit",
+          "generated_string": "https://twitter.com/cashflowit"
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "twitter_url",
+        "expected_value": "https://twitter.com/cashflowit",
+        "generated_value": "https://twitter.com/cashflowit"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 0.0,
+          "generated_value": 0.0
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "funding_total",
+        "expected_value": 0.0,
+        "generated_value": 0.0
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 0.0,
+          "generated_value": 0.0
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "is_funded_flag",
+        "expected_value": 0,
+        "generated_value": 0
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "http://rurelec.com",
+          "generated_string": "http://rurelec.com"
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "website_url",
+        "expected_value": "http://rurelec.com",
+        "generated_value": "http://rurelec.com"
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "https://www.facebook.com/Energía-del-Sur-SA-365740220141402/",
+          "generated_string": "https://www.facebook.com/Energía-del-Sur-SA-365740220141402/"
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "facebook_url",
+        "expected_value": "https://www.facebook.com/Energía-del-Sur-SA-365740220141402/",
+        "generated_value": "https://www.facebook.com/Energía-del-Sur-SA-365740220141402/"
+      },
+      {
+        "match": true,
+        "match_type": "date_normalized",
+        "similarity": 1.0,
+        "expected_type": "date",
+        "generated_type": "date",
+        "details": {},
+        "table": "t",
+        "row_index": 1,
+        "field": "date_updated_2",
+        "expected_value": "2015-12-07",
+        "generated_value": "2015-12-07"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 1.0,
+          "generated_value": 1.0
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "status_flag",
+        "expected_value": 1,
+        "generated_value": 1
+      },
+      {
+        "match": true,
+        "match_type": "date_normalized",
+        "similarity": 1.0,
+        "expected_type": "date",
+        "generated_type": "date",
+        "details": {},
+        "table": "t",
+        "row_index": 1,
+        "field": "date_updated_1",
+        "expected_value": "2015-12-07",
+        "generated_value": "2015-12-07"
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 0.95,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "Rurelec",
+          "generated_string": "rurelec.com"
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "company_name",
+        "expected_value": "Rurelec",
+        "generated_value": "rurelec.com"
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "Startups",
+          "generated_string": "Startups"
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "entity_type",
+        "expected_value": "Startups",
+        "generated_value": "Startups"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 3042723.0,
+          "generated_value": 3042723.0
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "organization_id",
+        "expected_value": 3042723,
+        "generated_value": 3042723
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 0.95,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "https://www.linkedin.com/company/rurelec-plc-rur-",
+          "generated_string": "https://www.linkedin.com/company/rurelec-plc-rur"
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "linkedin_url",
+        "expected_value": "https://www.linkedin.com/company/rurelec-plc-rur-",
+        "generated_value": "https://www.linkedin.com/company/rurelec-plc-rur"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 0.0,
+          "generated_value": 0.0
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "employee_or_follower_count",
+        "expected_value": 0,
+        "generated_value": 0
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 497044.0,
+          "generated_value": 497044.0
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "record_id",
+        "expected_value": 497044,
+        "generated_value": 497044
+      },
+      {
+        "match": false,
+        "match_type": "none",
+        "similarity": 0.0,
+        "expected_type": "null",
+        "generated_type": "string",
+        "details": {},
+        "table": "t",
+        "row_index": 1,
+        "field": "funding_status",
+        "expected_value": null,
+        "generated_value": "No Known Funding"
+      },
+      {
+        "match": false,
+        "match_type": "none",
+        "similarity": 0.0,
+        "expected_type": "numeric",
+        "generated_type": "null",
+        "details": {},
+        "table": "t",
+        "row_index": 2,
+        "field": "region_or_continent",
+        "expected_value": "0",
+        "generated_value": null
+      },
+      {
+        "match": false,
+        "match_type": "none",
+        "similarity": 0.0,
+        "expected_type": "numeric",
+        "generated_type": "null",
+        "details": {},
+        "table": "t",
+        "row_index": 2,
+        "field": "headquarters_region",
+        "expected_value": "0",
+        "generated_value": null
+      },
+      {
+        "match": false,
+        "match_type": "none",
+        "similarity": 0.0,
+        "expected_type": "numeric",
+        "generated_type": "null",
+        "details": {},
+        "table": "t",
+        "row_index": 2,
+        "field": "metro_area",
+        "expected_value": "0",
+        "generated_value": null
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 0.0,
+          "generated_value": 0.0
+        },
+        "table": "t",
+        "row_index": 2,
+        "field": "funding_total",
+        "expected_value": 0.0,
+        "generated_value": 0.0
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 0.0,
+          "generated_value": 0.0
+        },
+        "table": "t",
+        "row_index": 2,
+        "field": "is_funded_flag",
+        "expected_value": 0,
+        "generated_value": 0
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "shiseg.com",
+          "generated_string": "shiseg.com"
+        },
+        "table": "t",
+        "row_index": 2,
+        "field": "website_url",
+        "expected_value": "shiseg.com",
+        "generated_value": "shiseg.com"
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "--",
+          "generated_string": "--"
+        },
+        "table": "t",
+        "row_index": 2,
+        "field": "country",
+        "expected_value": "--",
+        "generated_value": "--"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 1.0,
+          "generated_value": 1.0
+        },
+        "table": "t",
+        "row_index": 2,
+        "field": "status_flag",
+        "expected_value": 1,
+        "generated_value": 1
+      },
+      {
+        "match": false,
+        "match_type": "none",
+        "similarity": 0.0,
+        "expected_type": "numeric",
+        "generated_type": "null",
+        "details": {},
+        "table": "t",
+        "row_index": 2,
+        "field": "city",
+        "expected_value": "0",
+        "generated_value": null
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "Nadas bar Stockholm",
+          "generated_string": "Nadas bar Stockholm"
+        },
+        "table": "t",
+        "row_index": 2,
+        "field": "company_name",
+        "expected_value": "Nadas bar Stockholm",
+        "generated_value": "Nadas bar Stockholm"
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "Startups",
+          "generated_string": "Startups"
+        },
+        "table": "t",
+        "row_index": 2,
+        "field": "entity_type",
+        "expected_value": "Startups",
+        "generated_value": "Startups"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 1528582.0,
+          "generated_value": 1528582.0
+        },
+        "table": "t",
+        "row_index": 2,
+        "field": "organization_id",
+        "expected_value": 1528582,
+        "generated_value": 1528582
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 551.0,
+          "generated_value": 551.0
+        },
+        "table": "t",
+        "row_index": 2,
+        "field": "employee_or_follower_count",
+        "expected_value": 551,
+        "generated_value": 551
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 239004.0,
+          "generated_value": 239004.0
+        },
+        "table": "t",
+        "row_index": 2,
+        "field": "record_id",
+        "expected_value": 239004,
+        "generated_value": 239004
+      },
+      {
+        "match": false,
+        "match_type": "none",
+        "similarity": 0.0,
+        "expected_type": "null",
+        "generated_type": "string",
+        "details": {},
+        "table": "t",
+        "row_index": 2,
+        "field": "funding_status",
+        "expected_value": null,
+        "generated_value": "No Known Funding"
+      }
+    ]
+  },
+  "warm": {
+    "Corporations": [
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 0.0,
+          "generated_value": 0.0
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "funding_total",
+        "expected_value": 0.0,
+        "generated_value": 0.0
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 0.0,
+          "generated_value": 0.0
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "is_funded_flag",
+        "expected_value": 0,
+        "generated_value": 0
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "http://www.cashflowit.com.au/",
+          "generated_string": "http://www.cashflowit.com.au/"
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "website_url",
+        "expected_value": "http://www.cashflowit.com.au/",
+        "generated_value": "http://www.cashflowit.com.au/"
+      },
+      {
+        "match": false,
+        "match_type": "none",
+        "similarity": 0.0,
+        "expected_type": "null",
+        "generated_type": "string",
+        "details": {},
+        "table": "t",
+        "row_index": 0,
+        "field": "industry_category",
+        "expected_value": null,
+        "generated_value": "Finance"
+      },
+      {
+        "match": false,
+        "match_type": "none",
+        "similarity": 0.0,
+        "expected_type": "null",
+        "generated_type": "string",
+        "details": {},
+        "table": "t",
+        "row_index": 0,
+        "field": "country",
+        "expected_value": null,
+        "generated_value": "Australia"
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "https://www.facebook.com/CashflowIt",
+          "generated_string": "https://www.facebook.com/CashflowIt"
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "facebook_url",
+        "expected_value": "https://www.facebook.com/CashflowIt",
+        "generated_value": "https://www.facebook.com/CashflowIt"
+      },
+      {
+        "match": true,
+        "match_type": "date_normalized",
+        "similarity": 1.0,
+        "expected_type": "date",
+        "generated_type": "date",
+        "details": {},
+        "table": "t",
+        "row_index": 0,
+        "field": "date_updated_2",
+        "expected_value": "2015-12-07",
+        "generated_value": "2015-12-07"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 1.0,
+          "generated_value": 1.0
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "status_flag",
+        "expected_value": 1,
+        "generated_value": 1
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "Cashflow It specialises in equipment finance solutions for the franchise sector. It's the smart way to finance the equipment you need in your business.",
+          "generated_string": "Cashflow It specialises in equipment finance solutions for the franchise sector. It's the smart way to finance the equipment you need in your business."
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "long_description",
+        "expected_value": "Cashflow It specialises in equipment finance solutions for the franchise sector. It's the smart way to finance the equipment you need in your business.",
+        "generated_value": "Cashflow It specialises in equipment finance solutions for the franchise sector. It's the smart way to finance the equipment you need in your business."
+      },
+      {
+        "match": true,
+        "match_type": "date_normalized",
+        "similarity": 1.0,
+        "expected_type": "date",
+        "generated_type": "date",
+        "details": {},
+        "table": "t",
+        "row_index": 0,
+        "field": "date_updated_1",
+        "expected_value": "2015-12-07",
+        "generated_value": "2015-12-07"
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "cashflowit.com.au",
+          "generated_string": "cashflowit.com.au"
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "company_name",
+        "expected_value": "cashflowit.com.au",
+        "generated_value": "cashflowit.com.au"
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "Startups",
+          "generated_string": "Startups"
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "entity_type",
+        "expected_value": "Startups",
+        "generated_value": "Startups"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 3030187.0,
+          "generated_value": 3030187.0
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "organization_id",
+        "expected_value": 3030187,
+        "generated_value": 3030187
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "https://www.linkedin.com/company/cashflow-it",
+          "generated_string": "https://www.linkedin.com/company/cashflow-it"
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "linkedin_url",
+        "expected_value": "https://www.linkedin.com/company/cashflow-it",
+        "generated_value": "https://www.linkedin.com/company/cashflow-it"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 0.0,
+          "generated_value": 0.0
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "employee_or_follower_count",
+        "expected_value": 0,
+        "generated_value": 0
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 484508.0,
+          "generated_value": 484508.0
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "record_id",
+        "expected_value": 484508,
+        "generated_value": 484508
+      },
+      {
+        "match": false,
+        "match_type": "none",
+        "similarity": 0.0,
+        "expected_type": "null",
+        "generated_type": "string",
+        "details": {},
+        "table": "t",
+        "row_index": 0,
+        "field": "funding_status",
+        "expected_value": null,
+        "generated_value": "No Known Funding"
+      },
+      {
+        "match": false,
+        "match_type": "none",
+        "similarity": 0.0,
+        "expected_type": "string",
+        "generated_type": "null",
+        "details": {},
+        "table": "t",
+        "row_index": 0,
+        "field": "funding_round",
+        "expected_value": "No Known Funding",
+        "generated_value": null
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "https://twitter.com/cashflowit",
+          "generated_string": "https://twitter.com/cashflowit"
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "twitter_url",
+        "expected_value": "https://twitter.com/cashflowit",
+        "generated_value": "https://twitter.com/cashflowit"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 0.0,
+          "generated_value": 0.0
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "funding_total",
+        "expected_value": 0.0,
+        "generated_value": 0.0
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 0.0,
+          "generated_value": 0.0
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "is_funded_flag",
+        "expected_value": 0,
+        "generated_value": 0
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "http://rurelec.com",
+          "generated_string": "http://rurelec.com"
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "website_url",
+        "expected_value": "http://rurelec.com",
+        "generated_value": "http://rurelec.com"
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "https://www.facebook.com/Energía-del-Sur-SA-365740220141402/",
+          "generated_string": "https://www.facebook.com/Energía-del-Sur-SA-365740220141402/"
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "facebook_url",
+        "expected_value": "https://www.facebook.com/Energía-del-Sur-SA-365740220141402/",
+        "generated_value": "https://www.facebook.com/Energía-del-Sur-SA-365740220141402/"
+      },
+      {
+        "match": true,
+        "match_type": "date_normalized",
+        "similarity": 1.0,
+        "expected_type": "date",
+        "generated_type": "date",
+        "details": {},
+        "table": "t",
+        "row_index": 1,
+        "field": "date_updated_2",
+        "expected_value": "2015-12-07",
+        "generated_value": "2015-12-07"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 1.0,
+          "generated_value": 1.0
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "status_flag",
+        "expected_value": 1,
+        "generated_value": 1
+      },
+      {
+        "match": true,
+        "match_type": "date_normalized",
+        "similarity": 1.0,
+        "expected_type": "date",
+        "generated_type": "date",
+        "details": {},
+        "table": "t",
+        "row_index": 1,
+        "field": "date_updated_1",
+        "expected_value": "2015-12-07",
+        "generated_value": "2015-12-07"
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 0.95,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "Rurelec",
+          "generated_string": "rurelec.com"
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "company_name",
+        "expected_value": "Rurelec",
+        "generated_value": "rurelec.com"
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "Startups",
+          "generated_string": "Startups"
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "entity_type",
+        "expected_value": "Startups",
+        "generated_value": "Startups"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 3042723.0,
+          "generated_value": 3042723.0
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "organization_id",
+        "expected_value": 3042723,
+        "generated_value": 3042723
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 0.95,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "https://www.linkedin.com/company/rurelec-plc-rur-",
+          "generated_string": "https://www.linkedin.com/company/rurelec-plc-rur"
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "linkedin_url",
+        "expected_value": "https://www.linkedin.com/company/rurelec-plc-rur-",
+        "generated_value": "https://www.linkedin.com/company/rurelec-plc-rur"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 0.0,
+          "generated_value": 0.0
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "employee_or_follower_count",
+        "expected_value": 0,
+        "generated_value": 0
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 497044.0,
+          "generated_value": 497044.0
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "record_id",
+        "expected_value": 497044,
+        "generated_value": 497044
+      },
+      {
+        "match": false,
+        "match_type": "none",
+        "similarity": 0.0,
+        "expected_type": "null",
+        "generated_type": "string",
+        "details": {},
+        "table": "t",
+        "row_index": 1,
+        "field": "funding_status",
+        "expected_value": null,
+        "generated_value": "No Known Funding"
+      },
+      {
+        "match": false,
+        "match_type": "none",
+        "similarity": 0.0,
+        "expected_type": "numeric",
+        "generated_type": "null",
+        "details": {},
+        "table": "t",
+        "row_index": 2,
+        "field": "region_or_continent",
+        "expected_value": "0",
+        "generated_value": null
+      },
+      {
+        "match": false,
+        "match_type": "none",
+        "similarity": 0.0,
+        "expected_type": "numeric",
+        "generated_type": "null",
+        "details": {},
+        "table": "t",
+        "row_index": 2,
+        "field": "headquarters_region",
+        "expected_value": "0",
+        "generated_value": null
+      },
+      {
+        "match": false,
+        "match_type": "none",
+        "similarity": 0.0,
+        "expected_type": "numeric",
+        "generated_type": "null",
+        "details": {},
+        "table": "t",
+        "row_index": 2,
+        "field": "metro_area",
+        "expected_value": "0",
+        "generated_value": null
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 0.0,
+          "generated_value": 0.0
+        },
+        "table": "t",
+        "row_index": 2,
+        "field": "funding_total",
+        "expected_value": 0.0,
+        "generated_value": 0.0
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 0.0,
+          "generated_value": 0.0
+        },
+        "table": "t",
+        "row_index": 2,
+        "field": "is_funded_flag",
+        "expected_value": 0,
+        "generated_value": 0
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "shiseg.com",
+          "generated_string": "shiseg.com"
+        },
+        "table": "t",
+        "row_index": 2,
+        "field": "website_url",
+        "expected_value": "shiseg.com",
+        "generated_value": "shiseg.com"
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "--",
+          "generated_string": "--"
+        },
+        "table": "t",
+        "row_index": 2,
+        "field": "country",
+        "expected_value": "--",
+        "generated_value": "--"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 1.0,
+          "generated_value": 1.0
+        },
+        "table": "t",
+        "row_index": 2,
+        "field": "status_flag",
+        "expected_value": 1,
+        "generated_value": 1
+      },
+      {
+        "match": false,
+        "match_type": "none",
+        "similarity": 0.0,
+        "expected_type": "numeric",
+        "generated_type": "null",
+        "details": {},
+        "table": "t",
+        "row_index": 2,
+        "field": "city",
+        "expected_value": "0",
+        "generated_value": null
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "Nadas bar Stockholm",
+          "generated_string": "Nadas bar Stockholm"
+        },
+        "table": "t",
+        "row_index": 2,
+        "field": "company_name",
+        "expected_value": "Nadas bar Stockholm",
+        "generated_value": "Nadas bar Stockholm"
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "Startups",
+          "generated_string": "Startups"
+        },
+        "table": "t",
+        "row_index": 2,
+        "field": "entity_type",
+        "expected_value": "Startups",
+        "generated_value": "Startups"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 1528582.0,
+          "generated_value": 1528582.0
+        },
+        "table": "t",
+        "row_index": 2,
+        "field": "organization_id",
+        "expected_value": 1528582,
+        "generated_value": 1528582
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 551.0,
+          "generated_value": 551.0
+        },
+        "table": "t",
+        "row_index": 2,
+        "field": "employee_or_follower_count",
+        "expected_value": 551,
+        "generated_value": 551
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 239004.0,
+          "generated_value": 239004.0
+        },
+        "table": "t",
+        "row_index": 2,
+        "field": "record_id",
+        "expected_value": 239004,
+        "generated_value": 239004
+      },
+      {
+        "match": false,
+        "match_type": "none",
+        "similarity": 0.0,
+        "expected_type": "null",
+        "generated_type": "string",
+        "details": {},
+        "table": "t",
+        "row_index": 2,
+        "field": "funding_status",
+        "expected_value": null,
+        "generated_value": "No Known Funding"
+      }
+    ]
+  }
+}

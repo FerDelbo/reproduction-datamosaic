@@ -1,0 +1,57 @@
+{
+  "AwardType": [
+    {
+      "award_type_code": "D",
+      "award_type": "DELIVERY ORDER",
+      "award_type_key": 1
+    },
+    {
+      "award_type_code": "C",
+      "award_type": "BPA CALL",
+      "award_type_key": 2
+    }
+  ],
+  "Bureau": [],
+  "FundingDepartment": [
+    {
+      "code": "FTS",
+      "short_name": "Federal Technology Service",
+      "description": "Provides technology solutions to federal agencies."
+    },
+    {
+      "code": "PBS",
+      "short_name": "Public Buildings Service",
+      "description": "Manages and maintains federal buildings and facilities."
+    },
+    {
+      "code": "GWAC",
+      "short_name": "Government-Wide Acquisition Contract",
+      "description": "A contract that provides government-wide access to products and services."
+    }
+  ],
+  "FundingAgency": [
+    {
+      "funding_agency_key": 1,
+      "funding_agency": "FAA",
+      "funding_agency_name": "Federal Aviation Administration",
+      "code": "FA"
+    },
+    {
+      "funding_agency_key": 2,
+      "funding_agency": "NASA",
+      "funding_agency_name": "National Aeronautics and Space Administration",
+      "code": "NA"
+    },
+    {
+      "funding_agency_key": 3,
+      "funding_agency": "DOD",
+      "funding_agency_name": "Department of Defense",
+      "code": "DO"
+    }
+  ],
+  "Category": [],
+  "ProductServiceCode": [],
+  "Naics": [],
+  "ReferencedIDV": [],
+  "Contract": []
+}

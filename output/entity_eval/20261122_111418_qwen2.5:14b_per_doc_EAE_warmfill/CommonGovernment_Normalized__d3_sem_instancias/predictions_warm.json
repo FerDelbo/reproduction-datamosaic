@@ -1,0 +1,58 @@
+{
+  "AwardType": [
+    {
+      "award_type_code": "D",
+      "award_type": "DELIVERY ORDER",
+      "award_type_key": 1
+    },
+    {
+      "award_type_code": "C",
+      "award_type": "BPA CALL",
+      "award_type_key": 2
+    }
+  ],
+  "Bureau": [],
+  "FundingDepartment": [
+    {
+      "code": "FTS",
+      "short_name": "Federal Technology Service",
+      "description": "Provides technology solutions to federal agencies."
+    },
+    {
+      "code": "PBS",
+      "short_name": "Public Buildings Service",
+      "description": "Manages and maintains federal buildings and facilities."
+    },
+    {
+      "code": "GSA",
+      "short_name": "General Services Administration",
+      "description": "Supports other federal agencies in their mission to serve the American people."
+    },
+    {
+      "code": "GWAC",
+      "short_name": "Government-Wide Acquisition Contract",
+      "description": "A contract vehicle for the acquisition of information technology services."
+    }
+  ],
+  "FundingAgency": [],
+  "Category": [
+    {
+      "level2_category": "Federal Technology Service",
+      "level1_category": "Service"
+    },
+    {
+      "level2_category": "Public Buildings Service",
+      "level1_category": "Service"
+    }
+  ],
+  "ProductServiceCode": [],
+  "Naics": [],
+  "ReferencedIDV": [
+    {
+      "refidvid_agencyid": "1234",
+      "refidvid_piid": "PIID1234567890123456789012345678901234",
+      "whocanuse": "Authorized for use by the Federal Technology Service (FTS) and Public Buildings Service (PBS)"
+    }
+  ],
+  "Contract": []
+}

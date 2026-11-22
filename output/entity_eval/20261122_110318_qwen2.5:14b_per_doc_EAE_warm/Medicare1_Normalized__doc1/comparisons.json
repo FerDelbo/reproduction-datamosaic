@@ -1,0 +1,1954 @@
+{
+  "cold": {
+    "Provider": [
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "S",
+          "generated_string": "S"
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "description_flag",
+        "expected_value": "S",
+        "generated_value": "S"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 1619177763.0,
+          "generated_value": 1619177763.0
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "npi",
+        "expected_value": 1619177763,
+        "generated_value": 1619177763
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "ADAM",
+          "generated_string": "Adam"
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "nppes_provider_first_name",
+        "expected_value": "ADAM",
+        "generated_value": "Adam"
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "ALTERMAN",
+          "generated_string": "ALTERMAN"
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "nppes_provider_last_org_name",
+        "expected_value": "ALTERMAN",
+        "generated_value": "ALTERMAN"
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "RAINBOW CITY",
+          "generated_string": "Rainbow City"
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "nppes_provider_city",
+        "expected_value": "RAINBOW CITY",
+        "generated_value": "Rainbow City"
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "AL",
+          "generated_string": "AL"
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "nppes_provider_state",
+        "expected_value": "AL",
+        "generated_value": "AL"
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "Family Practice",
+          "generated_string": "family practice"
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "specialty_desc",
+        "expected_value": "Family Practice",
+        "generated_value": "family practice"
+      }
+    ],
+    "Prescription": [
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 367.363636363636,
+          "generated_value": 367.363636363636
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "calculation_3170826185336909",
+        "expected_value": 367.363636363636,
+        "generated_value": 367.363636363636
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "OXYCONTIN",
+          "generated_string": "OXYCONTIN"
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "drug_name",
+        "expected_value": "OXYCONTIN",
+        "generated_value": "OXYCONTIN"
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "OXYCODONE HCL",
+          "generated_string": "OXYCODONE HCL"
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "generic_name",
+        "expected_value": "OXYCODONE HCL",
+        "generated_value": "OXYCODONE HCL"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 9692.14909090909,
+          "generated_value": 9692.14909090909
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "calculation_7130826185400024",
+        "expected_value": 9692.14909090909,
+        "generated_value": 9692.14909090909
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 36.0,
+          "generated_value": 36.0
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "avg day supply/bene (bin)",
+        "expected_value": 36,
+        "generated_value": 36
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 1619177763.0,
+          "generated_value": 1619177763.0
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "npi",
+        "expected_value": 1619177763,
+        "generated_value": 1619177763
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 4041.0,
+          "generated_value": 4041.0
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "total_day_supply",
+        "expected_value": 4041,
+        "generated_value": 4041
+      },
+      {
+        "match": false,
+        "match_type": "none",
+        "similarity": 0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "expected_value": 6.59574610244989,
+          "generated_value": 2423.03727272727
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "calculation_9030826185528129",
+        "expected_value": 6.59574610244989,
+        "generated_value": 2423.03727272727
+      },
+      {
+        "match": false,
+        "match_type": "none",
+        "similarity": 0.0,
+        "expected_type": "numeric",
+        "generated_type": "null",
+        "details": {},
+        "table": "t",
+        "row_index": 0,
+        "field": "bene_count_ge65",
+        "expected_value": 0,
+        "generated_value": null
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 106613.64,
+          "generated_value": 106613.64
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "total_drug_cost",
+        "expected_value": 106613.64,
+        "generated_value": 106613.64
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 1.0,
+          "generated_value": 1.0
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "number of records",
+        "expected_value": 1,
+        "generated_value": 1
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 142.0,
+          "generated_value": 142.0
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "total_claim_count",
+        "expected_value": 142,
+        "generated_value": 142
+      },
+      {
+        "match": false,
+        "match_type": "none",
+        "similarity": 0.0,
+        "expected_type": "numeric",
+        "generated_type": "null",
+        "details": {},
+        "table": "t",
+        "row_index": 0,
+        "field": "total_day_supply_ge65",
+        "expected_value": 0,
+        "generated_value": null
+      },
+      {
+        "match": false,
+        "match_type": "none",
+        "similarity": 0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "expected_value": 2423.03727272727,
+          "generated_value": 9692.14909090909
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "calculation_3170826185505725",
+        "expected_value": 2423.03727272727,
+        "generated_value": 9692.14909090909
+      },
+      {
+        "match": false,
+        "match_type": "none",
+        "similarity": 0.0,
+        "expected_type": "numeric",
+        "generated_type": "null",
+        "details": {},
+        "table": "t",
+        "row_index": 0,
+        "field": "total_drug_cost_ge65",
+        "expected_value": 0.0,
+        "generated_value": null
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 11.0,
+          "generated_value": 11.0
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "bene_count",
+        "expected_value": 11,
+        "generated_value": 11
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 0.0,
+          "generated_value": 0.0
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "calculation_6710826185428006",
+        "expected_value": 0,
+        "generated_value": 0
+      },
+      {
+        "match": false,
+        "match_type": "none",
+        "similarity": 0.0,
+        "expected_type": "numeric",
+        "generated_type": "null",
+        "details": {},
+        "table": "t",
+        "row_index": 0,
+        "field": "total_claim_count_ge65",
+        "expected_value": 0,
+        "generated_value": null
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 275.821428571429,
+          "generated_value": 275.821428571429
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "calculation_3170826185336909",
+        "expected_value": 275.821428571429,
+        "generated_value": 275.821428571429
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "CARISOPRODOL",
+          "generated_string": "CARISOPRODOL"
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "drug_name",
+        "expected_value": "CARISOPRODOL",
+        "generated_value": "CARISOPRODOL"
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "CARISOPRODOL",
+          "generated_string": "CARISOPRODOL"
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "generic_name",
+        "expected_value": "CARISOPRODOL",
+        "generated_value": "CARISOPRODOL"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 179.533214285714,
+          "generated_value": 179.533214285714
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "calculation_7130826185400024",
+        "expected_value": 179.533214285714,
+        "generated_value": 179.533214285714
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 27.0,
+          "generated_value": 27.0
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "avg day supply/bene (bin)",
+        "expected_value": 27,
+        "generated_value": 27
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 1619177763.0,
+          "generated_value": 1619177763.0
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "npi",
+        "expected_value": 1619177763,
+        "generated_value": 1619177763
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 7723.0,
+          "generated_value": 7723.0
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "total_day_supply",
+        "expected_value": 7723,
+        "generated_value": 7723
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 0.650903793862489,
+          "generated_value": 0.650903793862489
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "calculation_9030826185528129",
+        "expected_value": 0.650903793862489,
+        "generated_value": 0.650903793862489
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 5026.93,
+          "generated_value": 5026.93
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "total_drug_cost",
+        "expected_value": 5026.93,
+        "generated_value": 5026.93
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 1.0,
+          "generated_value": 1.0
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "number of records",
+        "expected_value": 1,
+        "generated_value": 1
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 273.0,
+          "generated_value": 273.0
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "total_claim_count",
+        "expected_value": 273,
+        "generated_value": 273
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 1550.0,
+          "generated_value": 1550.0
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "total_day_supply_ge65",
+        "expected_value": 1550,
+        "generated_value": 1550
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "*",
+          "generated_string": "*"
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "bene_count_ge65_redact_flag",
+        "expected_value": "*",
+        "generated_value": "*"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 179.533214285714,
+          "generated_value": 179.533214285714
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "calculation_3170826185505725",
+        "expected_value": 179.533214285714,
+        "generated_value": 179.533214285714
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 1361.24,
+          "generated_value": 1361.24
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "total_drug_cost_ge65",
+        "expected_value": 1361.24,
+        "generated_value": 1361.24
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 28.0,
+          "generated_value": 28.0
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "bene_count",
+        "expected_value": 28,
+        "generated_value": 28
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 0.0,
+          "generated_value": 0.0
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "calculation_6710826185428006",
+        "expected_value": 0,
+        "generated_value": 0
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 57.0,
+          "generated_value": 57.0
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "total_claim_count_ge65",
+        "expected_value": 57,
+        "generated_value": 57
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 5.0,
+          "generated_value": 5.0
+        },
+        "table": "t",
+        "row_index": 2,
+        "field": "calculation_3170826185336909",
+        "expected_value": 5.0,
+        "generated_value": 5.0
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "AZITHROMYCIN",
+          "generated_string": "AZITHROMYCIN"
+        },
+        "table": "t",
+        "row_index": 2,
+        "field": "drug_name",
+        "expected_value": "AZITHROMYCIN",
+        "generated_value": "AZITHROMYCIN"
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "AZITHROMYCIN",
+          "generated_string": "AZITHROMYCIN"
+        },
+        "table": "t",
+        "row_index": 2,
+        "field": "generic_name",
+        "expected_value": "AZITHROMYCIN",
+        "generated_value": "AZITHROMYCIN"
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "*",
+          "generated_string": "*"
+        },
+        "table": "t",
+        "row_index": 2,
+        "field": "ge65_redact_flag",
+        "expected_value": "*",
+        "generated_value": "*"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 9.53291666666667,
+          "generated_value": 9.53291666666667
+        },
+        "table": "t",
+        "row_index": 2,
+        "field": "calculation_7130826185400024",
+        "expected_value": 9.53291666666667,
+        "generated_value": 9.53291666666667
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 0.0,
+          "generated_value": 0.0
+        },
+        "table": "t",
+        "row_index": 2,
+        "field": "avg day supply/bene (bin)",
+        "expected_value": 0,
+        "generated_value": 0
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 1619177763.0,
+          "generated_value": 1619177763.0
+        },
+        "table": "t",
+        "row_index": 2,
+        "field": "npi",
+        "expected_value": 1619177763,
+        "generated_value": 1619177763
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 120.0,
+          "generated_value": 120.0
+        },
+        "table": "t",
+        "row_index": 2,
+        "field": "total_day_supply",
+        "expected_value": 120,
+        "generated_value": 120
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 1.90658333333333,
+          "generated_value": 1.90658333333333
+        },
+        "table": "t",
+        "row_index": 2,
+        "field": "calculation_9030826185528129",
+        "expected_value": 1.90658333333333,
+        "generated_value": 1.90658333333333
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 228.79,
+          "generated_value": 228.79
+        },
+        "table": "t",
+        "row_index": 2,
+        "field": "total_drug_cost",
+        "expected_value": 228.79,
+        "generated_value": 228.79
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 1.0,
+          "generated_value": 1.0
+        },
+        "table": "t",
+        "row_index": 2,
+        "field": "number of records",
+        "expected_value": 1,
+        "generated_value": 1
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 25.0,
+          "generated_value": 25.0
+        },
+        "table": "t",
+        "row_index": 2,
+        "field": "total_claim_count",
+        "expected_value": 25,
+        "generated_value": 25
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "*",
+          "generated_string": "*"
+        },
+        "table": "t",
+        "row_index": 2,
+        "field": "bene_count_ge65_redact_flag",
+        "expected_value": "*",
+        "generated_value": "*"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 9.53291666666667,
+          "generated_value": 9.53291666666667
+        },
+        "table": "t",
+        "row_index": 2,
+        "field": "calculation_3170826185505725",
+        "expected_value": 9.53291666666667,
+        "generated_value": 9.53291666666667
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 24.0,
+          "generated_value": 24.0
+        },
+        "table": "t",
+        "row_index": 2,
+        "field": "bene_count",
+        "expected_value": 24,
+        "generated_value": 24
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 0.0,
+          "generated_value": 0.0
+        },
+        "table": "t",
+        "row_index": 2,
+        "field": "calculation_6710826185428006",
+        "expected_value": 0,
+        "generated_value": 0
+      }
+    ]
+  },
+  "warm": {
+    "Provider": [
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "S",
+          "generated_string": "S"
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "description_flag",
+        "expected_value": "S",
+        "generated_value": "S"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 1619177763.0,
+          "generated_value": 1619177763.0
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "npi",
+        "expected_value": 1619177763,
+        "generated_value": 1619177763
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "ADAM",
+          "generated_string": "Adam"
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "nppes_provider_first_name",
+        "expected_value": "ADAM",
+        "generated_value": "Adam"
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "ALTERMAN",
+          "generated_string": "ALTERMAN"
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "nppes_provider_last_org_name",
+        "expected_value": "ALTERMAN",
+        "generated_value": "ALTERMAN"
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "RAINBOW CITY",
+          "generated_string": "Rainbow City"
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "nppes_provider_city",
+        "expected_value": "RAINBOW CITY",
+        "generated_value": "Rainbow City"
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "AL",
+          "generated_string": "AL"
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "nppes_provider_state",
+        "expected_value": "AL",
+        "generated_value": "AL"
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "Family Practice",
+          "generated_string": "family practice"
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "specialty_desc",
+        "expected_value": "Family Practice",
+        "generated_value": "family practice"
+      }
+    ],
+    "Prescription": [
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 367.363636363636,
+          "generated_value": 367.363636363636
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "calculation_3170826185336909",
+        "expected_value": 367.363636363636,
+        "generated_value": 367.363636363636
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "OXYCONTIN",
+          "generated_string": "OXYCONTIN"
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "drug_name",
+        "expected_value": "OXYCONTIN",
+        "generated_value": "OXYCONTIN"
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "OXYCODONE HCL",
+          "generated_string": "OXYCODONE HCL"
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "generic_name",
+        "expected_value": "OXYCODONE HCL",
+        "generated_value": "OXYCODONE HCL"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 9692.14909090909,
+          "generated_value": 9692.14909090909
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "calculation_7130826185400024",
+        "expected_value": 9692.14909090909,
+        "generated_value": 9692.14909090909
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 36.0,
+          "generated_value": 36.0
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "avg day supply/bene (bin)",
+        "expected_value": 36,
+        "generated_value": 36
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 1619177763.0,
+          "generated_value": 1619177763.0
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "npi",
+        "expected_value": 1619177763,
+        "generated_value": 1619177763
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 4041.0,
+          "generated_value": 4041.0
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "total_day_supply",
+        "expected_value": 4041,
+        "generated_value": 4041
+      },
+      {
+        "match": false,
+        "match_type": "none",
+        "similarity": 0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "expected_value": 6.59574610244989,
+          "generated_value": 2423.03727272727
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "calculation_9030826185528129",
+        "expected_value": 6.59574610244989,
+        "generated_value": 2423.03727272727
+      },
+      {
+        "match": false,
+        "match_type": "none",
+        "similarity": 0.0,
+        "expected_type": "numeric",
+        "generated_type": "null",
+        "details": {},
+        "table": "t",
+        "row_index": 0,
+        "field": "bene_count_ge65",
+        "expected_value": 0,
+        "generated_value": null
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 106613.64,
+          "generated_value": 106613.64
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "total_drug_cost",
+        "expected_value": 106613.64,
+        "generated_value": 106613.64
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 1.0,
+          "generated_value": 1.0
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "number of records",
+        "expected_value": 1,
+        "generated_value": 1
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 142.0,
+          "generated_value": 142.0
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "total_claim_count",
+        "expected_value": 142,
+        "generated_value": 142
+      },
+      {
+        "match": false,
+        "match_type": "none",
+        "similarity": 0.0,
+        "expected_type": "numeric",
+        "generated_type": "null",
+        "details": {},
+        "table": "t",
+        "row_index": 0,
+        "field": "total_day_supply_ge65",
+        "expected_value": 0,
+        "generated_value": null
+      },
+      {
+        "match": false,
+        "match_type": "none",
+        "similarity": 0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "expected_value": 2423.03727272727,
+          "generated_value": 9692.14909090909
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "calculation_3170826185505725",
+        "expected_value": 2423.03727272727,
+        "generated_value": 9692.14909090909
+      },
+      {
+        "match": false,
+        "match_type": "none",
+        "similarity": 0.0,
+        "expected_type": "numeric",
+        "generated_type": "null",
+        "details": {},
+        "table": "t",
+        "row_index": 0,
+        "field": "total_drug_cost_ge65",
+        "expected_value": 0.0,
+        "generated_value": null
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 11.0,
+          "generated_value": 11.0
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "bene_count",
+        "expected_value": 11,
+        "generated_value": 11
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 0.0,
+          "generated_value": 0.0
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "calculation_6710826185428006",
+        "expected_value": 0,
+        "generated_value": 0
+      },
+      {
+        "match": false,
+        "match_type": "none",
+        "similarity": 0.0,
+        "expected_type": "numeric",
+        "generated_type": "null",
+        "details": {},
+        "table": "t",
+        "row_index": 0,
+        "field": "total_claim_count_ge65",
+        "expected_value": 0,
+        "generated_value": null
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 275.821428571429,
+          "generated_value": 275.821428571429
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "calculation_3170826185336909",
+        "expected_value": 275.821428571429,
+        "generated_value": 275.821428571429
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "CARISOPRODOL",
+          "generated_string": "CARISOPRODOL"
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "drug_name",
+        "expected_value": "CARISOPRODOL",
+        "generated_value": "CARISOPRODOL"
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "CARISOPRODOL",
+          "generated_string": "CARISOPRODOL"
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "generic_name",
+        "expected_value": "CARISOPRODOL",
+        "generated_value": "CARISOPRODOL"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 179.533214285714,
+          "generated_value": 179.533214285714
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "calculation_7130826185400024",
+        "expected_value": 179.533214285714,
+        "generated_value": 179.533214285714
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 27.0,
+          "generated_value": 27.0
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "avg day supply/bene (bin)",
+        "expected_value": 27,
+        "generated_value": 27
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 1619177763.0,
+          "generated_value": 1619177763.0
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "npi",
+        "expected_value": 1619177763,
+        "generated_value": 1619177763
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 7723.0,
+          "generated_value": 7723.0
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "total_day_supply",
+        "expected_value": 7723,
+        "generated_value": 7723
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 0.650903793862489,
+          "generated_value": 0.650903793862489
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "calculation_9030826185528129",
+        "expected_value": 0.650903793862489,
+        "generated_value": 0.650903793862489
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 5026.93,
+          "generated_value": 5026.93
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "total_drug_cost",
+        "expected_value": 5026.93,
+        "generated_value": 5026.93
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 1.0,
+          "generated_value": 1.0
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "number of records",
+        "expected_value": 1,
+        "generated_value": 1
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 273.0,
+          "generated_value": 273.0
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "total_claim_count",
+        "expected_value": 273,
+        "generated_value": 273
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 1550.0,
+          "generated_value": 1550.0
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "total_day_supply_ge65",
+        "expected_value": 1550,
+        "generated_value": 1550
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "*",
+          "generated_string": "*"
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "bene_count_ge65_redact_flag",
+        "expected_value": "*",
+        "generated_value": "*"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 179.533214285714,
+          "generated_value": 179.533214285714
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "calculation_3170826185505725",
+        "expected_value": 179.533214285714,
+        "generated_value": 179.533214285714
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 1361.24,
+          "generated_value": 1361.24
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "total_drug_cost_ge65",
+        "expected_value": 1361.24,
+        "generated_value": 1361.24
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 28.0,
+          "generated_value": 28.0
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "bene_count",
+        "expected_value": 28,
+        "generated_value": 28
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 0.0,
+          "generated_value": 0.0
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "calculation_6710826185428006",
+        "expected_value": 0,
+        "generated_value": 0
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 57.0,
+          "generated_value": 57.0
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "total_claim_count_ge65",
+        "expected_value": 57,
+        "generated_value": 57
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 5.0,
+          "generated_value": 5.0
+        },
+        "table": "t",
+        "row_index": 2,
+        "field": "calculation_3170826185336909",
+        "expected_value": 5.0,
+        "generated_value": 5.0
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "AZITHROMYCIN",
+          "generated_string": "AZITHROMYCIN"
+        },
+        "table": "t",
+        "row_index": 2,
+        "field": "drug_name",
+        "expected_value": "AZITHROMYCIN",
+        "generated_value": "AZITHROMYCIN"
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "AZITHROMYCIN",
+          "generated_string": "AZITHROMYCIN"
+        },
+        "table": "t",
+        "row_index": 2,
+        "field": "generic_name",
+        "expected_value": "AZITHROMYCIN",
+        "generated_value": "AZITHROMYCIN"
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "*",
+          "generated_string": "*"
+        },
+        "table": "t",
+        "row_index": 2,
+        "field": "ge65_redact_flag",
+        "expected_value": "*",
+        "generated_value": "*"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 9.53291666666667,
+          "generated_value": 9.53291666666667
+        },
+        "table": "t",
+        "row_index": 2,
+        "field": "calculation_7130826185400024",
+        "expected_value": 9.53291666666667,
+        "generated_value": 9.53291666666667
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 0.0,
+          "generated_value": 0.0
+        },
+        "table": "t",
+        "row_index": 2,
+        "field": "avg day supply/bene (bin)",
+        "expected_value": 0,
+        "generated_value": 0
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 1619177763.0,
+          "generated_value": 1619177763.0
+        },
+        "table": "t",
+        "row_index": 2,
+        "field": "npi",
+        "expected_value": 1619177763,
+        "generated_value": 1619177763
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 120.0,
+          "generated_value": 120.0
+        },
+        "table": "t",
+        "row_index": 2,
+        "field": "total_day_supply",
+        "expected_value": 120,
+        "generated_value": 120
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 1.90658333333333,
+          "generated_value": 1.90658333333333
+        },
+        "table": "t",
+        "row_index": 2,
+        "field": "calculation_9030826185528129",
+        "expected_value": 1.90658333333333,
+        "generated_value": 1.90658333333333
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 228.79,
+          "generated_value": 228.79
+        },
+        "table": "t",
+        "row_index": 2,
+        "field": "total_drug_cost",
+        "expected_value": 228.79,
+        "generated_value": 228.79
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 1.0,
+          "generated_value": 1.0
+        },
+        "table": "t",
+        "row_index": 2,
+        "field": "number of records",
+        "expected_value": 1,
+        "generated_value": 1
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 25.0,
+          "generated_value": 25.0
+        },
+        "table": "t",
+        "row_index": 2,
+        "field": "total_claim_count",
+        "expected_value": 25,
+        "generated_value": 25
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "*",
+          "generated_string": "*"
+        },
+        "table": "t",
+        "row_index": 2,
+        "field": "bene_count_ge65_redact_flag",
+        "expected_value": "*",
+        "generated_value": "*"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 9.53291666666667,
+          "generated_value": 9.53291666666667
+        },
+        "table": "t",
+        "row_index": 2,
+        "field": "calculation_3170826185505725",
+        "expected_value": 9.53291666666667,
+        "generated_value": 9.53291666666667
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 24.0,
+          "generated_value": 24.0
+        },
+        "table": "t",
+        "row_index": 2,
+        "field": "bene_count",
+        "expected_value": 24,
+        "generated_value": 24
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 0.0,
+          "generated_value": 0.0
+        },
+        "table": "t",
+        "row_index": 2,
+        "field": "calculation_6710826185428006",
+        "expected_value": 0,
+        "generated_value": 0
+      }
+    ]
+  }
+}

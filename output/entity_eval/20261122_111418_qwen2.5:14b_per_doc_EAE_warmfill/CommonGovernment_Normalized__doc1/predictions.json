@@ -1,0 +1,287 @@
+{
+  "AwardType": [
+    {
+      "award_type_code": "C",
+      "award_type": "DELIVERY ORDER",
+      "award_type_key": 3
+    }
+  ],
+  "Bureau": [
+    {
+      "agency_code": "17",
+      "bureau_code": "00",
+      "bureau_name": "DEPT OF THE NAVY"
+    },
+    {
+      "agency_code": "47",
+      "bureau_code": "40",
+      "bureau_name": "PUBLIC BUILDINGS SERVICE"
+    },
+    {
+      "agency_code": "70",
+      "bureau_code": "22",
+      "bureau_name": "FEDERAL EMERGENCY MANAGEMENT AGENCY"
+    }
+  ],
+  "FundingDepartment": [
+    {
+      "code": "17",
+      "short_name": "NAVY",
+      "description": "DEPARTMENT OF NAVY"
+    },
+    {
+      "code": "47",
+      "short_name": "GSA",
+      "description": "GENERAL SERVICES ADMINISTRATION"
+    },
+    {
+      "code": "70",
+      "short_name": "DHS",
+      "description": "DEPARTMENT OF HOMELAND SECURITY"
+    }
+  ],
+  "FundingAgency": [
+    {
+      "funding_agency_key": 1300227316,
+      "funding_agency": "17",
+      "funding_agency_name": "DEPARTMENT OF NAVY",
+      "code": "17"
+    },
+    {
+      "funding_agency_key": 1300229616,
+      "funding_agency": "47",
+      "funding_agency_name": "GENERAL SERVICES ADMINISTRATION",
+      "code": "47"
+    },
+    {
+      "funding_agency_key": 1300232916,
+      "funding_agency": "70",
+      "funding_agency_name": "DEPARTMENT OF HOMELAND SECURITY",
+      "code": "70"
+    }
+  ],
+  "Category": [
+    {
+      "level2_category": "CONSTRUCTION RELATED SERVICES",
+      "level1_category": "FACILITIES & CONSTRUCTION"
+    },
+    {
+      "level2_category": "FACILITY RELATED SERVICES",
+      "level1_category": "FACILITIES & CONSTRUCTION"
+    }
+  ],
+  "ProductServiceCode": [
+    {
+      "psc_code": "C111",
+      "prod_or_serv_code": "C111",
+      "prod_or_serv_code_desc": "BLDGS  AMP; FAC / ADMIN  AMP; SVC B",
+      "psc_key": -1652995888,
+      "psc_code_description": "C111 (BLDGS & FAC / ADMIN & SVC BLDGS)",
+      "level2_category": "FACILITIES & CONSTRUCTION, sub-category CONSTRUCTION RELATED SERVICES"
+    },
+    {
+      "psc_code": "S112",
+      "prod_or_serv_code": "S112",
+      "prod_or_serv_code_desc": "ELECTRIC SERVICES",
+      "psc_key": -1653005308,
+      "psc_code_description": "S112 (UTILITIES- ELECTRIC)",
+      "level2_category": "FACILITIES & CONSTRUCTION, sub-category FACILITY RELATED SERVICES"
+    }
+  ],
+  "Naics": [
+    {
+      "naics_code": "561210",
+      "naics_name": "FACILITIES SUPPORT SERVICES"
+    },
+    {
+      "naics_code": "221112",
+      "naics_name": "FOSSIL FUEL ELECTRIC POWER GENERATI"
+    }
+  ],
+  "ReferencedIDV": [
+    {
+      "refidvid_agencyid": "9700",
+      "refidvid_piid": "N4008007D0374",
+      "whocanuse": "ONLY MY AGENCY"
+    },
+    {
+      "refidvid_agencyid": "4740",
+      "refidvid_piid": "GS00P08BSD0574",
+      "whocanuse": "ALL AGENCIES"
+    }
+  ],
+  "Contract": [
+    {
+      "RecordID": 32,
+      "Number of Records": 1,
+      "a_aid_acontid_agencyid": "9700",
+      "a_aid_acontid_piid": "7168",
+      "ag_name": "DEPARTMENT OF NAVY",
+      "agency_code": "17",
+      "ase_rowid": 0,
+      "award_type_code": "C",
+      "baseandalloptionsvalue": 20680.0,
+      "baseandexercisedoptionsvalue": 20680.0,
+      "bureau_code": "00",
+      "cd_contactiontype": "C",
+      "co_name": "NAV FAC ENGINEERING CMD WASHINGTON",
+      "co_state": "DC",
+      "contract_num": "N4008007D0374",
+      "contract_signeddate": "2009-10-01 00:00:00",
+      "contractingofficeagencyid": "1700",
+      "count_fetched": 87990,
+      "count_total": 87990,
+      "fk_epa_des_prod": 5,
+      "fk_rec_mat": 3,
+      "ftsdollar": 0.0,
+      "funding_agency_key": 1300227316,
+      "gsadollar": 0.0,
+      "gsaotherdollar": 0.0,
+      "gwacs": 0.0,
+      "naics_code": "561210",
+      "nongsadollar": 20680.0,
+      "obligatedamount": 20680.0,
+      "obligatedamount_1": 0,
+      "pbsdollar": 0.0,
+      "primary_contract_piid": "7168",
+      "psc_code": "C111",
+      "quarter": "1",
+      "refidvid_agencyid": "9700",
+      "refidvid_piid": "N4008007D0374",
+      "signeddate": "2009-10-01 00:00:00",
+      "vend_contoffbussizedeterm": "O",
+      "vend_dunsnumber": "858888761",
+      "vend_vendorname": "EMCOR GOVERNMENT SERVICES, INC.",
+      "year": "2010"
+    },
+    {
+      "RecordID": 33,
+      "Number of Records": 1,
+      "a_aid_acontid_agencyid": "9700",
+      "a_aid_acontid_piid": "7169",
+      "ag_name": "DEPARTMENT OF NAVY",
+      "agency_code": "17",
+      "ase_rowid": 0,
+      "award_type_code": "C",
+      "baseandalloptionsvalue": 17050.0,
+      "baseandexercisedoptionsvalue": 17050.0,
+      "bureau_code": "00",
+      "cd_contactiontype": "C",
+      "co_name": "NAV FAC ENGINEERING CMD WASHINGTON",
+      "co_state": "DC",
+      "contract_num": "N4008007D0374",
+      "contract_signeddate": "2009-10-01 00:00:00",
+      "contractingofficeagencyid": "1700",
+      "count_fetched": 87990,
+      "count_total": 87990,
+      "fk_epa_des_prod": 5,
+      "fk_rec_mat": 3,
+      "ftsdollar": 0.0,
+      "funding_agency_key": 1300227316,
+      "gsadollar": 0.0,
+      "gsaotherdollar": 0.0,
+      "gwacs": 0.0,
+      "naics_code": "561210",
+      "nongsadollar": 17050.0,
+      "obligatedamount": 17050.0,
+      "obligatedamount_1": 0,
+      "pbsdollar": 0.0,
+      "primary_contract_piid": "7169",
+      "psc_code": "C111",
+      "quarter": "1",
+      "refidvid_agencyid": "9700",
+      "refidvid_piid": "N4008007D0374",
+      "signeddate": "2009-10-01 00:00:00",
+      "vend_contoffbussizedeterm": "O",
+      "vend_dunsnumber": "858888761",
+      "vend_vendorname": "EMCOR GOVERNMENT SERVICES, INC.",
+      "year": "2010"
+    },
+    {
+      "RecordID": 100,
+      "Number of Records": 1,
+      "a_aid_acontid_agencyid": "4740",
+      "a_aid_acontid_piid": "GSP0110BW0016",
+      "ag_name": "GENERAL SERVICES ADMINISTRATION",
+      "agency_code": "47",
+      "ase_rowid": 0,
+      "award_type_code": "C",
+      "baseandalloptionsvalue": 1736712.0,
+      "baseandexercisedoptionsvalue": 722928.0,
+      "bureau_code": "40",
+      "cd_contactiontype": "C",
+      "co_name": "GSA/PUBLIC BUILDINGS SERVICE",
+      "co_state": "MA",
+      "contract_num": "GS00P08BSD0574",
+      "contract_signeddate": "2009-11-02 00:00:00",
+      "contractingofficeagencyid": "4740",
+      "count_fetched": 85520,
+      "count_total": 85520,
+      "fk_epa_des_prod": 5,
+      "fk_rec_mat": -1,
+      "ftsdollar": 0.0,
+      "funding_agency_key": 1300229616,
+      "gsadollar": 0.0,
+      "gsaotherdollar": 0.0,
+      "gwacs": 0.0,
+      "naics_code": "221112",
+      "nongsadollar": 0.0,
+      "obligatedamount": 125712.0,
+      "obligatedamount_1": 0,
+      "pbsdollar": 125712.0,
+      "primary_contract_piid": "GSP0110BW0016",
+      "psc_code": "S112",
+      "quarter": "1",
+      "refidvid_agencyid": "4740",
+      "refidvid_piid": "GS00P08BSD0574",
+      "signeddate": "2009-11-02 00:00:00",
+      "vend_contoffbussizedeterm": "O",
+      "vend_dunsnumber": "006951552",
+      "vend_vendorname": "NSTAR ELECTRIC COMPANY",
+      "year": "2010"
+    },
+    {
+      "RecordID": 46303,
+      "Number of Records": 1,
+      "a_aid_acontid_agencyid": "7022",
+      "a_aid_acontid_piid": "HSFEMW11J0012",
+      "ag_name": "DEPARTMENT OF HOMELAND SECURITY",
+      "agency_code": "70",
+      "ase_rowid": 6895069,
+      "award_type_code": "C",
+      "baseandalloptionsvalue": 100000.0,
+      "baseandexercisedoptionsvalue": 100000.0,
+      "bureau_code": "22",
+      "cd_contactiontype": "C",
+      "co_name": "MT. WEATHER SECTION",
+      "co_state": "VA",
+      "contract_num": "GS00P08BSD0574",
+      "contract_signeddate": "2010-11-08 00:00:00",
+      "contractingofficeagencyid": "7022",
+      "count_fetched": 0,
+      "count_total": 0,
+      "fk_epa_des_prod": 5,
+      "fk_rec_mat": 3,
+      "ftsdollar": 0.0,
+      "funding_agency_key": 1300232916,
+      "gsadollar": 0.0,
+      "gsaotherdollar": 0.0,
+      "gwacs": 0.0,
+      "naics_code": "221112",
+      "nongsadollar": 0.0,
+      "obligatedamount": 100000.0,
+      "obligatedamount_1": 0,
+      "pbsdollar": 100000.0,
+      "primary_contract_piid": "HSFEMW11J0012",
+      "psc_code": "S112",
+      "quarter": "1",
+      "refidvid_agencyid": "4740",
+      "refidvid_piid": "GS00P08BSD0574",
+      "signeddate": "2010-11-08 00:00:00",
+      "vend_contoffbussizedeterm": "O",
+      "vend_dunsnumber": "006951552",
+      "vend_vendorname": "NSTAR ELECTRIC COMPANY",
+      "year": "2011"
+    }
+  ]
+}

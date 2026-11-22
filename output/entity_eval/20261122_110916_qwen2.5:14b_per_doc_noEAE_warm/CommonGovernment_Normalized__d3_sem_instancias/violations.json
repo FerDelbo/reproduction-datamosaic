@@ -1,0 +1,13 @@
+{
+  "AwardType": {},
+  "Bureau": {},
+  "FundingDepartment": {},
+  "FundingAgency": {},
+  "Category": {},
+  "ProductServiceCode": {
+    "reference:tool_fixable": 1
+  },
+  "Naics": {},
+  "ReferencedIDV": {},
+  "Contract": {}
+}

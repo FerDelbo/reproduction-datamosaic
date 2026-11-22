@@ -1,0 +1,256 @@
+2026-11-22 11:03:18,080 - entity_eval - WARNING - Não foi possível instrumentar llm.deepseek: module 'llm.deepseek' has no attribute 'requests'
+2026-11-22 11:03:18,081 - entity_eval - INFO - EAE ATIVADO | warm start ATIVADO (type,value,structure,format,temporal,reference)
+2026-11-22 11:03:18,081 - entity_eval - INFO - === Caso CommonGovernment/doc1: 1 doc(s), tabelas de entidade: ['CommonGovernment']
+2026-11-22 11:03:46,179 - entity_eval - INFO -   [cold] [CommonGovernment] cell F1=98.25  row F1=100.00  rows 4/4  tokens in=7016 out=3153  calls=1
+2026-11-22 11:03:46,193 - entity_eval - INFO -   [warm r1] CommonGovernment: 37 violações, 0 enviadas p/ reextração
+2026-11-22 11:03:46,202 - entity_eval - INFO -   [warm] [CommonGovernment] cell F1=98.25  row F1=100.00  violações=37 enviadas=0 por tipo={'type:tool_fixable': 36, 'temporal:tool_fixable': 1}  tokens warm=0
+2026-11-22 11:03:46,215 - entity_eval - INFO - === Caso CommonGovernment/doc2: 1 doc(s), tabelas de entidade: ['CommonGovernment']
+2026-11-22 11:04:06,294 - entity_eval - INFO -   [cold] [CommonGovernment] cell F1=100.00  row F1=100.00  rows 3/3  tokens in=6756 out=2351  calls=1
+2026-11-22 11:04:06,301 - entity_eval - INFO -   [warm r1] CommonGovernment: 25 violações, 0 enviadas p/ reextração
+2026-11-22 11:04:06,308 - entity_eval - INFO -   [warm] [CommonGovernment] cell F1=100.00  row F1=100.00  violações=25 enviadas=0 por tipo={'type:tool_fixable': 24, 'temporal:tool_fixable': 1}  tokens warm=0
+2026-11-22 11:04:06,317 - entity_eval - INFO - === Caso CommonGovernment/d3_sem_instancias: 1 doc(s), tabelas de entidade: ['CommonGovernment']
+2026-11-22 11:04:08,451 - entity_eval - INFO -   [cold] [CommonGovernment] cell F1=100.00  row F1=100.00  rows 0/0  tokens in=5330 out=127  calls=1
+2026-11-22 11:04:08,451 - entity_eval - INFO -   [warm r1] CommonGovernment: 0 violações, 0 enviadas p/ reextração
+2026-11-22 11:04:08,451 - entity_eval - INFO -   [warm] [CommonGovernment] cell F1=100.00  row F1=100.00  violações=0 enviadas=0 por tipo={}  tokens warm=0
+2026-11-22 11:04:08,452 - entity_eval - INFO - === Caso Corporations_1/doc1: 1 doc(s), tabelas de entidade: ['Corporations']
+2026-11-22 11:04:13,154 - entity_eval - INFO -   [cold] [Corporations] cell F1=100.00  row F1=100.00  rows 1/1  tokens in=4705 out=496  calls=1
+2026-11-22 11:04:13,155 - entity_eval - INFO -   [warm r1] Corporations: 1 violações, 0 enviadas p/ reextração
+2026-11-22 11:04:13,155 - entity_eval - INFO -   [warm] [Corporations] cell F1=100.00  row F1=100.00  violações=1 enviadas=0 por tipo={'type:tool_fixable': 1}  tokens warm=0
+2026-11-22 11:04:13,156 - entity_eval - INFO - === Caso Corporations_1/doc2: 1 doc(s), tabelas de entidade: ['Corporations']
+2026-11-22 11:04:20,569 - entity_eval - INFO -   [cold] [Corporations] cell F1=81.48  row F1=100.00  rows 3/3  tokens in=4483 out=866  calls=1
+2026-11-22 11:04:20,573 - entity_eval - INFO -   [warm r1] Corporations: 3 violações, 0 enviadas p/ reextração
+2026-11-22 11:04:20,576 - entity_eval - INFO -   [warm] [Corporations] cell F1=81.48  row F1=100.00  violações=3 enviadas=0 por tipo={'type:tool_fixable': 3}  tokens warm=0
+2026-11-22 11:04:20,581 - entity_eval - INFO - === Caso Medicare1/doc1: 1 doc(s), tabelas de entidade: ['Medicare1']
+2026-11-22 11:04:43,456 - entity_eval - INFO -   [cold] [Medicare1] cell F1=87.18  row F1=100.00  rows 3/3  tokens in=9151 out=2744  calls=2
+2026-11-22 11:04:43,458 - entity_eval - INFO -   [warm r1] Medicare1: 12 violações, 0 enviadas p/ reextração
+2026-11-22 11:04:43,459 - entity_eval - INFO -   [warm] [Medicare1] cell F1=87.18  row F1=100.00  violações=12 enviadas=0 por tipo={'type:tool_fixable': 12}  tokens warm=0
+2026-11-22 11:04:43,462 - entity_eval - INFO - === Caso Medicare1/doc2: 1 doc(s), tabelas de entidade: ['Medicare1']
+2026-11-22 11:05:02,736 - entity_eval - INFO -   [cold] [Medicare1] cell F1=95.38  row F1=100.00  rows 5/5  tokens in=4669 out=2352  calls=1
+2026-11-22 11:05:02,741 - entity_eval - INFO -   [warm r1] Medicare1: 21 violações, 0 enviadas p/ reextração
+2026-11-22 11:05:02,745 - entity_eval - INFO -   [warm] [Medicare1] cell F1=95.38  row F1=100.00  violações=21 enviadas=0 por tipo={'type:tool_fixable': 21}  tokens warm=0
+2026-11-22 11:05:02,751 - entity_eval - INFO - === Caso CommonGovernment_Normalized/doc1: 1 doc(s), tabelas de entidade: ['AwardType', 'Bureau', 'FundingDepartment', 'FundingAgency', 'Category', 'ProductServiceCode', 'Naics', 'ReferencedIDV', 'Contract']
+2026-11-22 11:05:04,480 - entity_eval - INFO -   [cold] [AwardType] cell F1=100.00  row F1=100.00  rows 1/1  tokens in=3079 out=124  calls=1
+2026-11-22 11:05:06,170 - entity_eval - INFO -   [cold] [Bureau] cell F1=100.00  row F1=100.00  rows 3/3  tokens in=3064 out=151  calls=1
+2026-11-22 11:05:08,530 - entity_eval - INFO -   [cold] [FundingDepartment] cell F1=100.00  row F1=100.00  rows 3/3  tokens in=3063 out=242  calls=1
+2026-11-22 11:05:10,736 - entity_eval - INFO -   [cold] [FundingAgency] cell F1=100.00  row F1=100.00  rows 3/3  tokens in=3151 out=216  calls=1
+2026-11-22 11:05:12,030 - entity_eval - INFO -   [cold] [Category] cell F1=100.00  row F1=100.00  rows 2/2  tokens in=2978 out=99  calls=1
+2026-11-22 11:05:14,792 - entity_eval - INFO -   [cold] [ProductServiceCode] cell F1=100.00  row F1=100.00  rows 2/2  tokens in=3300 out=287  calls=1
+2026-11-22 11:05:17,092 - entity_eval - INFO -   [cold] [Naics] cell F1=100.00  row F1=100.00  rows 2/2  tokens in=2985 out=230  calls=1
+2026-11-22 11:05:19,846 - entity_eval - INFO -   [cold] [ReferencedIDV] cell F1=100.00  row F1=100.00  rows 2/2  tokens in=3116 out=292  calls=1
+2026-11-22 11:05:39,333 - entity_eval - INFO -   [cold] [Contract] cell F1=100.00  row F1=100.00  rows 4/4  tokens in=6030 out=2314  calls=1
+2026-11-22 11:05:39,348 - entity_eval - INFO -   [warm r1] AwardType: 0 violações, 0 enviadas p/ reextração
+2026-11-22 11:05:39,349 - entity_eval - INFO -   [warm r1] Bureau: 0 violações, 0 enviadas p/ reextração
+2026-11-22 11:05:39,349 - entity_eval - INFO -   [warm r1] FundingDepartment: 0 violações, 0 enviadas p/ reextração
+2026-11-22 11:05:39,349 - entity_eval - INFO -   [warm r1] FundingAgency: 0 violações, 0 enviadas p/ reextração
+2026-11-22 11:05:39,349 - entity_eval - INFO -   [warm r1] Category: 0 violações, 0 enviadas p/ reextração
+2026-11-22 11:05:39,349 - entity_eval - INFO -   [warm r1] ProductServiceCode: 0 violações, 0 enviadas p/ reextração
+2026-11-22 11:05:39,349 - entity_eval - INFO -   [warm r1] Naics: 0 violações, 0 enviadas p/ reextração
+2026-11-22 11:05:39,349 - entity_eval - INFO -   [warm r1] ReferencedIDV: 0 violações, 0 enviadas p/ reextração
+2026-11-22 11:05:39,350 - entity_eval - INFO -   [warm r1] Contract: 37 violações, 0 enviadas p/ reextração
+2026-11-22 11:05:39,350 - entity_eval - INFO -   [warm] [AwardType] cell F1=100.00  row F1=100.00  violações=0 enviadas=0 por tipo={}  tokens warm=0
+2026-11-22 11:05:39,351 - entity_eval - INFO -   [warm] [Bureau] cell F1=100.00  row F1=100.00  violações=0 enviadas=0 por tipo={}  tokens warm=0
+2026-11-22 11:05:39,352 - entity_eval - INFO -   [warm] [FundingDepartment] cell F1=100.00  row F1=100.00  violações=0 enviadas=0 por tipo={}  tokens warm=0
+2026-11-22 11:05:39,352 - entity_eval - INFO -   [warm] [FundingAgency] cell F1=100.00  row F1=100.00  violações=0 enviadas=0 por tipo={}  tokens warm=0
+2026-11-22 11:05:39,352 - entity_eval - INFO -   [warm] [Category] cell F1=100.00  row F1=100.00  violações=0 enviadas=0 por tipo={}  tokens warm=0
+2026-11-22 11:05:39,353 - entity_eval - INFO -   [warm] [ProductServiceCode] cell F1=100.00  row F1=100.00  violações=0 enviadas=0 por tipo={}  tokens warm=0
+2026-11-22 11:05:39,353 - entity_eval - INFO -   [warm] [Naics] cell F1=100.00  row F1=100.00  violações=0 enviadas=0 por tipo={}  tokens warm=0
+2026-11-22 11:05:39,354 - entity_eval - INFO -   [warm] [ReferencedIDV] cell F1=100.00  row F1=100.00  violações=0 enviadas=0 por tipo={}  tokens warm=0
+2026-11-22 11:05:39,358 - entity_eval - INFO -   [warm] [Contract] cell F1=100.00  row F1=100.00  violações=37 enviadas=0 por tipo={'type:tool_fixable': 36, 'temporal:tool_fixable': 1}  tokens warm=0
+2026-11-22 11:05:39,377 - entity_eval - INFO - === Caso CommonGovernment_Normalized/doc2: 1 doc(s), tabelas de entidade: ['AwardType', 'Bureau', 'FundingDepartment', 'FundingAgency', 'Category', 'ProductServiceCode', 'Naics', 'ReferencedIDV', 'Contract']
+2026-11-22 11:05:41,319 - entity_eval - INFO -   [cold] [AwardType] cell F1=100.00  row F1=100.00  rows 2/2  tokens in=2819 out=150  calls=1
+2026-11-22 11:05:43,272 - entity_eval - INFO -   [cold] [Bureau] cell F1=100.00  row F1=100.00  rows 2/2  tokens in=2804 out=193  calls=1
+2026-11-22 11:05:45,228 - entity_eval - INFO -   [cold] [FundingDepartment] cell F1=100.00  row F1=100.00  rows 2/2  tokens in=2803 out=195  calls=1
+2026-11-22 11:05:47,742 - entity_eval - INFO -   [cold] [FundingAgency] cell F1=100.00  row F1=100.00  rows 2/2  tokens in=2891 out=270  calls=1
+2026-11-22 11:05:49,436 - entity_eval - INFO -   [cold] [Category] cell F1=80.00  row F1=80.00  rows 2/3  tokens in=2718 out=160  calls=1
+2026-11-22 11:05:52,669 - entity_eval - INFO -   [cold] [ProductServiceCode] cell F1=100.00  row F1=100.00  rows 3/3  tokens in=3040 out=360  calls=1
+2026-11-22 11:05:54,449 - entity_eval - INFO -   [cold] [Naics] cell F1=100.00  row F1=100.00  rows 2/2  tokens in=2725 out=169  calls=1
+2026-11-22 11:05:57,225 - entity_eval - INFO -   [cold] [ReferencedIDV] cell F1=100.00  row F1=100.00  rows 1/1  tokens in=2856 out=304  calls=1
+2026-11-22 11:06:11,707 - entity_eval - INFO -   [cold] [Contract] cell F1=97.56  row F1=100.00  rows 3/3  tokens in=5770 out=1715  calls=1
+2026-11-22 11:06:11,721 - entity_eval - INFO -   [warm r1] AwardType: 0 violações, 0 enviadas p/ reextração
+2026-11-22 11:06:11,721 - entity_eval - INFO -   [warm r1] Bureau: 0 violações, 0 enviadas p/ reextração
+2026-11-22 11:06:11,721 - entity_eval - INFO -   [warm r1] FundingDepartment: 0 violações, 0 enviadas p/ reextração
+2026-11-22 11:06:11,722 - entity_eval - INFO -   [warm r1] FundingAgency: 0 violações, 0 enviadas p/ reextração
+2026-11-22 11:06:11,722 - entity_eval - INFO -   [warm r1] Category: 2 violações, 0 enviadas p/ reextração
+2026-11-22 11:06:11,723 - entity_eval - INFO -   [warm r1] ProductServiceCode: 3 violações, 0 enviadas p/ reextração
+2026-11-22 11:06:11,723 - entity_eval - INFO -   [warm r1] Naics: 0 violações, 0 enviadas p/ reextração
+2026-11-22 11:06:11,723 - entity_eval - INFO -   [warm r1] ReferencedIDV: 0 violações, 0 enviadas p/ reextração
+2026-11-22 11:06:11,724 - entity_eval - INFO -   [warm r1] Contract: 27 violações, 0 enviadas p/ reextração
+2026-11-22 11:06:11,724 - entity_eval - INFO -   [warm] [AwardType] cell F1=100.00  row F1=100.00  violações=0 enviadas=0 por tipo={}  tokens warm=0
+2026-11-22 11:06:11,724 - entity_eval - INFO -   [warm] [Bureau] cell F1=100.00  row F1=100.00  violações=0 enviadas=0 por tipo={}  tokens warm=0
+2026-11-22 11:06:11,724 - entity_eval - INFO -   [warm] [FundingDepartment] cell F1=100.00  row F1=100.00  violações=0 enviadas=0 por tipo={}  tokens warm=0
+2026-11-22 11:06:11,725 - entity_eval - INFO -   [warm] [FundingAgency] cell F1=100.00  row F1=100.00  violações=0 enviadas=0 por tipo={}  tokens warm=0
+2026-11-22 11:06:11,725 - entity_eval - INFO -   [warm] [Category] cell F1=80.00  row F1=80.00  violações=2 enviadas=0 por tipo={'value:tool_fixable': 2}  tokens warm=0
+2026-11-22 11:06:11,727 - entity_eval - INFO -   [warm] [ProductServiceCode] cell F1=100.00  row F1=100.00  violações=3 enviadas=0 por tipo={'reference:tool_fixable': 3}  tokens warm=0
+2026-11-22 11:06:11,727 - entity_eval - INFO -   [warm] [Naics] cell F1=100.00  row F1=100.00  violações=0 enviadas=0 por tipo={}  tokens warm=0
+2026-11-22 11:06:11,728 - entity_eval - INFO -   [warm] [ReferencedIDV] cell F1=100.00  row F1=100.00  violações=0 enviadas=0 por tipo={}  tokens warm=0
+2026-11-22 11:06:11,731 - entity_eval - INFO -   [warm] [Contract] cell F1=97.56  row F1=100.00  violações=27 enviadas=0 por tipo={'type:tool_fixable': 24, 'temporal:tool_fixable': 1, 'reference:tool_fixable': 2}  tokens warm=0
+2026-11-22 11:06:11,747 - entity_eval - INFO - === Caso CommonGovernment_Normalized/d3_sem_instancias: 1 doc(s), tabelas de entidade: ['AwardType', 'Bureau', 'FundingDepartment', 'FundingAgency', 'Category', 'ProductServiceCode', 'Naics', 'ReferencedIDV', 'Contract']
+2026-11-22 11:06:14,064 - entity_eval - INFO -   [cold] [AwardType] cell F1=0.00  row F1=0.00  rows 2/0  tokens in=1393 out=242  calls=1
+2026-11-22 11:06:15,227 - entity_eval - INFO -   [cold] [Bureau] cell F1=100.00  row F1=100.00  rows 0/0  tokens in=1378 out=124  calls=1
+2026-11-22 11:06:17,410 - entity_eval - INFO -   [cold] [FundingDepartment] cell F1=0.00  row F1=0.00  rows 3/0  tokens in=1377 out=269  calls=1
+2026-11-22 11:06:20,272 - entity_eval - INFO -   [cold] [FundingAgency] cell F1=0.00  row F1=0.00  rows 3/0  tokens in=1465 out=359  calls=1
+2026-11-22 11:06:21,584 - entity_eval - INFO -   [cold] [Category] cell F1=100.00  row F1=100.00  rows 0/0  tokens in=1292 out=147  calls=1
+2026-11-22 11:06:22,545 - entity_eval - INFO -   [cold] [ProductServiceCode] cell F1=100.00  row F1=100.00  rows 0/0  tokens in=1614 out=95  calls=1
+2026-11-22 11:06:23,557 - entity_eval - INFO -   [cold] [Naics] cell F1=100.00  row F1=100.00  rows 0/0  tokens in=1299 out=105  calls=1
+2026-11-22 11:06:24,731 - entity_eval - INFO -   [cold] [ReferencedIDV] cell F1=100.00  row F1=100.00  rows 0/0  tokens in=1430 out=128  calls=1
+2026-11-22 11:06:26,403 - entity_eval - INFO -   [cold] [Contract] cell F1=100.00  row F1=100.00  rows 0/0  tokens in=4344 out=131  calls=1
+2026-11-22 11:06:26,403 - entity_eval - INFO -   [warm r1] AwardType: 0 violações, 0 enviadas p/ reextração
+2026-11-22 11:06:26,404 - entity_eval - INFO -   [warm r1] Bureau: 0 violações, 0 enviadas p/ reextração
+2026-11-22 11:06:26,404 - entity_eval - INFO -   [warm r1] FundingDepartment: 0 violações, 0 enviadas p/ reextração
+2026-11-22 11:06:26,404 - entity_eval - INFO -   [warm r1] FundingAgency: 3 violações, 0 enviadas p/ reextração
+2026-11-22 11:06:26,404 - entity_eval - INFO -   [warm r1] Category: 0 violações, 0 enviadas p/ reextração
+2026-11-22 11:06:26,404 - entity_eval - INFO -   [warm r1] ProductServiceCode: 0 violações, 0 enviadas p/ reextração
+2026-11-22 11:06:26,404 - entity_eval - INFO -   [warm r1] Naics: 0 violações, 0 enviadas p/ reextração
+2026-11-22 11:06:26,404 - entity_eval - INFO -   [warm r1] ReferencedIDV: 0 violações, 0 enviadas p/ reextração
+2026-11-22 11:06:26,404 - entity_eval - INFO -   [warm r1] Contract: 0 violações, 0 enviadas p/ reextração
+2026-11-22 11:06:26,404 - entity_eval - INFO -   [warm] [AwardType] cell F1=0.00  row F1=0.00  violações=0 enviadas=0 por tipo={}  tokens warm=0
+2026-11-22 11:06:26,404 - entity_eval - INFO -   [warm] [Bureau] cell F1=100.00  row F1=100.00  violações=0 enviadas=0 por tipo={}  tokens warm=0
+2026-11-22 11:06:26,404 - entity_eval - INFO -   [warm] [FundingDepartment] cell F1=0.00  row F1=0.00  violações=0 enviadas=0 por tipo={}  tokens warm=0
+2026-11-22 11:06:26,404 - entity_eval - INFO -   [warm] [FundingAgency] cell F1=0.00  row F1=0.00  violações=3 enviadas=0 por tipo={'reference:tool_fixable': 3}  tokens warm=0
+2026-11-22 11:06:26,404 - entity_eval - INFO -   [warm] [Category] cell F1=100.00  row F1=100.00  violações=0 enviadas=0 por tipo={}  tokens warm=0
+2026-11-22 11:06:26,404 - entity_eval - INFO -   [warm] [ProductServiceCode] cell F1=100.00  row F1=100.00  violações=0 enviadas=0 por tipo={}  tokens warm=0
+2026-11-22 11:06:26,404 - entity_eval - INFO -   [warm] [Naics] cell F1=100.00  row F1=100.00  violações=0 enviadas=0 por tipo={}  tokens warm=0
+2026-11-22 11:06:26,404 - entity_eval - INFO -   [warm] [ReferencedIDV] cell F1=100.00  row F1=100.00  violações=0 enviadas=0 por tipo={}  tokens warm=0
+2026-11-22 11:06:26,404 - entity_eval - INFO -   [warm] [Contract] cell F1=100.00  row F1=100.00  violações=0 enviadas=0 por tipo={}  tokens warm=0
+2026-11-22 11:06:26,406 - entity_eval - INFO - === Caso Medicare1_Normalized/doc1: 1 doc(s), tabelas de entidade: ['Provider', 'Prescription']
+2026-11-22 11:06:27,975 - entity_eval - INFO -   [cold] [Provider] cell F1=100.00  row F1=100.00  rows 1/1  tokens in=2338 out=140  calls=1
+2026-11-22 11:06:47,311 - entity_eval - INFO -   [cold] [Prescription] cell F1=90.00  row F1=100.00  rows 3/3  tokens in=7942 out=2354  calls=2
+2026-11-22 11:06:47,313 - entity_eval - INFO -   [warm r1] Provider: 0 violações, 0 enviadas p/ reextração
+2026-11-22 11:06:47,313 - entity_eval - INFO -   [warm r1] Prescription: 12 violações, 0 enviadas p/ reextração
+2026-11-22 11:06:47,313 - entity_eval - INFO -   [warm] [Provider] cell F1=100.00  row F1=100.00  violações=0 enviadas=0 por tipo={}  tokens warm=0
+2026-11-22 11:06:47,314 - entity_eval - INFO -   [warm] [Prescription] cell F1=90.00  row F1=100.00  violações=12 enviadas=0 por tipo={'type:tool_fixable': 12}  tokens warm=0
+2026-11-22 11:06:47,318 - entity_eval - INFO - === Caso Medicare1_Normalized/doc2: 1 doc(s), tabelas de entidade: ['Provider', 'Prescription']
+2026-11-22 11:06:51,002 - entity_eval - INFO -   [cold] [Provider] cell F1=100.00  row F1=100.00  rows 4/4  tokens in=2630 out=421  calls=1
+2026-11-22 11:07:06,575 - entity_eval - INFO -   [cold] [Prescription] cell F1=100.00  row F1=100.00  rows 5/5  tokens in=4168 out=1939  calls=1
+2026-11-22 11:07:06,583 - entity_eval - INFO -   [warm r1] Provider: 0 violações, 0 enviadas p/ reextração
+2026-11-22 11:07:06,584 - entity_eval - INFO -   [warm r1] Prescription: 21 violações, 0 enviadas p/ reextração
+2026-11-22 11:07:06,585 - entity_eval - INFO -   [warm] [Provider] cell F1=100.00  row F1=100.00  violações=0 enviadas=0 por tipo={}  tokens warm=0
+2026-11-22 11:07:06,587 - entity_eval - INFO -   [warm] [Prescription] cell F1=100.00  row F1=100.00  violações=21 enviadas=0 por tipo={'type:tool_fixable': 21}  tokens warm=0
+
+>>> [1/12] CommonGovernment/doc1: entrada=7,016 saída=3,153 | acumulado: entrada=7,016 saída=3,153 total=10,169
+
+
+>>> [2/12] CommonGovernment/doc2: entrada=6,756 saída=2,351 | acumulado: entrada=13,772 saída=5,504 total=19,276
+
+
+>>> [3/12] CommonGovernment/d3_sem_instancias: entrada=5,330 saída=127 | acumulado: entrada=19,102 saída=5,631 total=24,733
+
+
+>>> [4/12] Corporations_1/doc1: entrada=4,705 saída=496 | acumulado: entrada=23,807 saída=6,127 total=29,934
+
+
+>>> [5/12] Corporations_1/doc2: entrada=4,483 saída=866 | acumulado: entrada=28,290 saída=6,993 total=35,283
+
+
+>>> [6/12] Medicare1/doc1: entrada=9,151 saída=2,744 | acumulado: entrada=37,441 saída=9,737 total=47,178
+
+
+>>> [7/12] Medicare1/doc2: entrada=4,669 saída=2,352 | acumulado: entrada=42,110 saída=12,089 total=54,199
+
+
+>>> [8/12] CommonGovernment_Normalized/doc1: entrada=30,766 saída=3,955 | acumulado: entrada=72,876 saída=16,044 total=88,920
+
+
+>>> [9/12] CommonGovernment_Normalized/doc2: entrada=28,426 saída=3,516 | acumulado: entrada=101,302 saída=19,560 total=120,862
+
+
+>>> [10/12] CommonGovernment_Normalized/d3_sem_instancias: entrada=15,592 saída=1,600 | acumulado: entrada=116,894 saída=21,160 total=138,054
+
+
+>>> [11/12] Medicare1_Normalized/doc1: entrada=10,280 saída=2,494 | acumulado: entrada=127,174 saída=23,654 total=150,828
+
+
+>>> [12/12] Medicare1_Normalized/doc2: entrada=6,798 saída=2,360 | acumulado: entrada=133,972 saída=26,014 total=159,986
+
+
+| case | table | eae | start | expected_rows | extracted_rows | row_precision | row_recall | row_f1 | cell_precision | cell_recall | cell_f1 | input_tokens | output_tokens | total_tokens | llm_calls | time_s | violations_found | violations_sent |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| CommonGovernment/doc1 | CommonGovernment | True | cold | 4 | 4 | 100.0 | 100.0 | 100.0 | 98.25 | 98.25 | 98.25 | 7016 | 3153 | 10169 | 1 | 28.09 |  |  |
+| CommonGovernment/doc1 | CommonGovernment | True | warm | 4 | 4 | 100.0 | 100.0 | 100.0 | 98.25 | 98.25 | 98.25 | 7016 | 3153 | 10169 | 1 | 28.09 | 37 | 0 |
+| CommonGovernment/doc2 | CommonGovernment | True | cold | 3 | 3 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 6756 | 2351 | 9107 | 1 | 20.07 |  |  |
+| CommonGovernment/doc2 | CommonGovernment | True | warm | 3 | 3 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 6756 | 2351 | 9107 | 1 | 20.07 | 25 | 0 |
+| CommonGovernment/d3_sem_instancias | CommonGovernment | True | cold | 0 | 0 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 5330 | 127 | 5457 | 1 | 2.13 |  |  |
+| CommonGovernment/d3_sem_instancias | CommonGovernment | True | warm | 0 | 0 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 5330 | 127 | 5457 | 1 | 2.13 | 0 | 0 |
+| Corporations_1/doc1 | Corporations | True | cold | 1 | 1 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 4705 | 496 | 5201 | 1 | 4.7 |  |  |
+| Corporations_1/doc1 | Corporations | True | warm | 1 | 1 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 4705 | 496 | 5201 | 1 | 4.7 | 1 | 0 |
+| Corporations_1/doc2 | Corporations | True | cold | 3 | 3 | 100.0 | 100.0 | 100.0 | 81.48 | 81.48 | 81.48 | 4483 | 866 | 5349 | 1 | 7.41 |  |  |
+| Corporations_1/doc2 | Corporations | True | warm | 3 | 3 | 100.0 | 100.0 | 100.0 | 81.48 | 81.48 | 81.48 | 4483 | 866 | 5349 | 1 | 7.41 | 3 | 0 |
+| Medicare1/doc1 | Medicare1 | True | cold | 3 | 3 | 100.0 | 100.0 | 100.0 | 87.18 | 87.18 | 87.18 | 9151 | 2744 | 11895 | 2 | 22.87 |  |  |
+| Medicare1/doc1 | Medicare1 | True | warm | 3 | 3 | 100.0 | 100.0 | 100.0 | 87.18 | 87.18 | 87.18 | 9151 | 2744 | 11895 | 2 | 22.87 | 12 | 0 |
+| Medicare1/doc2 | Medicare1 | True | cold | 5 | 5 | 100.0 | 100.0 | 100.0 | 95.38 | 95.38 | 95.38 | 4669 | 2352 | 7021 | 1 | 19.27 |  |  |
+| Medicare1/doc2 | Medicare1 | True | warm | 5 | 5 | 100.0 | 100.0 | 100.0 | 95.38 | 95.38 | 95.38 | 4669 | 2352 | 7021 | 1 | 19.27 | 21 | 0 |
+| CommonGovernment_Normalized/doc1 | AwardType | True | cold | 1 | 1 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 3079 | 124 | 3203 | 1 | 1.73 |  |  |
+| CommonGovernment_Normalized/doc1 | Bureau | True | cold | 3 | 3 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 3064 | 151 | 3215 | 1 | 1.69 |  |  |
+| CommonGovernment_Normalized/doc1 | FundingDepartment | True | cold | 3 | 3 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 3063 | 242 | 3305 | 1 | 2.36 |  |  |
+| CommonGovernment_Normalized/doc1 | FundingAgency | True | cold | 3 | 3 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 3151 | 216 | 3367 | 1 | 2.2 |  |  |
+| CommonGovernment_Normalized/doc1 | Category | True | cold | 2 | 2 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 2978 | 99 | 3077 | 1 | 1.29 |  |  |
+| CommonGovernment_Normalized/doc1 | ProductServiceCode | True | cold | 2 | 2 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 3300 | 287 | 3587 | 1 | 2.76 |  |  |
+| CommonGovernment_Normalized/doc1 | Naics | True | cold | 2 | 2 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 2985 | 230 | 3215 | 1 | 2.3 |  |  |
+| CommonGovernment_Normalized/doc1 | ReferencedIDV | True | cold | 2 | 2 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 3116 | 292 | 3408 | 1 | 2.75 |  |  |
+| CommonGovernment_Normalized/doc1 | Contract | True | cold | 4 | 4 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 6030 | 2314 | 8344 | 1 | 19.48 |  |  |
+| CommonGovernment_Normalized/doc1 | __ALL__ | True | cold | 22 | 22 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 30766 | 3955 | 34721 | 9 | 36.57 |  |  |
+| CommonGovernment_Normalized/doc1 | AwardType | True | warm | 1 | 1 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 3079 | 124 | 3203 | 1 | 1.73 | 0 | 0 |
+| CommonGovernment_Normalized/doc1 | Bureau | True | warm | 3 | 3 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 3064 | 151 | 3215 | 1 | 1.69 | 0 | 0 |
+| CommonGovernment_Normalized/doc1 | FundingDepartment | True | warm | 3 | 3 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 3063 | 242 | 3305 | 1 | 2.36 | 0 | 0 |
+| CommonGovernment_Normalized/doc1 | FundingAgency | True | warm | 3 | 3 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 3151 | 216 | 3367 | 1 | 2.2 | 0 | 0 |
+| CommonGovernment_Normalized/doc1 | Category | True | warm | 2 | 2 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 2978 | 99 | 3077 | 1 | 1.29 | 0 | 0 |
+| CommonGovernment_Normalized/doc1 | ProductServiceCode | True | warm | 2 | 2 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 3300 | 287 | 3587 | 1 | 2.76 | 0 | 0 |
+| CommonGovernment_Normalized/doc1 | Naics | True | warm | 2 | 2 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 2985 | 230 | 3215 | 1 | 2.3 | 0 | 0 |
+| CommonGovernment_Normalized/doc1 | ReferencedIDV | True | warm | 2 | 2 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 3116 | 292 | 3408 | 1 | 2.75 | 0 | 0 |
+| CommonGovernment_Normalized/doc1 | Contract | True | warm | 4 | 4 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 6030 | 2314 | 8344 | 1 | 19.48 | 37 | 0 |
+| CommonGovernment_Normalized/doc1 | __ALL__ | True | warm | 22 | 22 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 30766 | 3955 | 34721 | 9 | 36.57 | 37 | 0 |
+| CommonGovernment_Normalized/doc2 | AwardType | True | cold | 2 | 2 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 2819 | 150 | 2969 | 1 | 1.94 |  |  |
+| CommonGovernment_Normalized/doc2 | Bureau | True | cold | 2 | 2 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 2804 | 193 | 2997 | 1 | 1.95 |  |  |
+| CommonGovernment_Normalized/doc2 | FundingDepartment | True | cold | 2 | 2 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 2803 | 195 | 2998 | 1 | 1.96 |  |  |
+| CommonGovernment_Normalized/doc2 | FundingAgency | True | cold | 2 | 2 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 2891 | 270 | 3161 | 1 | 2.51 |  |  |
+| CommonGovernment_Normalized/doc2 | Category | True | cold | 3 | 2 | 100.0 | 66.67 | 80.0 | 100.0 | 66.67 | 80.0 | 2718 | 160 | 2878 | 1 | 1.69 |  |  |
+| CommonGovernment_Normalized/doc2 | ProductServiceCode | True | cold | 3 | 3 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 3040 | 360 | 3400 | 1 | 3.23 |  |  |
+| CommonGovernment_Normalized/doc2 | Naics | True | cold | 2 | 2 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 2725 | 169 | 2894 | 1 | 1.78 |  |  |
+| CommonGovernment_Normalized/doc2 | ReferencedIDV | True | cold | 1 | 1 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 2856 | 304 | 3160 | 1 | 2.78 |  |  |
+| CommonGovernment_Normalized/doc2 | Contract | True | cold | 3 | 3 | 100.0 | 100.0 | 100.0 | 97.56 | 97.56 | 97.56 | 5770 | 1715 | 7485 | 1 | 14.48 |  |  |
+| CommonGovernment_Normalized/doc2 | __ALL__ | True | cold | 20 | 19 | 100.0 | 95.0 | 97.44 | 98.31 | 97.22 | 97.77 | 28426 | 3516 | 31942 | 9 | 32.32 |  |  |
+| CommonGovernment_Normalized/doc2 | AwardType | True | warm | 2 | 2 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 2819 | 150 | 2969 | 1 | 1.94 | 0 | 0 |
+| CommonGovernment_Normalized/doc2 | Bureau | True | warm | 2 | 2 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 2804 | 193 | 2997 | 1 | 1.95 | 0 | 0 |
+| CommonGovernment_Normalized/doc2 | FundingDepartment | True | warm | 2 | 2 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 2803 | 195 | 2998 | 1 | 1.96 | 0 | 0 |
+| CommonGovernment_Normalized/doc2 | FundingAgency | True | warm | 2 | 2 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 2891 | 270 | 3161 | 1 | 2.51 | 0 | 0 |
+| CommonGovernment_Normalized/doc2 | Category | True | warm | 3 | 2 | 100.0 | 66.67 | 80.0 | 100.0 | 66.67 | 80.0 | 2718 | 160 | 2878 | 1 | 1.69 | 2 | 0 |
+| CommonGovernment_Normalized/doc2 | ProductServiceCode | True | warm | 3 | 3 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 3040 | 360 | 3400 | 1 | 3.23 | 3 | 0 |
+| CommonGovernment_Normalized/doc2 | Naics | True | warm | 2 | 2 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 2725 | 169 | 2894 | 1 | 1.78 | 0 | 0 |
+| CommonGovernment_Normalized/doc2 | ReferencedIDV | True | warm | 1 | 1 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 2856 | 304 | 3160 | 1 | 2.78 | 0 | 0 |
+| CommonGovernment_Normalized/doc2 | Contract | True | warm | 3 | 3 | 100.0 | 100.0 | 100.0 | 97.56 | 97.56 | 97.56 | 5770 | 1715 | 7485 | 1 | 14.48 | 27 | 0 |
+| CommonGovernment_Normalized/doc2 | __ALL__ | True | warm | 20 | 19 | 100.0 | 95.0 | 97.44 | 98.31 | 97.22 | 97.77 | 28426 | 3516 | 31942 | 9 | 32.32 | 32 | 0 |
+| CommonGovernment_Normalized/d3_sem_instancias | AwardType | True | cold | 0 | 2 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 1393 | 242 | 1635 | 1 | 2.32 |  |  |
+| CommonGovernment_Normalized/d3_sem_instancias | Bureau | True | cold | 0 | 0 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 1378 | 124 | 1502 | 1 | 1.16 |  |  |
+| CommonGovernment_Normalized/d3_sem_instancias | FundingDepartment | True | cold | 0 | 3 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 1377 | 269 | 1646 | 1 | 2.18 |  |  |
+| CommonGovernment_Normalized/d3_sem_instancias | FundingAgency | True | cold | 0 | 3 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 1465 | 359 | 1824 | 1 | 2.86 |  |  |
+| CommonGovernment_Normalized/d3_sem_instancias | Category | True | cold | 0 | 0 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 1292 | 147 | 1439 | 1 | 1.31 |  |  |
+| CommonGovernment_Normalized/d3_sem_instancias | ProductServiceCode | True | cold | 0 | 0 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 1614 | 95 | 1709 | 1 | 0.96 |  |  |
+| CommonGovernment_Normalized/d3_sem_instancias | Naics | True | cold | 0 | 0 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 1299 | 105 | 1404 | 1 | 1.01 |  |  |
+| CommonGovernment_Normalized/d3_sem_instancias | ReferencedIDV | True | cold | 0 | 0 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 1430 | 128 | 1558 | 1 | 1.17 |  |  |
+| CommonGovernment_Normalized/d3_sem_instancias | Contract | True | cold | 0 | 0 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 4344 | 131 | 4475 | 1 | 1.67 |  |  |
+| CommonGovernment_Normalized/d3_sem_instancias | __ALL__ | True | cold | 0 | 8 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 15592 | 1600 | 17192 | 9 | 14.66 |  |  |
+| CommonGovernment_Normalized/d3_sem_instancias | AwardType | True | warm | 0 | 2 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 1393 | 242 | 1635 | 1 | 2.32 | 0 | 0 |
+| CommonGovernment_Normalized/d3_sem_instancias | Bureau | True | warm | 0 | 0 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 1378 | 124 | 1502 | 1 | 1.16 | 0 | 0 |
+| CommonGovernment_Normalized/d3_sem_instancias | FundingDepartment | True | warm | 0 | 3 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 1377 | 269 | 1646 | 1 | 2.18 | 0 | 0 |
+| CommonGovernment_Normalized/d3_sem_instancias | FundingAgency | True | warm | 0 | 3 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 1465 | 359 | 1824 | 1 | 2.86 | 3 | 0 |
+| CommonGovernment_Normalized/d3_sem_instancias | Category | True | warm | 0 | 0 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 1292 | 147 | 1439 | 1 | 1.31 | 0 | 0 |
+| CommonGovernment_Normalized/d3_sem_instancias | ProductServiceCode | True | warm | 0 | 0 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 1614 | 95 | 1709 | 1 | 0.96 | 0 | 0 |
+| CommonGovernment_Normalized/d3_sem_instancias | Naics | True | warm | 0 | 0 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 1299 | 105 | 1404 | 1 | 1.01 | 0 | 0 |
+| CommonGovernment_Normalized/d3_sem_instancias | ReferencedIDV | True | warm | 0 | 0 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 1430 | 128 | 1558 | 1 | 1.17 | 0 | 0 |
+| CommonGovernment_Normalized/d3_sem_instancias | Contract | True | warm | 0 | 0 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 4344 | 131 | 4475 | 1 | 1.67 | 0 | 0 |
+| CommonGovernment_Normalized/d3_sem_instancias | __ALL__ | True | warm | 0 | 8 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 15592 | 1600 | 17192 | 9 | 14.66 | 3 | 0 |
+| Medicare1_Normalized/doc1 | Provider | True | cold | 1 | 1 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 2338 | 140 | 2478 | 1 | 1.57 |  |  |
+| Medicare1_Normalized/doc1 | Prescription | True | cold | 3 | 3 | 100.0 | 100.0 | 100.0 | 90.0 | 90.0 | 90.0 | 7942 | 2354 | 10296 | 2 | 19.33 |  |  |
+| Medicare1_Normalized/doc1 | __ALL__ | True | cold | 4 | 4 | 100.0 | 100.0 | 100.0 | 91.04 | 91.04 | 91.04 | 10280 | 2494 | 12774 | 3 | 20.9 |  |  |
+| Medicare1_Normalized/doc1 | Provider | True | warm | 1 | 1 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 2338 | 140 | 2478 | 1 | 1.57 | 0 | 0 |
+| Medicare1_Normalized/doc1 | Prescription | True | warm | 3 | 3 | 100.0 | 100.0 | 100.0 | 90.0 | 90.0 | 90.0 | 7942 | 2354 | 10296 | 2 | 19.33 | 12 | 0 |
+| Medicare1_Normalized/doc1 | __ALL__ | True | warm | 4 | 4 | 100.0 | 100.0 | 100.0 | 91.04 | 91.04 | 91.04 | 10280 | 2494 | 12774 | 3 | 20.9 | 12 | 0 |
+| Medicare1_Normalized/doc2 | Provider | True | cold | 4 | 4 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 2630 | 421 | 3051 | 1 | 3.68 |  |  |
+| Medicare1_Normalized/doc2 | Prescription | True | cold | 5 | 5 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 4168 | 1939 | 6107 | 1 | 15.57 |  |  |
+| Medicare1_Normalized/doc2 | __ALL__ | True | cold | 9 | 9 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 6798 | 2360 | 9158 | 2 | 19.25 |  |  |
+| Medicare1_Normalized/doc2 | Provider | True | warm | 4 | 4 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 2630 | 421 | 3051 | 1 | 3.68 | 0 | 0 |
+| Medicare1_Normalized/doc2 | Prescription | True | warm | 5 | 5 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 4168 | 1939 | 6107 | 1 | 15.57 | 21 | 0 |
+| Medicare1_Normalized/doc2 | __ALL__ | True | warm | 9 | 9 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 6798 | 2360 | 9158 | 2 | 19.25 | 21 | 0 |
+
+Tabela acumulada: /home/a2482126/reproduction-datamosaic/output/entity_eval/metrics.csv
+Detalhes desta execução: /home/a2482126/reproduction-datamosaic/output/entity_eval/20261122_110318_qwen2.5:14b_per_doc_EAE_warm

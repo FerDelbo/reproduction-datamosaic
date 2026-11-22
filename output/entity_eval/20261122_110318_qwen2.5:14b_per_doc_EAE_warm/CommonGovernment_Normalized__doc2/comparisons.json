@@ -1,0 +1,5876 @@
+{
+  "cold": {
+    "AwardType": [
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 1.0,
+          "generated_value": 1.0
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "award_type_key",
+        "expected_value": 1,
+        "generated_value": 1
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "BPA CALL",
+          "generated_string": "BPA CALL"
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "award_type",
+        "expected_value": "BPA CALL",
+        "generated_value": "BPA CALL"
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "A",
+          "generated_string": "A"
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "award_type_code",
+        "expected_value": "A",
+        "generated_value": "A"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 2.0,
+          "generated_value": 2.0
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "award_type_key",
+        "expected_value": 2,
+        "generated_value": 2
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "PURCHASE ORDER",
+          "generated_string": "PURCHASE ORDER"
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "award_type",
+        "expected_value": "PURCHASE ORDER",
+        "generated_value": "PURCHASE ORDER"
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "B",
+          "generated_string": "B"
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "award_type_code",
+        "expected_value": "B",
+        "generated_value": "B"
+      }
+    ],
+    "Bureau": [
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 0.0,
+          "generated_value": 0.0
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "bureau_code",
+        "expected_value": "00",
+        "generated_value": "00"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 36.0,
+          "generated_value": 36.0
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "agency_code",
+        "expected_value": "36",
+        "generated_value": "36"
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "VETERANS AFFAIRS, DEPARTMENT OF",
+          "generated_string": "VETERANS AFFAIRS, DEPARTMENT OF"
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "bureau_name",
+        "expected_value": "VETERANS AFFAIRS, DEPARTMENT OF",
+        "generated_value": "VETERANS AFFAIRS, DEPARTMENT OF"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 1.0,
+          "generated_value": 1.0
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "bureau_code",
+        "expected_value": "01",
+        "generated_value": "01"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 15.0,
+          "generated_value": 15.0
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "agency_code",
+        "expected_value": "15",
+        "generated_value": "15"
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "OFFICES, BOARDS AND DIVISIONS",
+          "generated_string": "OFFICES, BOARDS AND DIVISIONS"
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "bureau_name",
+        "expected_value": "OFFICES, BOARDS AND DIVISIONS",
+        "generated_value": "OFFICES, BOARDS AND DIVISIONS"
+      }
+    ],
+    "FundingDepartment": [
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "VA",
+          "generated_string": "VA"
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "short_name",
+        "expected_value": "VA",
+        "generated_value": "VA"
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "DEPARTMENT OF VETERANS AFFAIRS",
+          "generated_string": "DEPARTMENT OF VETERANS AFFAIRS"
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "description",
+        "expected_value": "DEPARTMENT OF VETERANS AFFAIRS",
+        "generated_value": "DEPARTMENT OF VETERANS AFFAIRS"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 36.0,
+          "generated_value": 36.0
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "code",
+        "expected_value": "36",
+        "generated_value": "36"
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "DOJ",
+          "generated_string": "DOJ"
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "short_name",
+        "expected_value": "DOJ",
+        "generated_value": "DOJ"
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "DEPARTMENT OF JUSTICE",
+          "generated_string": "DEPARTMENT OF JUSTICE"
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "description",
+        "expected_value": "DEPARTMENT OF JUSTICE",
+        "generated_value": "DEPARTMENT OF JUSTICE"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 15.0,
+          "generated_value": 15.0
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "code",
+        "expected_value": "15",
+        "generated_value": "15"
+      }
+    ],
+    "FundingAgency": [
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 36.0,
+          "generated_value": 36.0
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "code",
+        "expected_value": "36",
+        "generated_value": "36"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 1300229226.0,
+          "generated_value": 1300229226.0
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "funding_agency_key",
+        "expected_value": 1300229226,
+        "generated_value": 1300229226
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "DEPARTMENT OF JUSTICE",
+          "generated_string": "DEPARTMENT OF JUSTICE"
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "funding_agency_name",
+        "expected_value": "DEPARTMENT OF JUSTICE",
+        "generated_value": "DEPARTMENT OF JUSTICE"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 15.0,
+          "generated_value": 15.0
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "funding_agency",
+        "expected_value": "15",
+        "generated_value": "15"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 15.0,
+          "generated_value": 15.0
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "code",
+        "expected_value": "15",
+        "generated_value": "15"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 1300227046.0,
+          "generated_value": 1300227046.0
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "funding_agency_key",
+        "expected_value": 1300227046,
+        "generated_value": 1300227046
+      }
+    ],
+    "Category": [
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "TEST & MEASUREMENT SUPPLIES",
+          "generated_string": "TEST & MEASUREMENT SUPPLIES"
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "level2_category",
+        "expected_value": "TEST & MEASUREMENT SUPPLIES",
+        "generated_value": "TEST & MEASUREMENT SUPPLIES"
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "INDUSTRIAL PRODUCTS & SERVICES",
+          "generated_string": "INDUSTRIAL PRODUCTS & SERVICES"
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "level1_category",
+        "expected_value": "INDUSTRIAL PRODUCTS & SERVICES",
+        "generated_value": "INDUSTRIAL PRODUCTS & SERVICES"
+      },
+      {
+        "match": false,
+        "match_type": "none",
+        "similarity": 0.0,
+        "expected_type": "string",
+        "generated_type": "null",
+        "details": {},
+        "table": "t",
+        "row_index": 1,
+        "field": "level2_category",
+        "expected_value": "MEDICAL EQUIPMENT AND ACCESSORIES AND SUPPLIES",
+        "generated_value": null
+      },
+      {
+        "match": false,
+        "match_type": "none",
+        "similarity": 0.0,
+        "expected_type": "string",
+        "generated_type": "null",
+        "details": {},
+        "table": "t",
+        "row_index": 1,
+        "field": "level1_category",
+        "expected_value": "MEDICAL",
+        "generated_value": null
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "LEGAL SERVICES",
+          "generated_string": "LEGAL SERVICES"
+        },
+        "table": "t",
+        "row_index": 2,
+        "field": "level2_category",
+        "expected_value": "LEGAL SERVICES",
+        "generated_value": "LEGAL SERVICES"
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "PROFESSIONAL SERVICES",
+          "generated_string": "PROFESSIONAL SERVICES"
+        },
+        "table": "t",
+        "row_index": 2,
+        "field": "level1_category",
+        "expected_value": "PROFESSIONAL SERVICES",
+        "generated_value": "PROFESSIONAL SERVICES"
+      }
+    ],
+    "ProductServiceCode": [
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 6630.0,
+          "generated_value": 6630.0
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "prod_or_serv_code",
+        "expected_value": "6630",
+        "generated_value": "6630"
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 0.95,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "TEST & MEASUREMENT SUPPLIES",
+          "generated_string": "INDUSTRIAL PRODUCTS & SERVICES / TEST & MEASUREMENT SUPPLIES"
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "level2_category",
+        "expected_value": "TEST & MEASUREMENT SUPPLIES",
+        "generated_value": "INDUSTRIAL PRODUCTS & SERVICES / TEST & MEASUREMENT SUPPLIES"
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "CHEMICAL ANALYSIS INSTRUMENTS",
+          "generated_string": "CHEMICAL ANALYSIS INSTRUMENTS"
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "prod_or_serv_code_desc",
+        "expected_value": "CHEMICAL ANALYSIS INSTRUMENTS",
+        "generated_value": "CHEMICAL ANALYSIS INSTRUMENTS"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 6630.0,
+          "generated_value": 6630.0
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "psc_code",
+        "expected_value": "6630",
+        "generated_value": "6630"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": -1653004078.0,
+          "generated_value": -1653004078.0
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "psc_key",
+        "expected_value": -1653004078,
+        "generated_value": -1653004078
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "6630 (CHEMICAL ANALYSIS INSTRUMENTS)",
+          "generated_string": "6630 (CHEMICAL ANALYSIS INSTRUMENTS)"
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "psc_code_description",
+        "expected_value": "6630 (CHEMICAL ANALYSIS INSTRUMENTS)",
+        "generated_value": "6630 (CHEMICAL ANALYSIS INSTRUMENTS)"
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "Q301",
+          "generated_string": "Q301"
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "prod_or_serv_code",
+        "expected_value": "Q301",
+        "generated_value": "Q301"
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 0.95,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "MEDICAL EQUIPMENT AND ACCESSORIES AND SUPPLIES",
+          "generated_string": "MEDICAL / MEDICAL EQUIPMENT AND ACCESSORIES AND SUPPLIES"
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "level2_category",
+        "expected_value": "MEDICAL EQUIPMENT AND ACCESSORIES AND SUPPLIES",
+        "generated_value": "MEDICAL / MEDICAL EQUIPMENT AND ACCESSORIES AND SUPPLIES"
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "LABORATORY TESTING SERVICES",
+          "generated_string": "LABORATORY TESTING SERVICES"
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "prod_or_serv_code_desc",
+        "expected_value": "LABORATORY TESTING SERVICES",
+        "generated_value": "LABORATORY TESTING SERVICES"
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "Q301",
+          "generated_string": "Q301"
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "psc_code",
+        "expected_value": "Q301",
+        "generated_value": "Q301"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": -1652973768.0,
+          "generated_value": -1652973768.0
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "psc_key",
+        "expected_value": -1652973768,
+        "generated_value": -1652973768
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "Q301 (MEDICAL- LABORATORY TESTING)",
+          "generated_string": "Q301 (MEDICAL- LABORATORY TESTING)"
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "psc_code_description",
+        "expected_value": "Q301 (MEDICAL- LABORATORY TESTING)",
+        "generated_value": "Q301 (MEDICAL- LABORATORY TESTING)"
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "R424",
+          "generated_string": "R424"
+        },
+        "table": "t",
+        "row_index": 2,
+        "field": "prod_or_serv_code",
+        "expected_value": "R424",
+        "generated_value": "R424"
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 0.95,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "LEGAL SERVICES",
+          "generated_string": "PROFESSIONAL SERVICES / LEGAL SERVICES"
+        },
+        "table": "t",
+        "row_index": 2,
+        "field": "level2_category",
+        "expected_value": "LEGAL SERVICES",
+        "generated_value": "PROFESSIONAL SERVICES / LEGAL SERVICES"
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "SUPPORT- PROFESSIONAL: EXPERT WITNE",
+          "generated_string": "SUPPORT- PROFESSIONAL: EXPERT WITNE"
+        },
+        "table": "t",
+        "row_index": 2,
+        "field": "prod_or_serv_code_desc",
+        "expected_value": "SUPPORT- PROFESSIONAL: EXPERT WITNE",
+        "generated_value": "SUPPORT- PROFESSIONAL: EXPERT WITNE"
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "R424",
+          "generated_string": "R424"
+        },
+        "table": "t",
+        "row_index": 2,
+        "field": "psc_code",
+        "expected_value": "R424",
+        "generated_value": "R424"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": -1652957848.0,
+          "generated_value": -1652957848.0
+        },
+        "table": "t",
+        "row_index": 2,
+        "field": "psc_key",
+        "expected_value": -1652957848,
+        "generated_value": -1652957848
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "R424 (SUPPORT- PROFESSIONAL: EXPERT WITNESS)",
+          "generated_string": "R424 (SUPPORT- PROFESSIONAL: EXPERT WITNESS)"
+        },
+        "table": "t",
+        "row_index": 2,
+        "field": "psc_code_description",
+        "expected_value": "R424 (SUPPORT- PROFESSIONAL: EXPERT WITNESS)",
+        "generated_value": "R424 (SUPPORT- PROFESSIONAL: EXPERT WITNESS)"
+      }
+    ],
+    "Naics": [
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "MEDICAL, DENTAL, AND HOSPITAL EQUIP",
+          "generated_string": "MEDICAL, DENTAL, AND HOSPITAL EQUIP"
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "naics_name",
+        "expected_value": "MEDICAL, DENTAL, AND HOSPITAL EQUIP",
+        "generated_value": "MEDICAL, DENTAL, AND HOSPITAL EQUIP"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 423450.0,
+          "generated_value": 423450.0
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "naics_code",
+        "expected_value": "423450",
+        "generated_value": "423450"
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "ALL OTHER LEGAL SERVICES",
+          "generated_string": "ALL OTHER LEGAL SERVICES"
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "naics_name",
+        "expected_value": "ALL OTHER LEGAL SERVICES",
+        "generated_value": "ALL OTHER LEGAL SERVICES"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 541199.0,
+          "generated_value": 541199.0
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "naics_code",
+        "expected_value": "541199",
+        "generated_value": "541199"
+      }
+    ],
+    "ReferencedIDV": [
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "ONLY MY AGENCY",
+          "generated_string": "ONLY MY AGENCY"
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "whocanuse",
+        "expected_value": "ONLY MY AGENCY",
+        "generated_value": "ONLY MY AGENCY"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 3600.0,
+          "generated_value": 3600.0
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "refidvid_agencyid",
+        "expected_value": "3600",
+        "generated_value": "3600"
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "VA260BP0003",
+          "generated_string": "VA260BP0003"
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "refidvid_piid",
+        "expected_value": "VA260BP0003",
+        "generated_value": "VA260BP0003"
+      }
+    ],
+    "Contract": [
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 1.0,
+          "generated_value": 1.0
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "quarter",
+        "expected_value": "1",
+        "generated_value": "1"
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "VA687C00008",
+          "generated_string": "VA687C00008"
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "primary_contract_piid",
+        "expected_value": "VA687C00008",
+        "generated_value": "VA687C00008"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 6630.0,
+          "generated_value": 6630.0
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "psc_code",
+        "expected_value": "6630",
+        "generated_value": "6630"
+      },
+      {
+        "match": true,
+        "match_type": "date_normalized",
+        "similarity": 1.0,
+        "expected_type": "date",
+        "generated_type": "date",
+        "details": {},
+        "table": "t",
+        "row_index": 0,
+        "field": "contract_signeddate",
+        "expected_value": "2009-10-01 00:00:00",
+        "generated_value": "2009-10-01 00:00:00"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 0.0,
+          "generated_value": 0.0
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "ftsdollar",
+        "expected_value": 0.0,
+        "generated_value": 0.0
+      },
+      {
+        "match": true,
+        "match_type": "date_normalized",
+        "similarity": 1.0,
+        "expected_type": "date",
+        "generated_type": "date",
+        "details": {},
+        "table": "t",
+        "row_index": 0,
+        "field": "signeddate",
+        "expected_value": "2009-10-01 00:00:00",
+        "generated_value": "2009-10-01 00:00:00"
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "260-NETWORK CONTRACT OFFICE 20",
+          "generated_string": "260-NETWORK CONTRACT OFFICE 20"
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "co_name",
+        "expected_value": "260-NETWORK CONTRACT OFFICE 20",
+        "generated_value": "260-NETWORK CONTRACT OFFICE 20"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 1300229226.0,
+          "generated_value": 1300229226.0
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "funding_agency_key",
+        "expected_value": 1300229226,
+        "generated_value": 1300229226
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 87990.0,
+          "generated_value": 87990.0
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "count_fetched",
+        "expected_value": 87990,
+        "generated_value": 87990
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "VA687C00008",
+          "generated_string": "VA687C00008"
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "a_aid_acontid_piid",
+        "expected_value": "VA687C00008",
+        "generated_value": "VA687C00008"
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "A",
+          "generated_string": "A"
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "award_type_code",
+        "expected_value": "A",
+        "generated_value": "A"
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "VA260BP0003",
+          "generated_string": "VA260BP0003"
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "refidvid_piid",
+        "expected_value": "VA260BP0003",
+        "generated_value": "VA260BP0003"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 0.0,
+          "generated_value": 0.0
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "gwacs",
+        "expected_value": 0.0,
+        "generated_value": 0.0
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "A",
+          "generated_string": "A"
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "cd_contactiontype",
+        "expected_value": "A",
+        "generated_value": "A"
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "VA260BP0003",
+          "generated_string": "VA260BP0003"
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "contract_num",
+        "expected_value": "VA260BP0003",
+        "generated_value": "VA260BP0003"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 36.0,
+          "generated_value": 36.0
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "agency_code",
+        "expected_value": "36",
+        "generated_value": "36"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 3600.0,
+          "generated_value": 3600.0
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "a_aid_acontid_agencyid",
+        "expected_value": "3600",
+        "generated_value": "3600"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 3600.0,
+          "generated_value": 3600.0
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "contractingofficeagencyid",
+        "expected_value": "3600",
+        "generated_value": "3600"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 0.0,
+          "generated_value": 0.0
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "ase_rowid",
+        "expected_value": 0,
+        "generated_value": 0
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 423450.0,
+          "generated_value": 423450.0
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "naics_code",
+        "expected_value": "423450",
+        "generated_value": "423450"
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "ROCHE DIAGNOSTICS CORPORATION",
+          "generated_string": "ROCHE DIAGNOSTICS CORPORATION"
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "vend_vendorname",
+        "expected_value": "ROCHE DIAGNOSTICS CORPORATION",
+        "generated_value": "ROCHE DIAGNOSTICS CORPORATION"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 0.0,
+          "generated_value": 0.0
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "obligatedamount_1",
+        "expected_value": 0,
+        "generated_value": 0
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 0.0,
+          "generated_value": 0.0
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "bureau_code",
+        "expected_value": "00",
+        "generated_value": "00"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 87990.0,
+          "generated_value": 87990.0
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "count_total",
+        "expected_value": 87990,
+        "generated_value": 87990
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 0.0,
+          "generated_value": 0.0
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "gsadollar",
+        "expected_value": 0.0,
+        "generated_value": 0.0
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "O",
+          "generated_string": "O"
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "vend_contoffbussizedeterm",
+        "expected_value": "O",
+        "generated_value": "O"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 1.0,
+          "generated_value": 1.0
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "number of records",
+        "expected_value": 1,
+        "generated_value": 1
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 0.0,
+          "generated_value": 0.0
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "gsaotherdollar",
+        "expected_value": 0.0,
+        "generated_value": 0.0
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 0.0,
+          "generated_value": 0.0
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "baseandalloptionsvalue",
+        "expected_value": 0.0,
+        "generated_value": 0.0
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 3600.0,
+          "generated_value": 3600.0
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "refidvid_agencyid",
+        "expected_value": "3600",
+        "generated_value": "3600"
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "DEPARTMENT OF VETERANS AFFAIRS",
+          "generated_string": "DEPARTMENT OF VETERANS AFFAIRS"
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "ag_name",
+        "expected_value": "DEPARTMENT OF VETERANS AFFAIRS",
+        "generated_value": "DEPARTMENT OF VETERANS AFFAIRS"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 0.0,
+          "generated_value": 0.0
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "pbsdollar",
+        "expected_value": 0.0,
+        "generated_value": 0.0
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "WA",
+          "generated_string": "WA"
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "co_state",
+        "expected_value": "WA",
+        "generated_value": "WA"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 1824663.0,
+          "generated_value": 1824663.0
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "vend_dunsnumber",
+        "expected_value": "001824663",
+        "generated_value": "001824663"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 2010.0,
+          "generated_value": 2010.0
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "year",
+        "expected_value": "2010",
+        "generated_value": "2010"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 219000.0,
+          "generated_value": 219000.0
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "baseandexercisedoptionsvalue",
+        "expected_value": 219000.0,
+        "generated_value": 219000.0
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 1.0,
+          "generated_value": 1.0
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "recordid",
+        "expected_value": 1,
+        "generated_value": 1
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 219000.0,
+          "generated_value": 219000.0
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "obligatedamount",
+        "expected_value": 219000.0,
+        "generated_value": 219000.0
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": -1.0,
+          "generated_value": -1.0
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "fk_epa_des_prod",
+        "expected_value": -1,
+        "generated_value": -1
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 219000.0,
+          "generated_value": 219000.0
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "nongsadollar",
+        "expected_value": 219000.0,
+        "generated_value": 219000.0
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": -1.0,
+          "generated_value": -1.0
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "fk_rec_mat",
+        "expected_value": -1,
+        "generated_value": -1
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 1.0,
+          "generated_value": 1.0
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "quarter",
+        "expected_value": "1",
+        "generated_value": "1"
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "VA692C95004",
+          "generated_string": "VA692C95004"
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "primary_contract_piid",
+        "expected_value": "VA692C95004",
+        "generated_value": "VA692C95004"
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "Q301",
+          "generated_string": "Q301"
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "psc_code",
+        "expected_value": "Q301",
+        "generated_value": "Q301"
+      },
+      {
+        "match": true,
+        "match_type": "date_normalized",
+        "similarity": 1.0,
+        "expected_type": "date",
+        "generated_type": "date",
+        "details": {},
+        "table": "t",
+        "row_index": 1,
+        "field": "contract_signeddate",
+        "expected_value": "2009-12-28 00:00:00",
+        "generated_value": "2009-12-28 00:00:00"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 0.0,
+          "generated_value": 0.0
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "ftsdollar",
+        "expected_value": 0.0,
+        "generated_value": 0.0
+      },
+      {
+        "match": true,
+        "match_type": "date_normalized",
+        "similarity": 1.0,
+        "expected_type": "date",
+        "generated_type": "date",
+        "details": {},
+        "table": "t",
+        "row_index": 1,
+        "field": "signeddate",
+        "expected_value": "2009-12-28 00:00:00",
+        "generated_value": "2009-12-28 00:00:00"
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "260-NETWORK CONTRACT OFFICE 20",
+          "generated_string": "260-NETWORK CONTRACT OFFICE 20"
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "co_name",
+        "expected_value": "260-NETWORK CONTRACT OFFICE 20",
+        "generated_value": "260-NETWORK CONTRACT OFFICE 20"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 1300229226.0,
+          "generated_value": 1300229226.0
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "funding_agency_key",
+        "expected_value": 1300229226,
+        "generated_value": 1300229226
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 87990.0,
+          "generated_value": 87990.0
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "count_fetched",
+        "expected_value": 87990,
+        "generated_value": 87990
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "VA692C95004",
+          "generated_string": "VA692C95004"
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "a_aid_acontid_piid",
+        "expected_value": "VA692C95004",
+        "generated_value": "VA692C95004"
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "A",
+          "generated_string": "A"
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "award_type_code",
+        "expected_value": "A",
+        "generated_value": "A"
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "VA260BP0003",
+          "generated_string": "VA260BP0003"
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "refidvid_piid",
+        "expected_value": "VA260BP0003",
+        "generated_value": "VA260BP0003"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 0.0,
+          "generated_value": 0.0
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "gwacs",
+        "expected_value": 0.0,
+        "generated_value": 0.0
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "A",
+          "generated_string": "A"
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "cd_contactiontype",
+        "expected_value": "A",
+        "generated_value": "A"
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "VA260BP0003",
+          "generated_string": "VA260BP0003"
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "contract_num",
+        "expected_value": "VA260BP0003",
+        "generated_value": "VA260BP0003"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 36.0,
+          "generated_value": 36.0
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "agency_code",
+        "expected_value": "36",
+        "generated_value": "36"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 3600.0,
+          "generated_value": 3600.0
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "a_aid_acontid_agencyid",
+        "expected_value": "3600",
+        "generated_value": "3600"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 3600.0,
+          "generated_value": 3600.0
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "contractingofficeagencyid",
+        "expected_value": "3600",
+        "generated_value": "3600"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 0.0,
+          "generated_value": 0.0
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "ase_rowid",
+        "expected_value": 0,
+        "generated_value": 0
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 423450.0,
+          "generated_value": 423450.0
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "naics_code",
+        "expected_value": "423450",
+        "generated_value": "423450"
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "ROCHE DIAGNOSTICS CORPORATION",
+          "generated_string": "ROCHE DIAGNOSTICS CORPORATION"
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "vend_vendorname",
+        "expected_value": "ROCHE DIAGNOSTICS CORPORATION",
+        "generated_value": "ROCHE DIAGNOSTICS CORPORATION"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 0.0,
+          "generated_value": 0.0
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "obligatedamount_1",
+        "expected_value": 0,
+        "generated_value": 0
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 0.0,
+          "generated_value": 0.0
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "bureau_code",
+        "expected_value": "00",
+        "generated_value": "00"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 87990.0,
+          "generated_value": 87990.0
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "count_total",
+        "expected_value": 87990,
+        "generated_value": 87990
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 0.0,
+          "generated_value": 0.0
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "gsadollar",
+        "expected_value": 0.0,
+        "generated_value": 0.0
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "O",
+          "generated_string": "O"
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "vend_contoffbussizedeterm",
+        "expected_value": "O",
+        "generated_value": "O"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 1.0,
+          "generated_value": 1.0
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "number of records",
+        "expected_value": 1,
+        "generated_value": 1
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 0.0,
+          "generated_value": 0.0
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "gsaotherdollar",
+        "expected_value": 0.0,
+        "generated_value": 0.0
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 0.0,
+          "generated_value": 0.0
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "baseandalloptionsvalue",
+        "expected_value": 0.0,
+        "generated_value": 0.0
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 3600.0,
+          "generated_value": 3600.0
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "refidvid_agencyid",
+        "expected_value": "3600",
+        "generated_value": "3600"
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "DEPARTMENT OF VETERANS AFFAIRS",
+          "generated_string": "DEPARTMENT OF VETERANS AFFAIRS"
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "ag_name",
+        "expected_value": "DEPARTMENT OF VETERANS AFFAIRS",
+        "generated_value": "DEPARTMENT OF VETERANS AFFAIRS"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 0.0,
+          "generated_value": 0.0
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "pbsdollar",
+        "expected_value": 0.0,
+        "generated_value": 0.0
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "WA",
+          "generated_string": "WA"
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "co_state",
+        "expected_value": "WA",
+        "generated_value": "WA"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 1824663.0,
+          "generated_value": 1824663.0
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "vend_dunsnumber",
+        "expected_value": "001824663",
+        "generated_value": "001824663"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 2010.0,
+          "generated_value": 2010.0
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "year",
+        "expected_value": "2010",
+        "generated_value": "2010"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": -2330.76,
+          "generated_value": -2330.76
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "baseandexercisedoptionsvalue",
+        "expected_value": -2330.76,
+        "generated_value": -2330.76
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 15.0,
+          "generated_value": 15.0
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "recordid",
+        "expected_value": 15,
+        "generated_value": 15
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": -2330.76,
+          "generated_value": -2330.76
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "obligatedamount",
+        "expected_value": -2330.76,
+        "generated_value": -2330.76
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": -1.0,
+          "generated_value": -1.0
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "fk_epa_des_prod",
+        "expected_value": -1,
+        "generated_value": -1
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": -2330.76,
+          "generated_value": -2330.76
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "nongsadollar",
+        "expected_value": -2330.76,
+        "generated_value": -2330.76
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": -1.0,
+          "generated_value": -1.0
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "fk_rec_mat",
+        "expected_value": -1,
+        "generated_value": -1
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 2.0,
+          "generated_value": 2.0
+        },
+        "table": "t",
+        "row_index": 2,
+        "field": "quarter",
+        "expected_value": "2",
+        "generated_value": "2"
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "DJJ14WENR010056",
+          "generated_string": "DJJ14WENR010056"
+        },
+        "table": "t",
+        "row_index": 2,
+        "field": "primary_contract_piid",
+        "expected_value": "DJJ14WENR010056",
+        "generated_value": "DJJ14WENR010056"
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "R424",
+          "generated_string": "R424"
+        },
+        "table": "t",
+        "row_index": 2,
+        "field": "psc_code",
+        "expected_value": "R424",
+        "generated_value": "R424"
+      },
+      {
+        "match": true,
+        "match_type": "date_normalized",
+        "similarity": 1.0,
+        "expected_type": "date",
+        "generated_type": "date",
+        "details": {},
+        "table": "t",
+        "row_index": 2,
+        "field": "contract_signeddate",
+        "expected_value": "2014-01-28 00:00:00",
+        "generated_value": "2014-01-28 00:00:00"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 0.0,
+          "generated_value": 0.0
+        },
+        "table": "t",
+        "row_index": 2,
+        "field": "ftsdollar",
+        "expected_value": 0.0,
+        "generated_value": 0.0
+      },
+      {
+        "match": true,
+        "match_type": "date_normalized",
+        "similarity": 1.0,
+        "expected_type": "date",
+        "generated_type": "date",
+        "details": {},
+        "table": "t",
+        "row_index": 2,
+        "field": "signeddate",
+        "expected_value": "2014-01-28 00:00:00",
+        "generated_value": "2014-01-28 00:00:00"
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 0.9090909090909091,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "ENVIRONMENTAL amp;NATURAL RESOURCES DIVISION",
+          "generated_string": "ENVIRONMENTAL &NATURAL RESOURCES DIVISION"
+        },
+        "table": "t",
+        "row_index": 2,
+        "field": "co_name",
+        "expected_value": "ENVIRONMENTAL amp;NATURAL RESOURCES DIVISION",
+        "generated_value": "ENVIRONMENTAL &NATURAL RESOURCES DIVISION"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 1300227046.0,
+          "generated_value": 1300227046.0
+        },
+        "table": "t",
+        "row_index": 2,
+        "field": "funding_agency_key",
+        "expected_value": 1300227046,
+        "generated_value": 1300227046
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 60800.0,
+          "generated_value": 60800.0
+        },
+        "table": "t",
+        "row_index": 2,
+        "field": "count_fetched",
+        "expected_value": 60800,
+        "generated_value": 60800
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "DJJ14WENR010056",
+          "generated_string": "DJJ14WENR010056"
+        },
+        "table": "t",
+        "row_index": 2,
+        "field": "a_aid_acontid_piid",
+        "expected_value": "DJJ14WENR010056",
+        "generated_value": "DJJ14WENR010056"
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "B",
+          "generated_string": "B"
+        },
+        "table": "t",
+        "row_index": 2,
+        "field": "award_type_code",
+        "expected_value": "B",
+        "generated_value": "B"
+      },
+      {
+        "match": false,
+        "match_type": "none",
+        "similarity": 0.0,
+        "expected_type": "null",
+        "generated_type": "string",
+        "details": {},
+        "table": "t",
+        "row_index": 2,
+        "field": "refidvid_piid",
+        "expected_value": null,
+        "generated_value": "null"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 0.0,
+          "generated_value": 0.0
+        },
+        "table": "t",
+        "row_index": 2,
+        "field": "gwacs",
+        "expected_value": 0.0,
+        "generated_value": 0.0
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "B",
+          "generated_string": "B"
+        },
+        "table": "t",
+        "row_index": 2,
+        "field": "cd_contactiontype",
+        "expected_value": "B",
+        "generated_value": "B"
+      },
+      {
+        "match": false,
+        "match_type": "none",
+        "similarity": 0.0,
+        "expected_type": "null",
+        "generated_type": "string",
+        "details": {},
+        "table": "t",
+        "row_index": 2,
+        "field": "contract_num",
+        "expected_value": null,
+        "generated_value": "null"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 15.0,
+          "generated_value": 15.0
+        },
+        "table": "t",
+        "row_index": 2,
+        "field": "agency_code",
+        "expected_value": "15",
+        "generated_value": "15"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 1501.0,
+          "generated_value": 1501.0
+        },
+        "table": "t",
+        "row_index": 2,
+        "field": "a_aid_acontid_agencyid",
+        "expected_value": "1501",
+        "generated_value": "1501"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 1501.0,
+          "generated_value": 1501.0
+        },
+        "table": "t",
+        "row_index": 2,
+        "field": "contractingofficeagencyid",
+        "expected_value": "1501",
+        "generated_value": "1501"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 0.0,
+          "generated_value": 0.0
+        },
+        "table": "t",
+        "row_index": 2,
+        "field": "ase_rowid",
+        "expected_value": 0,
+        "generated_value": 0
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 541199.0,
+          "generated_value": 541199.0
+        },
+        "table": "t",
+        "row_index": 2,
+        "field": "naics_code",
+        "expected_value": "541199",
+        "generated_value": "541199"
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "COLLINS AND NULL APPRAISALS INC",
+          "generated_string": "COLLINS AND NULL APPRAISALS INC"
+        },
+        "table": "t",
+        "row_index": 2,
+        "field": "vend_vendorname",
+        "expected_value": "COLLINS AND NULL APPRAISALS INC",
+        "generated_value": "COLLINS AND NULL APPRAISALS INC"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 0.0,
+          "generated_value": 0.0
+        },
+        "table": "t",
+        "row_index": 2,
+        "field": "obligatedamount_1",
+        "expected_value": 0,
+        "generated_value": 0
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 1.0,
+          "generated_value": 1.0
+        },
+        "table": "t",
+        "row_index": 2,
+        "field": "bureau_code",
+        "expected_value": "01",
+        "generated_value": "01"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 60800.0,
+          "generated_value": 60800.0
+        },
+        "table": "t",
+        "row_index": 2,
+        "field": "count_total",
+        "expected_value": 60800,
+        "generated_value": 60800
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 0.0,
+          "generated_value": 0.0
+        },
+        "table": "t",
+        "row_index": 2,
+        "field": "gsadollar",
+        "expected_value": 0.0,
+        "generated_value": 0.0
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "S",
+          "generated_string": "S"
+        },
+        "table": "t",
+        "row_index": 2,
+        "field": "vend_contoffbussizedeterm",
+        "expected_value": "S",
+        "generated_value": "S"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 1.0,
+          "generated_value": 1.0
+        },
+        "table": "t",
+        "row_index": 2,
+        "field": "number of records",
+        "expected_value": 1,
+        "generated_value": 1
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 0.0,
+          "generated_value": 0.0
+        },
+        "table": "t",
+        "row_index": 2,
+        "field": "gsaotherdollar",
+        "expected_value": 0.0,
+        "generated_value": 0.0
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 80400.0,
+          "generated_value": 80400.0
+        },
+        "table": "t",
+        "row_index": 2,
+        "field": "baseandalloptionsvalue",
+        "expected_value": 80400.0,
+        "generated_value": 80400.0
+      },
+      {
+        "match": false,
+        "match_type": "none",
+        "similarity": 0.0,
+        "expected_type": "null",
+        "generated_type": "string",
+        "details": {},
+        "table": "t",
+        "row_index": 2,
+        "field": "refidvid_agencyid",
+        "expected_value": null,
+        "generated_value": "null"
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "DEPARTMENT OF JUSTICE",
+          "generated_string": "DEPARTMENT OF JUSTICE"
+        },
+        "table": "t",
+        "row_index": 2,
+        "field": "ag_name",
+        "expected_value": "DEPARTMENT OF JUSTICE",
+        "generated_value": "DEPARTMENT OF JUSTICE"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 0.0,
+          "generated_value": 0.0
+        },
+        "table": "t",
+        "row_index": 2,
+        "field": "pbsdollar",
+        "expected_value": 0.0,
+        "generated_value": 0.0
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "DC",
+          "generated_string": "DC"
+        },
+        "table": "t",
+        "row_index": 2,
+        "field": "co_state",
+        "expected_value": "DC",
+        "generated_value": "DC"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 804412112.0,
+          "generated_value": 804412112.0
+        },
+        "table": "t",
+        "row_index": 2,
+        "field": "vend_dunsnumber",
+        "expected_value": "804412112",
+        "generated_value": "804412112"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 2014.0,
+          "generated_value": 2014.0
+        },
+        "table": "t",
+        "row_index": 2,
+        "field": "year",
+        "expected_value": "2014",
+        "generated_value": "2014"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 80400.0,
+          "generated_value": 80400.0
+        },
+        "table": "t",
+        "row_index": 2,
+        "field": "baseandexercisedoptionsvalue",
+        "expected_value": 80400.0,
+        "generated_value": 80400.0
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 8214233.0,
+          "generated_value": 8214233.0
+        },
+        "table": "t",
+        "row_index": 2,
+        "field": "recordid",
+        "expected_value": 8214233,
+        "generated_value": 8214233
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 80400.0,
+          "generated_value": 80400.0
+        },
+        "table": "t",
+        "row_index": 2,
+        "field": "obligatedamount",
+        "expected_value": 80400.0,
+        "generated_value": 80400.0
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 5.0,
+          "generated_value": 5.0
+        },
+        "table": "t",
+        "row_index": 2,
+        "field": "fk_epa_des_prod",
+        "expected_value": 5,
+        "generated_value": 5
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 80400.0,
+          "generated_value": 80400.0
+        },
+        "table": "t",
+        "row_index": 2,
+        "field": "nongsadollar",
+        "expected_value": 80400.0,
+        "generated_value": 80400.0
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 3.0,
+          "generated_value": 3.0
+        },
+        "table": "t",
+        "row_index": 2,
+        "field": "fk_rec_mat",
+        "expected_value": 3,
+        "generated_value": 3
+      }
+    ]
+  },
+  "warm": {
+    "AwardType": [
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 1.0,
+          "generated_value": 1.0
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "award_type_key",
+        "expected_value": 1,
+        "generated_value": 1
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "BPA CALL",
+          "generated_string": "BPA CALL"
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "award_type",
+        "expected_value": "BPA CALL",
+        "generated_value": "BPA CALL"
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "A",
+          "generated_string": "A"
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "award_type_code",
+        "expected_value": "A",
+        "generated_value": "A"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 2.0,
+          "generated_value": 2.0
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "award_type_key",
+        "expected_value": 2,
+        "generated_value": 2
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "PURCHASE ORDER",
+          "generated_string": "PURCHASE ORDER"
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "award_type",
+        "expected_value": "PURCHASE ORDER",
+        "generated_value": "PURCHASE ORDER"
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "B",
+          "generated_string": "B"
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "award_type_code",
+        "expected_value": "B",
+        "generated_value": "B"
+      }
+    ],
+    "Bureau": [
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 0.0,
+          "generated_value": 0.0
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "bureau_code",
+        "expected_value": "00",
+        "generated_value": "00"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 36.0,
+          "generated_value": 36.0
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "agency_code",
+        "expected_value": "36",
+        "generated_value": "36"
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "VETERANS AFFAIRS, DEPARTMENT OF",
+          "generated_string": "VETERANS AFFAIRS, DEPARTMENT OF"
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "bureau_name",
+        "expected_value": "VETERANS AFFAIRS, DEPARTMENT OF",
+        "generated_value": "VETERANS AFFAIRS, DEPARTMENT OF"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 1.0,
+          "generated_value": 1.0
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "bureau_code",
+        "expected_value": "01",
+        "generated_value": "01"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 15.0,
+          "generated_value": 15.0
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "agency_code",
+        "expected_value": "15",
+        "generated_value": "15"
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "OFFICES, BOARDS AND DIVISIONS",
+          "generated_string": "OFFICES, BOARDS AND DIVISIONS"
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "bureau_name",
+        "expected_value": "OFFICES, BOARDS AND DIVISIONS",
+        "generated_value": "OFFICES, BOARDS AND DIVISIONS"
+      }
+    ],
+    "FundingDepartment": [
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "VA",
+          "generated_string": "VA"
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "short_name",
+        "expected_value": "VA",
+        "generated_value": "VA"
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "DEPARTMENT OF VETERANS AFFAIRS",
+          "generated_string": "DEPARTMENT OF VETERANS AFFAIRS"
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "description",
+        "expected_value": "DEPARTMENT OF VETERANS AFFAIRS",
+        "generated_value": "DEPARTMENT OF VETERANS AFFAIRS"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 36.0,
+          "generated_value": 36.0
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "code",
+        "expected_value": "36",
+        "generated_value": "36"
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "DOJ",
+          "generated_string": "DOJ"
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "short_name",
+        "expected_value": "DOJ",
+        "generated_value": "DOJ"
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "DEPARTMENT OF JUSTICE",
+          "generated_string": "DEPARTMENT OF JUSTICE"
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "description",
+        "expected_value": "DEPARTMENT OF JUSTICE",
+        "generated_value": "DEPARTMENT OF JUSTICE"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 15.0,
+          "generated_value": 15.0
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "code",
+        "expected_value": "15",
+        "generated_value": "15"
+      }
+    ],
+    "FundingAgency": [
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 36.0,
+          "generated_value": 36.0
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "code",
+        "expected_value": "36",
+        "generated_value": "36"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 1300229226.0,
+          "generated_value": 1300229226.0
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "funding_agency_key",
+        "expected_value": 1300229226,
+        "generated_value": 1300229226
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "DEPARTMENT OF JUSTICE",
+          "generated_string": "DEPARTMENT OF JUSTICE"
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "funding_agency_name",
+        "expected_value": "DEPARTMENT OF JUSTICE",
+        "generated_value": "DEPARTMENT OF JUSTICE"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 15.0,
+          "generated_value": 15.0
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "funding_agency",
+        "expected_value": "15",
+        "generated_value": "15"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 15.0,
+          "generated_value": 15.0
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "code",
+        "expected_value": "15",
+        "generated_value": "15"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 1300227046.0,
+          "generated_value": 1300227046.0
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "funding_agency_key",
+        "expected_value": 1300227046,
+        "generated_value": 1300227046
+      }
+    ],
+    "Category": [
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "TEST & MEASUREMENT SUPPLIES",
+          "generated_string": "TEST & MEASUREMENT SUPPLIES"
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "level2_category",
+        "expected_value": "TEST & MEASUREMENT SUPPLIES",
+        "generated_value": "TEST & MEASUREMENT SUPPLIES"
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "INDUSTRIAL PRODUCTS & SERVICES",
+          "generated_string": "INDUSTRIAL PRODUCTS & SERVICES"
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "level1_category",
+        "expected_value": "INDUSTRIAL PRODUCTS & SERVICES",
+        "generated_value": "INDUSTRIAL PRODUCTS & SERVICES"
+      },
+      {
+        "match": false,
+        "match_type": "none",
+        "similarity": 0.0,
+        "expected_type": "string",
+        "generated_type": "null",
+        "details": {},
+        "table": "t",
+        "row_index": 1,
+        "field": "level2_category",
+        "expected_value": "MEDICAL EQUIPMENT AND ACCESSORIES AND SUPPLIES",
+        "generated_value": null
+      },
+      {
+        "match": false,
+        "match_type": "none",
+        "similarity": 0.0,
+        "expected_type": "string",
+        "generated_type": "null",
+        "details": {},
+        "table": "t",
+        "row_index": 1,
+        "field": "level1_category",
+        "expected_value": "MEDICAL",
+        "generated_value": null
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "LEGAL SERVICES",
+          "generated_string": "LEGAL SERVICES"
+        },
+        "table": "t",
+        "row_index": 2,
+        "field": "level2_category",
+        "expected_value": "LEGAL SERVICES",
+        "generated_value": "LEGAL SERVICES"
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "PROFESSIONAL SERVICES",
+          "generated_string": "PROFESSIONAL SERVICES"
+        },
+        "table": "t",
+        "row_index": 2,
+        "field": "level1_category",
+        "expected_value": "PROFESSIONAL SERVICES",
+        "generated_value": "PROFESSIONAL SERVICES"
+      }
+    ],
+    "ProductServiceCode": [
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 6630.0,
+          "generated_value": 6630.0
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "prod_or_serv_code",
+        "expected_value": "6630",
+        "generated_value": "6630"
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 0.95,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "TEST & MEASUREMENT SUPPLIES",
+          "generated_string": "INDUSTRIAL PRODUCTS & SERVICES / TEST & MEASUREMENT SUPPLIES"
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "level2_category",
+        "expected_value": "TEST & MEASUREMENT SUPPLIES",
+        "generated_value": "INDUSTRIAL PRODUCTS & SERVICES / TEST & MEASUREMENT SUPPLIES"
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "CHEMICAL ANALYSIS INSTRUMENTS",
+          "generated_string": "CHEMICAL ANALYSIS INSTRUMENTS"
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "prod_or_serv_code_desc",
+        "expected_value": "CHEMICAL ANALYSIS INSTRUMENTS",
+        "generated_value": "CHEMICAL ANALYSIS INSTRUMENTS"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 6630.0,
+          "generated_value": 6630.0
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "psc_code",
+        "expected_value": "6630",
+        "generated_value": "6630"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": -1653004078.0,
+          "generated_value": -1653004078.0
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "psc_key",
+        "expected_value": -1653004078,
+        "generated_value": -1653004078
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "6630 (CHEMICAL ANALYSIS INSTRUMENTS)",
+          "generated_string": "6630 (CHEMICAL ANALYSIS INSTRUMENTS)"
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "psc_code_description",
+        "expected_value": "6630 (CHEMICAL ANALYSIS INSTRUMENTS)",
+        "generated_value": "6630 (CHEMICAL ANALYSIS INSTRUMENTS)"
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "Q301",
+          "generated_string": "Q301"
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "prod_or_serv_code",
+        "expected_value": "Q301",
+        "generated_value": "Q301"
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 0.95,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "MEDICAL EQUIPMENT AND ACCESSORIES AND SUPPLIES",
+          "generated_string": "MEDICAL / MEDICAL EQUIPMENT AND ACCESSORIES AND SUPPLIES"
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "level2_category",
+        "expected_value": "MEDICAL EQUIPMENT AND ACCESSORIES AND SUPPLIES",
+        "generated_value": "MEDICAL / MEDICAL EQUIPMENT AND ACCESSORIES AND SUPPLIES"
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "LABORATORY TESTING SERVICES",
+          "generated_string": "LABORATORY TESTING SERVICES"
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "prod_or_serv_code_desc",
+        "expected_value": "LABORATORY TESTING SERVICES",
+        "generated_value": "LABORATORY TESTING SERVICES"
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "Q301",
+          "generated_string": "Q301"
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "psc_code",
+        "expected_value": "Q301",
+        "generated_value": "Q301"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": -1652973768.0,
+          "generated_value": -1652973768.0
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "psc_key",
+        "expected_value": -1652973768,
+        "generated_value": -1652973768
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "Q301 (MEDICAL- LABORATORY TESTING)",
+          "generated_string": "Q301 (MEDICAL- LABORATORY TESTING)"
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "psc_code_description",
+        "expected_value": "Q301 (MEDICAL- LABORATORY TESTING)",
+        "generated_value": "Q301 (MEDICAL- LABORATORY TESTING)"
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "R424",
+          "generated_string": "R424"
+        },
+        "table": "t",
+        "row_index": 2,
+        "field": "prod_or_serv_code",
+        "expected_value": "R424",
+        "generated_value": "R424"
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 0.95,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "LEGAL SERVICES",
+          "generated_string": "PROFESSIONAL SERVICES / LEGAL SERVICES"
+        },
+        "table": "t",
+        "row_index": 2,
+        "field": "level2_category",
+        "expected_value": "LEGAL SERVICES",
+        "generated_value": "PROFESSIONAL SERVICES / LEGAL SERVICES"
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "SUPPORT- PROFESSIONAL: EXPERT WITNE",
+          "generated_string": "SUPPORT- PROFESSIONAL: EXPERT WITNE"
+        },
+        "table": "t",
+        "row_index": 2,
+        "field": "prod_or_serv_code_desc",
+        "expected_value": "SUPPORT- PROFESSIONAL: EXPERT WITNE",
+        "generated_value": "SUPPORT- PROFESSIONAL: EXPERT WITNE"
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "R424",
+          "generated_string": "R424"
+        },
+        "table": "t",
+        "row_index": 2,
+        "field": "psc_code",
+        "expected_value": "R424",
+        "generated_value": "R424"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": -1652957848.0,
+          "generated_value": -1652957848.0
+        },
+        "table": "t",
+        "row_index": 2,
+        "field": "psc_key",
+        "expected_value": -1652957848,
+        "generated_value": -1652957848
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "R424 (SUPPORT- PROFESSIONAL: EXPERT WITNESS)",
+          "generated_string": "R424 (SUPPORT- PROFESSIONAL: EXPERT WITNESS)"
+        },
+        "table": "t",
+        "row_index": 2,
+        "field": "psc_code_description",
+        "expected_value": "R424 (SUPPORT- PROFESSIONAL: EXPERT WITNESS)",
+        "generated_value": "R424 (SUPPORT- PROFESSIONAL: EXPERT WITNESS)"
+      }
+    ],
+    "Naics": [
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "MEDICAL, DENTAL, AND HOSPITAL EQUIP",
+          "generated_string": "MEDICAL, DENTAL, AND HOSPITAL EQUIP"
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "naics_name",
+        "expected_value": "MEDICAL, DENTAL, AND HOSPITAL EQUIP",
+        "generated_value": "MEDICAL, DENTAL, AND HOSPITAL EQUIP"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 423450.0,
+          "generated_value": 423450.0
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "naics_code",
+        "expected_value": "423450",
+        "generated_value": "423450"
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "ALL OTHER LEGAL SERVICES",
+          "generated_string": "ALL OTHER LEGAL SERVICES"
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "naics_name",
+        "expected_value": "ALL OTHER LEGAL SERVICES",
+        "generated_value": "ALL OTHER LEGAL SERVICES"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 541199.0,
+          "generated_value": 541199.0
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "naics_code",
+        "expected_value": "541199",
+        "generated_value": "541199"
+      }
+    ],
+    "ReferencedIDV": [
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "ONLY MY AGENCY",
+          "generated_string": "ONLY MY AGENCY"
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "whocanuse",
+        "expected_value": "ONLY MY AGENCY",
+        "generated_value": "ONLY MY AGENCY"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 3600.0,
+          "generated_value": 3600.0
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "refidvid_agencyid",
+        "expected_value": "3600",
+        "generated_value": "3600"
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "VA260BP0003",
+          "generated_string": "VA260BP0003"
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "refidvid_piid",
+        "expected_value": "VA260BP0003",
+        "generated_value": "VA260BP0003"
+      }
+    ],
+    "Contract": [
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 1.0,
+          "generated_value": 1.0
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "quarter",
+        "expected_value": "1",
+        "generated_value": "1"
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "VA687C00008",
+          "generated_string": "VA687C00008"
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "primary_contract_piid",
+        "expected_value": "VA687C00008",
+        "generated_value": "VA687C00008"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 6630.0,
+          "generated_value": 6630.0
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "psc_code",
+        "expected_value": "6630",
+        "generated_value": "6630"
+      },
+      {
+        "match": true,
+        "match_type": "date_normalized",
+        "similarity": 1.0,
+        "expected_type": "date",
+        "generated_type": "date",
+        "details": {},
+        "table": "t",
+        "row_index": 0,
+        "field": "contract_signeddate",
+        "expected_value": "2009-10-01 00:00:00",
+        "generated_value": "2009-10-01 00:00:00"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 0.0,
+          "generated_value": 0.0
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "ftsdollar",
+        "expected_value": 0.0,
+        "generated_value": 0.0
+      },
+      {
+        "match": true,
+        "match_type": "date_normalized",
+        "similarity": 1.0,
+        "expected_type": "date",
+        "generated_type": "date",
+        "details": {},
+        "table": "t",
+        "row_index": 0,
+        "field": "signeddate",
+        "expected_value": "2009-10-01 00:00:00",
+        "generated_value": "2009-10-01 00:00:00"
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "260-NETWORK CONTRACT OFFICE 20",
+          "generated_string": "260-NETWORK CONTRACT OFFICE 20"
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "co_name",
+        "expected_value": "260-NETWORK CONTRACT OFFICE 20",
+        "generated_value": "260-NETWORK CONTRACT OFFICE 20"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 1300229226.0,
+          "generated_value": 1300229226.0
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "funding_agency_key",
+        "expected_value": 1300229226,
+        "generated_value": 1300229226
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 87990.0,
+          "generated_value": 87990.0
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "count_fetched",
+        "expected_value": 87990,
+        "generated_value": 87990
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "VA687C00008",
+          "generated_string": "VA687C00008"
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "a_aid_acontid_piid",
+        "expected_value": "VA687C00008",
+        "generated_value": "VA687C00008"
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "A",
+          "generated_string": "A"
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "award_type_code",
+        "expected_value": "A",
+        "generated_value": "A"
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "VA260BP0003",
+          "generated_string": "VA260BP0003"
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "refidvid_piid",
+        "expected_value": "VA260BP0003",
+        "generated_value": "VA260BP0003"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 0.0,
+          "generated_value": 0.0
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "gwacs",
+        "expected_value": 0.0,
+        "generated_value": 0.0
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "A",
+          "generated_string": "A"
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "cd_contactiontype",
+        "expected_value": "A",
+        "generated_value": "A"
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "VA260BP0003",
+          "generated_string": "VA260BP0003"
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "contract_num",
+        "expected_value": "VA260BP0003",
+        "generated_value": "VA260BP0003"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 36.0,
+          "generated_value": 36.0
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "agency_code",
+        "expected_value": "36",
+        "generated_value": "36"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 3600.0,
+          "generated_value": 3600.0
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "a_aid_acontid_agencyid",
+        "expected_value": "3600",
+        "generated_value": "3600"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 3600.0,
+          "generated_value": 3600.0
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "contractingofficeagencyid",
+        "expected_value": "3600",
+        "generated_value": "3600"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 0.0,
+          "generated_value": 0.0
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "ase_rowid",
+        "expected_value": 0,
+        "generated_value": 0
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 423450.0,
+          "generated_value": 423450.0
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "naics_code",
+        "expected_value": "423450",
+        "generated_value": "423450"
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "ROCHE DIAGNOSTICS CORPORATION",
+          "generated_string": "ROCHE DIAGNOSTICS CORPORATION"
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "vend_vendorname",
+        "expected_value": "ROCHE DIAGNOSTICS CORPORATION",
+        "generated_value": "ROCHE DIAGNOSTICS CORPORATION"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 0.0,
+          "generated_value": 0.0
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "obligatedamount_1",
+        "expected_value": 0,
+        "generated_value": 0
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 0.0,
+          "generated_value": 0.0
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "bureau_code",
+        "expected_value": "00",
+        "generated_value": "00"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 87990.0,
+          "generated_value": 87990.0
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "count_total",
+        "expected_value": 87990,
+        "generated_value": 87990
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 0.0,
+          "generated_value": 0.0
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "gsadollar",
+        "expected_value": 0.0,
+        "generated_value": 0.0
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "O",
+          "generated_string": "O"
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "vend_contoffbussizedeterm",
+        "expected_value": "O",
+        "generated_value": "O"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 1.0,
+          "generated_value": 1.0
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "number of records",
+        "expected_value": 1,
+        "generated_value": 1
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 0.0,
+          "generated_value": 0.0
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "gsaotherdollar",
+        "expected_value": 0.0,
+        "generated_value": 0.0
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 0.0,
+          "generated_value": 0.0
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "baseandalloptionsvalue",
+        "expected_value": 0.0,
+        "generated_value": 0.0
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 3600.0,
+          "generated_value": 3600.0
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "refidvid_agencyid",
+        "expected_value": "3600",
+        "generated_value": "3600"
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "DEPARTMENT OF VETERANS AFFAIRS",
+          "generated_string": "DEPARTMENT OF VETERANS AFFAIRS"
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "ag_name",
+        "expected_value": "DEPARTMENT OF VETERANS AFFAIRS",
+        "generated_value": "DEPARTMENT OF VETERANS AFFAIRS"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 0.0,
+          "generated_value": 0.0
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "pbsdollar",
+        "expected_value": 0.0,
+        "generated_value": 0.0
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "WA",
+          "generated_string": "WA"
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "co_state",
+        "expected_value": "WA",
+        "generated_value": "WA"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 1824663.0,
+          "generated_value": 1824663.0
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "vend_dunsnumber",
+        "expected_value": "001824663",
+        "generated_value": "001824663"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 2010.0,
+          "generated_value": 2010.0
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "year",
+        "expected_value": "2010",
+        "generated_value": "2010"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 219000.0,
+          "generated_value": 219000.0
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "baseandexercisedoptionsvalue",
+        "expected_value": 219000.0,
+        "generated_value": 219000.0
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 1.0,
+          "generated_value": 1.0
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "recordid",
+        "expected_value": 1,
+        "generated_value": 1
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 219000.0,
+          "generated_value": 219000.0
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "obligatedamount",
+        "expected_value": 219000.0,
+        "generated_value": 219000.0
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": -1.0,
+          "generated_value": -1.0
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "fk_epa_des_prod",
+        "expected_value": -1,
+        "generated_value": -1
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 219000.0,
+          "generated_value": 219000.0
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "nongsadollar",
+        "expected_value": 219000.0,
+        "generated_value": 219000.0
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": -1.0,
+          "generated_value": -1.0
+        },
+        "table": "t",
+        "row_index": 0,
+        "field": "fk_rec_mat",
+        "expected_value": -1,
+        "generated_value": -1
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 1.0,
+          "generated_value": 1.0
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "quarter",
+        "expected_value": "1",
+        "generated_value": "1"
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "VA692C95004",
+          "generated_string": "VA692C95004"
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "primary_contract_piid",
+        "expected_value": "VA692C95004",
+        "generated_value": "VA692C95004"
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "Q301",
+          "generated_string": "Q301"
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "psc_code",
+        "expected_value": "Q301",
+        "generated_value": "Q301"
+      },
+      {
+        "match": true,
+        "match_type": "date_normalized",
+        "similarity": 1.0,
+        "expected_type": "date",
+        "generated_type": "date",
+        "details": {},
+        "table": "t",
+        "row_index": 1,
+        "field": "contract_signeddate",
+        "expected_value": "2009-12-28 00:00:00",
+        "generated_value": "2009-12-28 00:00:00"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 0.0,
+          "generated_value": 0.0
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "ftsdollar",
+        "expected_value": 0.0,
+        "generated_value": 0.0
+      },
+      {
+        "match": true,
+        "match_type": "date_normalized",
+        "similarity": 1.0,
+        "expected_type": "date",
+        "generated_type": "date",
+        "details": {},
+        "table": "t",
+        "row_index": 1,
+        "field": "signeddate",
+        "expected_value": "2009-12-28 00:00:00",
+        "generated_value": "2009-12-28 00:00:00"
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "260-NETWORK CONTRACT OFFICE 20",
+          "generated_string": "260-NETWORK CONTRACT OFFICE 20"
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "co_name",
+        "expected_value": "260-NETWORK CONTRACT OFFICE 20",
+        "generated_value": "260-NETWORK CONTRACT OFFICE 20"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 1300229226.0,
+          "generated_value": 1300229226.0
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "funding_agency_key",
+        "expected_value": 1300229226,
+        "generated_value": 1300229226
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 87990.0,
+          "generated_value": 87990.0
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "count_fetched",
+        "expected_value": 87990,
+        "generated_value": 87990
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "VA692C95004",
+          "generated_string": "VA692C95004"
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "a_aid_acontid_piid",
+        "expected_value": "VA692C95004",
+        "generated_value": "VA692C95004"
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "A",
+          "generated_string": "A"
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "award_type_code",
+        "expected_value": "A",
+        "generated_value": "A"
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "VA260BP0003",
+          "generated_string": "VA260BP0003"
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "refidvid_piid",
+        "expected_value": "VA260BP0003",
+        "generated_value": "VA260BP0003"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 0.0,
+          "generated_value": 0.0
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "gwacs",
+        "expected_value": 0.0,
+        "generated_value": 0.0
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "A",
+          "generated_string": "A"
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "cd_contactiontype",
+        "expected_value": "A",
+        "generated_value": "A"
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "VA260BP0003",
+          "generated_string": "VA260BP0003"
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "contract_num",
+        "expected_value": "VA260BP0003",
+        "generated_value": "VA260BP0003"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 36.0,
+          "generated_value": 36.0
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "agency_code",
+        "expected_value": "36",
+        "generated_value": "36"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 3600.0,
+          "generated_value": 3600.0
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "a_aid_acontid_agencyid",
+        "expected_value": "3600",
+        "generated_value": "3600"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 3600.0,
+          "generated_value": 3600.0
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "contractingofficeagencyid",
+        "expected_value": "3600",
+        "generated_value": "3600"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 0.0,
+          "generated_value": 0.0
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "ase_rowid",
+        "expected_value": 0,
+        "generated_value": 0
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 423450.0,
+          "generated_value": 423450.0
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "naics_code",
+        "expected_value": "423450",
+        "generated_value": "423450"
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "ROCHE DIAGNOSTICS CORPORATION",
+          "generated_string": "ROCHE DIAGNOSTICS CORPORATION"
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "vend_vendorname",
+        "expected_value": "ROCHE DIAGNOSTICS CORPORATION",
+        "generated_value": "ROCHE DIAGNOSTICS CORPORATION"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 0.0,
+          "generated_value": 0.0
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "obligatedamount_1",
+        "expected_value": 0,
+        "generated_value": 0
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 0.0,
+          "generated_value": 0.0
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "bureau_code",
+        "expected_value": "00",
+        "generated_value": "00"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 87990.0,
+          "generated_value": 87990.0
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "count_total",
+        "expected_value": 87990,
+        "generated_value": 87990
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 0.0,
+          "generated_value": 0.0
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "gsadollar",
+        "expected_value": 0.0,
+        "generated_value": 0.0
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "O",
+          "generated_string": "O"
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "vend_contoffbussizedeterm",
+        "expected_value": "O",
+        "generated_value": "O"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 1.0,
+          "generated_value": 1.0
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "number of records",
+        "expected_value": 1,
+        "generated_value": 1
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 0.0,
+          "generated_value": 0.0
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "gsaotherdollar",
+        "expected_value": 0.0,
+        "generated_value": 0.0
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 0.0,
+          "generated_value": 0.0
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "baseandalloptionsvalue",
+        "expected_value": 0.0,
+        "generated_value": 0.0
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 3600.0,
+          "generated_value": 3600.0
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "refidvid_agencyid",
+        "expected_value": "3600",
+        "generated_value": "3600"
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "DEPARTMENT OF VETERANS AFFAIRS",
+          "generated_string": "DEPARTMENT OF VETERANS AFFAIRS"
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "ag_name",
+        "expected_value": "DEPARTMENT OF VETERANS AFFAIRS",
+        "generated_value": "DEPARTMENT OF VETERANS AFFAIRS"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 0.0,
+          "generated_value": 0.0
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "pbsdollar",
+        "expected_value": 0.0,
+        "generated_value": 0.0
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "WA",
+          "generated_string": "WA"
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "co_state",
+        "expected_value": "WA",
+        "generated_value": "WA"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 1824663.0,
+          "generated_value": 1824663.0
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "vend_dunsnumber",
+        "expected_value": "001824663",
+        "generated_value": "001824663"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 2010.0,
+          "generated_value": 2010.0
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "year",
+        "expected_value": "2010",
+        "generated_value": "2010"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": -2330.76,
+          "generated_value": -2330.76
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "baseandexercisedoptionsvalue",
+        "expected_value": -2330.76,
+        "generated_value": -2330.76
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 15.0,
+          "generated_value": 15.0
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "recordid",
+        "expected_value": 15,
+        "generated_value": 15
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": -2330.76,
+          "generated_value": -2330.76
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "obligatedamount",
+        "expected_value": -2330.76,
+        "generated_value": -2330.76
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": -1.0,
+          "generated_value": -1.0
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "fk_epa_des_prod",
+        "expected_value": -1,
+        "generated_value": -1
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": -2330.76,
+          "generated_value": -2330.76
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "nongsadollar",
+        "expected_value": -2330.76,
+        "generated_value": -2330.76
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": -1.0,
+          "generated_value": -1.0
+        },
+        "table": "t",
+        "row_index": 1,
+        "field": "fk_rec_mat",
+        "expected_value": -1,
+        "generated_value": -1
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 2.0,
+          "generated_value": 2.0
+        },
+        "table": "t",
+        "row_index": 2,
+        "field": "quarter",
+        "expected_value": "2",
+        "generated_value": "2"
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "DJJ14WENR010056",
+          "generated_string": "DJJ14WENR010056"
+        },
+        "table": "t",
+        "row_index": 2,
+        "field": "primary_contract_piid",
+        "expected_value": "DJJ14WENR010056",
+        "generated_value": "DJJ14WENR010056"
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "R424",
+          "generated_string": "R424"
+        },
+        "table": "t",
+        "row_index": 2,
+        "field": "psc_code",
+        "expected_value": "R424",
+        "generated_value": "R424"
+      },
+      {
+        "match": true,
+        "match_type": "date_normalized",
+        "similarity": 1.0,
+        "expected_type": "date",
+        "generated_type": "date",
+        "details": {},
+        "table": "t",
+        "row_index": 2,
+        "field": "contract_signeddate",
+        "expected_value": "2014-01-28 00:00:00",
+        "generated_value": "2014-01-28 00:00:00"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 0.0,
+          "generated_value": 0.0
+        },
+        "table": "t",
+        "row_index": 2,
+        "field": "ftsdollar",
+        "expected_value": 0.0,
+        "generated_value": 0.0
+      },
+      {
+        "match": true,
+        "match_type": "date_normalized",
+        "similarity": 1.0,
+        "expected_type": "date",
+        "generated_type": "date",
+        "details": {},
+        "table": "t",
+        "row_index": 2,
+        "field": "signeddate",
+        "expected_value": "2014-01-28 00:00:00",
+        "generated_value": "2014-01-28 00:00:00"
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 0.9090909090909091,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "ENVIRONMENTAL amp;NATURAL RESOURCES DIVISION",
+          "generated_string": "ENVIRONMENTAL &NATURAL RESOURCES DIVISION"
+        },
+        "table": "t",
+        "row_index": 2,
+        "field": "co_name",
+        "expected_value": "ENVIRONMENTAL amp;NATURAL RESOURCES DIVISION",
+        "generated_value": "ENVIRONMENTAL &NATURAL RESOURCES DIVISION"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 1300227046.0,
+          "generated_value": 1300227046.0
+        },
+        "table": "t",
+        "row_index": 2,
+        "field": "funding_agency_key",
+        "expected_value": 1300227046,
+        "generated_value": 1300227046
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 60800.0,
+          "generated_value": 60800.0
+        },
+        "table": "t",
+        "row_index": 2,
+        "field": "count_fetched",
+        "expected_value": 60800,
+        "generated_value": 60800
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "DJJ14WENR010056",
+          "generated_string": "DJJ14WENR010056"
+        },
+        "table": "t",
+        "row_index": 2,
+        "field": "a_aid_acontid_piid",
+        "expected_value": "DJJ14WENR010056",
+        "generated_value": "DJJ14WENR010056"
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "B",
+          "generated_string": "B"
+        },
+        "table": "t",
+        "row_index": 2,
+        "field": "award_type_code",
+        "expected_value": "B",
+        "generated_value": "B"
+      },
+      {
+        "match": false,
+        "match_type": "none",
+        "similarity": 0.0,
+        "expected_type": "null",
+        "generated_type": "string",
+        "details": {},
+        "table": "t",
+        "row_index": 2,
+        "field": "refidvid_piid",
+        "expected_value": null,
+        "generated_value": "null"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 0.0,
+          "generated_value": 0.0
+        },
+        "table": "t",
+        "row_index": 2,
+        "field": "gwacs",
+        "expected_value": 0.0,
+        "generated_value": 0.0
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "B",
+          "generated_string": "B"
+        },
+        "table": "t",
+        "row_index": 2,
+        "field": "cd_contactiontype",
+        "expected_value": "B",
+        "generated_value": "B"
+      },
+      {
+        "match": false,
+        "match_type": "none",
+        "similarity": 0.0,
+        "expected_type": "null",
+        "generated_type": "string",
+        "details": {},
+        "table": "t",
+        "row_index": 2,
+        "field": "contract_num",
+        "expected_value": null,
+        "generated_value": "null"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 15.0,
+          "generated_value": 15.0
+        },
+        "table": "t",
+        "row_index": 2,
+        "field": "agency_code",
+        "expected_value": "15",
+        "generated_value": "15"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 1501.0,
+          "generated_value": 1501.0
+        },
+        "table": "t",
+        "row_index": 2,
+        "field": "a_aid_acontid_agencyid",
+        "expected_value": "1501",
+        "generated_value": "1501"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 1501.0,
+          "generated_value": 1501.0
+        },
+        "table": "t",
+        "row_index": 2,
+        "field": "contractingofficeagencyid",
+        "expected_value": "1501",
+        "generated_value": "1501"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 0.0,
+          "generated_value": 0.0
+        },
+        "table": "t",
+        "row_index": 2,
+        "field": "ase_rowid",
+        "expected_value": 0,
+        "generated_value": 0
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 541199.0,
+          "generated_value": 541199.0
+        },
+        "table": "t",
+        "row_index": 2,
+        "field": "naics_code",
+        "expected_value": "541199",
+        "generated_value": "541199"
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "COLLINS AND NULL APPRAISALS INC",
+          "generated_string": "COLLINS AND NULL APPRAISALS INC"
+        },
+        "table": "t",
+        "row_index": 2,
+        "field": "vend_vendorname",
+        "expected_value": "COLLINS AND NULL APPRAISALS INC",
+        "generated_value": "COLLINS AND NULL APPRAISALS INC"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 0.0,
+          "generated_value": 0.0
+        },
+        "table": "t",
+        "row_index": 2,
+        "field": "obligatedamount_1",
+        "expected_value": 0,
+        "generated_value": 0
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 1.0,
+          "generated_value": 1.0
+        },
+        "table": "t",
+        "row_index": 2,
+        "field": "bureau_code",
+        "expected_value": "01",
+        "generated_value": "01"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 60800.0,
+          "generated_value": 60800.0
+        },
+        "table": "t",
+        "row_index": 2,
+        "field": "count_total",
+        "expected_value": 60800,
+        "generated_value": 60800
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 0.0,
+          "generated_value": 0.0
+        },
+        "table": "t",
+        "row_index": 2,
+        "field": "gsadollar",
+        "expected_value": 0.0,
+        "generated_value": 0.0
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "S",
+          "generated_string": "S"
+        },
+        "table": "t",
+        "row_index": 2,
+        "field": "vend_contoffbussizedeterm",
+        "expected_value": "S",
+        "generated_value": "S"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 1.0,
+          "generated_value": 1.0
+        },
+        "table": "t",
+        "row_index": 2,
+        "field": "number of records",
+        "expected_value": 1,
+        "generated_value": 1
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 0.0,
+          "generated_value": 0.0
+        },
+        "table": "t",
+        "row_index": 2,
+        "field": "gsaotherdollar",
+        "expected_value": 0.0,
+        "generated_value": 0.0
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 80400.0,
+          "generated_value": 80400.0
+        },
+        "table": "t",
+        "row_index": 2,
+        "field": "baseandalloptionsvalue",
+        "expected_value": 80400.0,
+        "generated_value": 80400.0
+      },
+      {
+        "match": false,
+        "match_type": "none",
+        "similarity": 0.0,
+        "expected_type": "null",
+        "generated_type": "string",
+        "details": {},
+        "table": "t",
+        "row_index": 2,
+        "field": "refidvid_agencyid",
+        "expected_value": null,
+        "generated_value": "null"
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "DEPARTMENT OF JUSTICE",
+          "generated_string": "DEPARTMENT OF JUSTICE"
+        },
+        "table": "t",
+        "row_index": 2,
+        "field": "ag_name",
+        "expected_value": "DEPARTMENT OF JUSTICE",
+        "generated_value": "DEPARTMENT OF JUSTICE"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 0.0,
+          "generated_value": 0.0
+        },
+        "table": "t",
+        "row_index": 2,
+        "field": "pbsdollar",
+        "expected_value": 0.0,
+        "generated_value": 0.0
+      },
+      {
+        "match": true,
+        "match_type": "string_similar",
+        "similarity": 1.0,
+        "expected_type": "string",
+        "generated_type": "string",
+        "details": {
+          "expected_string": "DC",
+          "generated_string": "DC"
+        },
+        "table": "t",
+        "row_index": 2,
+        "field": "co_state",
+        "expected_value": "DC",
+        "generated_value": "DC"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 804412112.0,
+          "generated_value": 804412112.0
+        },
+        "table": "t",
+        "row_index": 2,
+        "field": "vend_dunsnumber",
+        "expected_value": "804412112",
+        "generated_value": "804412112"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 2014.0,
+          "generated_value": 2014.0
+        },
+        "table": "t",
+        "row_index": 2,
+        "field": "year",
+        "expected_value": "2014",
+        "generated_value": "2014"
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 80400.0,
+          "generated_value": 80400.0
+        },
+        "table": "t",
+        "row_index": 2,
+        "field": "baseandexercisedoptionsvalue",
+        "expected_value": 80400.0,
+        "generated_value": 80400.0
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 8214233.0,
+          "generated_value": 8214233.0
+        },
+        "table": "t",
+        "row_index": 2,
+        "field": "recordid",
+        "expected_value": 8214233,
+        "generated_value": 8214233
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 80400.0,
+          "generated_value": 80400.0
+        },
+        "table": "t",
+        "row_index": 2,
+        "field": "obligatedamount",
+        "expected_value": 80400.0,
+        "generated_value": 80400.0
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 5.0,
+          "generated_value": 5.0
+        },
+        "table": "t",
+        "row_index": 2,
+        "field": "fk_epa_des_prod",
+        "expected_value": 5,
+        "generated_value": 5
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 80400.0,
+          "generated_value": 80400.0
+        },
+        "table": "t",
+        "row_index": 2,
+        "field": "nongsadollar",
+        "expected_value": 80400.0,
+        "generated_value": 80400.0
+      },
+      {
+        "match": true,
+        "match_type": "exact_numeric",
+        "similarity": 1.0,
+        "expected_type": "numeric",
+        "generated_type": "numeric",
+        "details": {
+          "decimal_precision_match": true,
+          "expected_value": 3.0,
+          "generated_value": 3.0
+        },
+        "table": "t",
+        "row_index": 2,
+        "field": "fk_rec_mat",
+        "expected_value": 3,
+        "generated_value": 3
+      }
+    ]
+  }
+}

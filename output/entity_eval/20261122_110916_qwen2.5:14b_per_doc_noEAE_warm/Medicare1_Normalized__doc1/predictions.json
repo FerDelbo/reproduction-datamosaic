@@ -1,0 +1,81 @@
+{
+  "Provider": [
+    {
+      "NPI": 1619177763,
+      "NPPES_PROVIDER_FIRST_NAME": "Adam",
+      "NPPES_PROVIDER_LAST_ORG_NAME": "ALTERMAN",
+      "NPPES_PROVIDER_CITY": "Rainbow City",
+      "NPPES_PROVIDER_STATE": "AL",
+      "SPECIALTY_DESC": "Family Practice",
+      "DESCRIPTION_FLAG": "S"
+    }
+  ],
+  "Prescription": [
+    {
+      "NPI": 1619177763,
+      "DRUG_NAME": "OXYCONTIN",
+      "GENERIC_NAME": "OXYCODONE HCL",
+      "BENE_COUNT": 11,
+      "BENE_COUNT_GE65": 0,
+      "Calculation_3170826185336909": 367.363636363636,
+      "Calculation_3170826185505725": 9692.14909090909,
+      "Calculation_7130826185400024": 9692.14909090909,
+      "Calculation_9030826185528129": 2423.03727272727,
+      "Number of Records": 1,
+      "TOTAL_CLAIM_COUNT": 142,
+      "TOTAL_DAY_SUPPLY": 4041,
+      "TOTAL_DAY_SUPPLY_GE65": 0,
+      "TOTAL_DRUG_COST": 106613.64,
+      "TOTAL_DRUG_COST_GE65": 0.0,
+      "Calculation_6710826185428006": 0,
+      "Avg Day Supply/Bene (bin)": 36,
+      "BENE_COUNT_GE65_REDACT_FLAG": null,
+      "GE65_REDACT_FLAG": null,
+      "TOTAL_CLAIM_COUNT_GE65": null
+    },
+    {
+      "NPI": 1619177763,
+      "DRUG_NAME": "CARISOPRODOL",
+      "GENERIC_NAME": "CARISOPRODOL",
+      "BENE_COUNT": 28,
+      "BENE_COUNT_GE65_REDACT_FLAG": "*",
+      "Calculation_3170826185336909": 275.821428571429,
+      "Calculation_3170826185505725": 179.533214285714,
+      "Calculation_7130826185400024": 179.533214285714,
+      "Calculation_9030826185528129": 0.650903793862489,
+      "Number of Records": 1,
+      "TOTAL_CLAIM_COUNT": 273,
+      "TOTAL_CLAIM_COUNT_GE65": 57,
+      "TOTAL_DAY_SUPPLY": 7723,
+      "TOTAL_DAY_SUPPLY_GE65": 1550,
+      "TOTAL_DRUG_COST": 5026.93,
+      "TOTAL_DRUG_COST_GE65": 1361.24,
+      "Calculation_6710826185428006": 0,
+      "Avg Day Supply/Bene (bin)": 27,
+      "BENE_COUNT_GE65": null,
+      "GE65_REDACT_FLAG": null
+    },
+    {
+      "NPI": 1619177763,
+      "DRUG_NAME": "AZITHROMYCIN",
+      "GENERIC_NAME": "AZITHROMYCIN",
+      "BENE_COUNT": 24,
+      "BENE_COUNT_GE65_REDACT_FLAG": "*",
+      "Calculation_3170826185336909": 5.0,
+      "Calculation_3170826185505725": 9.53291666666667,
+      "Calculation_7130826185400024": 9.53291666666667,
+      "Calculation_9030826185528129": 1.90658333333333,
+      "GE65_REDACT_FLAG": "*",
+      "Number of Records": 1,
+      "TOTAL_CLAIM_COUNT": 25,
+      "TOTAL_DAY_SUPPLY": 120,
+      "TOTAL_DRUG_COST": 228.79,
+      "Calculation_6710826185428006": 0,
+      "Avg Day Supply/Bene (bin)": 0,
+      "BENE_COUNT_GE65": null,
+      "TOTAL_CLAIM_COUNT_GE65": null,
+      "TOTAL_DAY_SUPPLY_GE65": null,
+      "TOTAL_DRUG_COST_GE65": null
+    }
+  ]
+}
