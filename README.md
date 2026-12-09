@@ -14,6 +14,11 @@ This repository contains the **full open-source release**, including the
 algorithm core (`modules/`), a Flask + WebSocket backend (`backend/`),
 a React + TypeScript frontend (`frontend/`), and an evaluation harness.
 
+> 🔁 **Reproducing the results of this repository** (entity-extraction experiments with `gpt-4o-mini`
+> and `qwen2.5:14b`): see [REPRODUCING.md](REPRODUCING.md) (in Portuguese). Use
+> `requirements-experiment.txt`, not `requirements.txt`, for those experiments.
+ 
+
 ---
 
 ## 📄 Papers

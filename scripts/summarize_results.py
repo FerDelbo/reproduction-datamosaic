@@ -37,8 +37,12 @@ def latest_runs(model: str):
 
 
 def load(run_dir: Path):
+    """Uma linha por (caso, start): __ALL__ nos schemas normalizados; nos casos de tabela única
+    (flat) o metrics.csv não gera __ALL__, então a própria linha da tabela é o agregado."""
     with open(run_dir / "metrics.csv", encoding="utf-8") as fh:
-        return [r for r in csv.DictReader(fh) if r["table"] == "__ALL__"]
+        rows = list(csv.DictReader(fh))
+    has_all = {(r["case"], r.get("start")) for r in rows if r["table"] == "__ALL__"}
+    return [r for r in rows if r["table"] == "__ALL__" or (r["case"], r.get("start")) not in has_all]
 
 
 def fmt(v):
@@ -70,7 +74,7 @@ def main():
             viol[k] = f"{r.get('violations_found', '')}/{r.get('violations_sent', '')}" if r.get("start") == "warm" else ""
 
     out = [f"Execuções: {', '.join(d.name for d in runs)}", ""]
-    for title, data in (("Cell F1 (__ALL__)", cell), ("Row F1 (__ALL__)", rowf), ("Tokens totais", tok)):
+    for title, data in (("Cell F1 (agregado: __ALL__ ou tabela única)", cell), ("Row F1 (agregado)", rowf), ("Tokens totais", tok)):
         out += [f"## {title}", "", "| caso | " + " | ".join(cols) + " |", "|---|" + "---|" * len(cols)]
         for c in cases:
             out.append(f"| {c} | " + " | ".join(fmt(data.get((c, col))) for col in cols) + " |")
